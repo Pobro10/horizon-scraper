@@ -1,288 +1,4 @@
 {
-  "https://www.patuljak.me/oglas/dvosoban-stan-72m2-garaza-premium-kvart-podgori--89110": {
-    "ts": "2026-11-21T09:49:46.993101",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/magacin-300m2-kuce-rakica-tuzi--89109": {
-    "ts": "2026-11-21T09:49:48.474987",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-90m%c2%b2-podgorica-krusevac/": {
-    "ts": "2026-11-21T09:49:51.807275",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-60m%c2%b2-podgorica-vranici/": {
-    "ts": "2026-11-21T09:49:54.578434",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-trosoban-stan-107m2-podgorica-city-kvart/": {
-    "ts": "2026-11-21T09:49:57.447189",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-trosoban-stan-95m2-podgorica-preko-morace-2/": {
-    "ts": "2026-11-21T09:50:00.319979",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-65m%c2%b2-podgorica-zagoric-2/": {
-    "ts": "2026-11-21T09:50:03.293714",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-71m2-podgorica-zagoric-2/": {
-    "ts": "2026-11-21T09:50:06.372919",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-66m2-podgorica-blok-9/": {
-    "ts": "2026-11-21T09:50:09.554858",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-41m%c2%b2-podgorica-pobrezje/": {
-    "ts": "2026-11-21T09:50:12.513100",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-70m%c2%b2-podgorica-tolosi-2/": {
-    "ts": "2026-11-21T09:50:15.429229",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-80m2-podgorica-zabjelo/": {
-    "ts": "2026-11-21T09:50:18.468715",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-100m2-podgorica-malo-brdo/": {
-    "ts": "2026-11-21T09:50:21.652917",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-105m2-podgorica-donja-gorica-2/": {
-    "ts": "2026-11-21T09:50:24.727780",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-73m%c2%b2-podgorica-city-kvart-2/": {
-    "ts": "2026-11-21T09:50:27.788023",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-28m2-podgorica-stari-aerodrom-3/": {
-    "ts": "2026-11-21T09:50:30.867519",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-40m2-podgorica-zlatica-2/": {
-    "ts": "2026-11-21T09:50:33.692318",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-80m%c2%b2-podgorica-tolosi/": {
-    "ts": "2026-11-21T09:50:36.491322",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-trosoban-stan-120m2-podgorica-tolosi-2/": {
-    "ts": "2026-11-21T09:50:39.290892",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-40m2-podgorica-preko-morace-2/": {
-    "ts": "2026-11-21T09:50:42.057232",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-65m2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-11-21T09:50:44.891432",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-46m2-podgorica-centar/": {
-    "ts": "2026-11-21T09:50:47.680814",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-46m2-podgorica-centar/": {
-    "ts": "2026-11-21T09:50:50.550099",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-63m2-podgorica-drac-2/": {
-    "ts": "2026-11-21T09:50:53.515859",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-60m2-podgorica-momisici-2/": {
-    "ts": "2026-11-21T09:50:56.491543",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-35m%c2%b2-podgorica-drac-2/": {
-    "ts": "2026-11-21T09:50:59.567139",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-trosoban-stan-100m2-podgorica-zabjelo/": {
-    "ts": "2026-11-21T09:51:02.737279",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-54m%c2%b2-podgorica-ljubovic/": {
-    "ts": "2026-11-21T09:51:05.967692",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-54m%c2%b2-podgorica-blok-9-2/": {
-    "ts": "2026-11-21T09:51:08.917867",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-53m%c2%b2-podgorica-drac/": {
-    "ts": "2026-11-21T09:51:11.999849",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-25m2-podgorica-centar/": {
-    "ts": "2026-11-21T09:51:14.886210",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-30m2-podgorica-zabjelo/": {
-    "ts": "2026-11-21T09:51:17.923051",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/poslovni-prostor-125m2-lepa-kata--89124": {
-    "ts": "2026-11-21T17:30:25.940639",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-485m2-stari-aerodrom--89123": {
-    "ts": "2026-11-21T17:30:27.479589",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/garsonjera-29m2-tuski-put--89122": {
-    "ts": "2026-11-21T17:30:29.028531",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-49m2-bar--89121": {
-    "ts": "2026-11-21T17:30:30.579317",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/kuca-300m2-tolosi--89120": {
-    "ts": "2026-11-21T17:30:32.122127",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/trosoban-stan-dumidran-130m2--89119": {
-    "ts": "2026-11-21T17:30:33.661448",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-dobrota-76m2--89118": {
-    "ts": "2026-11-21T17:30:35.206058",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-blok-9-65m2--89117": {
-    "ts": "2026-11-21T17:30:36.743451",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-centar-42m2--89116": {
-    "ts": "2026-11-21T17:30:38.299112",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-rozino-45m2--89115": {
-    "ts": "2026-11-21T17:30:39.846548",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-duplex-stan-momisici-105m2--89114": {
-    "ts": "2026-11-21T17:30:41.384605",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/tivat-kava-jednosoban-stan-55-m--89113": {
-    "ts": "2026-11-21T17:30:42.922666",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/podgorica-zabjelo-dvosoban-stan-56-m--89112": {
-    "ts": "2026-11-21T17:30:44.475605",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-opremljen-kancelarijski-prostor-35m2--preko-morace-og84603703me": {
-    "ts": "2026-11-21T17:30:44.698410",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban--lijepo-namjesten-stan--city-kej--zgrada-zetagradnja-og84603086me": {
-    "ts": "2026-11-21T17:30:44.698586",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-45-kvadrata-kod-autobuske-stanice--og84603290me": {
-    "ts": "2026-11-21T17:30:44.698674",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Zeljko",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-45-kvadrata-kod-autobuske-stanice--og84603290me",
-      "lokacija": "Podgorica",
-      "cijena": "400.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267224220"
-      ],
-      "_opis": "Opis oglasa Stan se nalazi kod autobuske stanice,ispred restorana rostilj Nino Jankovic. Stan je topao i prozracan.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglašivač koristi lično ime i tekst je napisan na jednostavan, neformalan način bez ikakvih agencijskih obilježja."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac-og84601770me": {
-    "ts": "2026-11-21T17:30:44.698711",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "dragan",
-      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac-og84601770me",
-      "lokacija": "Podgorica",
-      "cijena": "105000€",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269069709"
-      ],
-      "_opis": "Opis oglasa Plac se nalazi u najljepšem dijelu Donje gorice",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Oglas je previše kratak i ne sadrži jasne ključne riječi koje bi potvrdile da li je u pitanju vlasnik ili agent."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.patuljak.me/oglas/podgorica-dalmatinska-jednosoban-stan-47-m--89111": {
-    "ts": "2026-11-21T17:30:46.015401",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.oglasicg.me/prodaje-se-kompletno-namesten-stan-–-batajnica-50m2-7586.html": {
     "ts": "2026-11-21T23:14:46.243183",
     "status": "vlasnik",
@@ -7010,6 +6726,58 @@
   "https://www.patuljak.me/oglas/p�izdaje-sestrong�dvosoban-lijepo-namjesten--90327": {
     "ts": "2026-11-29T08:46:54.712315",
     "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-central-point-50m2--90430": {
+    "ts": "2026-11-29T17:49:58.402415",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/dvosoban-stan-pobrezje-58m2--90429": {
+    "ts": "2026-11-29T17:50:00.106858",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/podgorica-master-kvart-dvosoban-stan-85-m--90428": {
+    "ts": "2026-11-29T17:50:01.845900",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/podgorica-master-kvart-trosoban-108-m--90427": {
+    "ts": "2026-11-29T17:50:03.548629",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/podgorica-tolosi-dvosoban-stan-100-m--90426": {
+    "ts": "2026-11-29T17:50:05.226297",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodaje-se-polovina-dvojne-kuce-u-momisice-preko-puta-ars-medika-og84211242me": {
+    "ts": "2026-11-29T17:50:13.619877",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Dominik Moda",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/prodaje-se-polovina-dvojne-kuce-u-momisice-preko-puta-ars-medika-og84211242me",
+      "lokacija": "Podgorica",
+      "cijena": "330000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267403762"
+      ],
+      "_opis": "Opis oglasa Prodaje se Polovina dvojne kuce u Momisice preko puta Ars Medike.\n\n\nKuca ima 180m2 stambenog prostora,  na placu od 287m2.\n\nDvojna kuca je podijeljena po vertikali i ima odvojeni ulaz i dvoriste \n( u DUP u je to urbana parcela UP10b Dupa ,Momisici A-dio zone 1PG.\n\nTakodje dozvoljena je gradnja na parceli SU+P+2PK na osnovu UTU br.08-352/21-526 od 24.06.2021g.\n\nAdresa je VII omladinske br.30.\n\nKuca ima duplex stan na 2 sprata sa 4 terase 2 kupatila, stan u suteren, veliko dvoriste i garazu.\n\nStara kvalitetna gradnja sa heps nosacima,moze da izdrzi zemljotres 9 rihtera.\n\nCijena 330 000\n\n067 403 762",
+      "_uid": "EQ749",
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Navođenje tačne adrese, specifičnih detalja o konstrukciji i odsustvo agencijskih fraza ukazuju na privatnu prodaju."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/city-key-45m2---450-e-og84586291me": {
+    "ts": "2026-11-29T17:50:13.620109",
+    "status": "posrednik",
     "lead": null
   }
 }
