@@ -1,7 +1,6 @@
 {
   "38267416732": {
     "urls": {
-      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--85939": "2026-10-30T22:58:25.386546",
       "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--85947": "2026-10-31T02:23:14.774996",
       "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--85946": "2026-10-31T02:23:16.376962",
       "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--85945": "2026-10-31T02:23:17.974902",
@@ -230,7 +229,15 @@
       "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--89985": "2026-11-27T08:33:22.600605",
       "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--89984": "2026-11-27T08:33:24.163731",
       "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90402": "2026-11-29T08:46:15.197919",
-      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90401": "2026-11-29T08:46:16.824075"
+      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90401": "2026-11-29T08:46:16.824075",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90443": "2026-11-30T00:13:08.399537",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90442": "2026-11-30T00:13:10.015289",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90441": "2026-11-30T00:13:11.645167",
+      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90440": "2026-11-30T00:13:13.274183",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90438": "2026-11-30T00:13:16.488937",
+      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90437": "2026-11-30T00:13:18.113064",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90436": "2026-11-30T00:13:19.736005",
+      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90435": "2026-11-30T00:13:21.361397"
     },
     "imena": [
       "Tvoj agent"
@@ -238,10 +245,6 @@
   },
   "382670008300": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stanpreko-morace--85892": "2026-10-30T18:38:03.382757",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stancentral-point--85924": "2026-10-30T22:58:31.440980",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stanzabjelo--85918": "2026-10-30T22:58:34.479099",
-      "https://www.patuljak.me/oglas/izdavanjegarsonjeracentar--85917": "2026-10-30T22:58:35.976850",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stanzabjelo--86035": "2026-10-31T19:59:07.438525",
       "https://www.patuljak.me/oglas/prodajaplacpricelje--86037": "2026-10-31T23:23:42.891404",
       "https://www.patuljak.me/oglas/prodajajednosoban-stanzagoric--86041": "2026-11-01T06:02:17.047868",
@@ -334,17 +337,6 @@
   },
   "382670007300": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stanpreko-morace--85892": "2026-10-30T18:38:03.382768",
-      "https://www.patuljak.me/oglas/izdavanjeplac-donja-gorica--85891": "2026-10-30T18:38:05.695829",
-      "https://www.patuljak.me/oglas/prodajadvosoban-stan-zabjelo--85890": "2026-10-30T18:38:07.382499",
-      "https://www.patuljak.me/oglas/prodajadvosoban-stan-zabjelo--85887": "2026-10-30T18:38:12.384764",
-      "https://www.patuljak.me/oglas/prodajajednosoban-stan-zabjelo--85886": "2026-10-30T18:38:14.062066",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stancentral-point--85924": "2026-10-30T22:58:31.440990",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stanzabjelo--85918": "2026-10-30T22:58:34.479108",
-      "https://www.patuljak.me/oglas/izdavanjegarsonjeracentar--85917": "2026-10-30T22:58:35.976858",
-      "https://www.patuljak.me/oglas/izdavanjeposlovni-prostor-ljubovic--85913": "2026-10-30T22:58:42.602190",
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stan-stari-aerodrom--85912": "2026-10-30T22:58:44.923068",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-zabjelo--85911": "2026-10-30T22:58:46.421910",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stanzabjelo--86035": "2026-10-31T19:59:07.438539",
       "https://www.patuljak.me/oglas/prodajaplacpricelje--86037": "2026-10-31T23:23:42.891417",
       "https://www.patuljak.me/oglas/prodajajednosoban-stanzagoric--86041": "2026-11-01T06:02:17.047882",
@@ -549,7 +541,6 @@
   },
   "38269852415": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdajem-dvosoban-stan-100-m2-malo-brdo-podgorica--85889": "2026-10-30T18:38:09.043257",
       "https://www.patuljak.me/oglas/izdajem-dvosoban-stan--87481": "2026-11-11T14:33:57.051649",
       "https://www.patuljak.me/oglas/izdajem-dvosobannamjesten-stan--89195": "2026-11-22T19:38:51.449832"
     },
@@ -734,7 +725,8 @@
       "https://www.patuljak.me/oglas/garsonjera-35m2-zabjelo--90127": "2026-11-27T18:59:11.055141",
       "https://www.patuljak.me/oglas/dvosovan-stan-63m2-gornja-gorica--90126": "2026-11-27T18:59:12.620898",
       "https://www.patuljak.me/oglas/garsonjera-31m2-preko-morace--90124": "2026-11-27T18:59:14.194883",
-      "https://www.patuljak.me/oglas/dvosoban-stan-83m2-preko-morace--90342": "2026-11-29T08:46:31.411899"
+      "https://www.patuljak.me/oglas/dvosoban-stan-83m2-preko-morace--90342": "2026-11-29T08:46:31.411899",
+      "https://www.patuljak.me/oglas/dvosoban-stan-72m2-donja-gorica--90433": "2026-11-30T00:13:24.622731"
     },
     "imena": [
       "Dom home Real Estate"
@@ -1177,13 +1169,6 @@
   },
   "382670007100": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdavanjeplac-donja-gorica--85891": "2026-10-30T18:38:05.695840",
-      "https://www.patuljak.me/oglas/prodajadvosoban-stan-zabjelo--85890": "2026-10-30T18:38:07.382511",
-      "https://www.patuljak.me/oglas/prodajadvosoban-stan-zabjelo--85887": "2026-10-30T18:38:12.384780",
-      "https://www.patuljak.me/oglas/prodajajednosoban-stan-zabjelo--85886": "2026-10-30T18:38:14.062076",
-      "https://www.patuljak.me/oglas/izdavanjeposlovni-prostor-ljubovic--85913": "2026-10-30T22:58:42.602201",
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stan-stari-aerodrom--85912": "2026-10-30T22:58:44.923079",
-      "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-zabjelo--85911": "2026-10-30T22:58:46.421922",
       "https://www.patuljak.me/oglas/izdavanjeposlovni-prostor-masline--86262": "2026-11-02T20:46:32.346743",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-centar--86252": "2026-11-02T20:46:45.717104",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-baku-ulica--86239": "2026-11-02T20:46:56.384688",
@@ -1281,8 +1266,6 @@
   },
   "38269727288": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-54-m--85896": "2026-10-30T18:37:54.124884",
-      "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan-povrsine-66-m--85895": "2026-10-30T18:37:58.352852",
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-37-m--86093": "2026-11-02T02:30:25.793213",
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-56-m--86360": "2026-11-03T18:27:15.741693",
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-43-m--86359": "2026-11-03T18:27:17.293735",
@@ -1373,7 +1356,6 @@
   },
   "38268282280": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan--zabjelo-og84341809me": "2026-10-30T22:58:43.450780",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zagoric-og84344549me": "2026-10-31T15:44:37.710251",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan--stari-aerodrom-og84352551me": "2026-11-01T18:56:27.793391",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosobam-stan--zabjelo-og84352748me": "2026-11-01T18:56:27.793466",
@@ -1435,7 +1417,9 @@
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--stari-aerodrom-og84685110me": "2026-11-28T18:56:51.394343",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan---city-kvart-og84683422me": "2026-11-28T18:56:51.394438",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-u-kuci--zagoric-og84683561me": "2026-11-28T18:56:51.394491",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan--zabjelo-og84687863me": "2026-11-29T00:37:52.734335"
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan--zabjelo-og84687863me": "2026-11-29T00:37:52.734335",
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-og84706743me": "2026-11-30T00:13:25.345162",
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-og84706373me": "2026-11-30T00:13:25.345447"
     },
     "imena": [
       "Living nekretnine",
@@ -1445,11 +1429,6 @@
   },
   "38268156405": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-60m2--momisici-og84338307me": "2026-10-30T18:38:07.443085",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-45m2--stari-aerodrom-og84338032me": "2026-10-30T18:38:07.443249",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-42m2--zabjelo-og84337519me": "2026-10-30T18:38:07.443532",
-      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-65m2--gintas-og84337230me": "2026-10-30T18:38:07.443655",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-41m2--zabjelo-og84336848me": "2026-10-30T18:38:07.443936",
       "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-85m2--blok-5-og84362335me": "2026-11-11T14:31:24.748476",
       "https://www.oglasi.me/nekretnine/stanovi/garsonjera-28m2--zabjelo-og84362716me": "2026-11-02T11:04:54.093523",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-55m2--city-kvart-og84366463me": "2026-11-02T20:47:14.073213",
@@ -1609,11 +1588,6 @@
   },
   "38267090210": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-namjesten-dvosoban-stan-povrsine-86m--u-stambenom-kompleksu-emerald-garden--u-naselju-zagoric--podgorica--og84340031me": "2026-10-30T18:38:07.442792",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-nov--luksuzno-opremljen-dvosoban-stan-povrsine-75m--u-stambenom-kompleksu-elite-residence--neposredno-iza-capital-plaze--og84337699me": "2026-10-30T18:38:07.443404",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-lijepo-opremljen-dvosoban-stan-75m2-u-city-kvartu--u-profesorskoj-zgradi--og84337190me": "2026-10-30T18:38:07.443777",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-53m--u-naselju-ljubovic--podgorica--u-zgradi-investitora-gradnja-promet--og84337327me": "2026-10-30T18:38:07.444071",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-namjesten-jednosoban-stan-povrsine-45m--u-city-kvartu--u-zgradi-investitora-acton--podgorica--og84338191me": "2026-10-30T18:38:07.444195",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-47-5m--u-izgradnji-na-zabjelu--u-stambenom-kompleksu-astra-homes-og84364229me": "2026-11-02T11:04:54.092688",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-50-m--u-novom-stambeno-poslovnom-kompleksu-na-zabjelu--og84363779me": "2026-11-02T11:04:54.092791",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-48-5-m--na-trecem-spratu-u-novom-stambeno-poslovnom-kompleksu-na-zabjelu--og84363898me": "2026-11-02T11:04:54.092868",
@@ -1907,7 +1881,6 @@
   },
   "38269618445": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdavanje--garsonjera--22m---zabjelo--podgorica-og84343155me": "2026-10-30T22:58:43.450375",
       "https://www.pazar3.me/oglas/izdavanje-garsonjera-22m-zabjelo-podgorica/3294951": "2026-10-31T19:59:07.262746",
       "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--46m---donja-gorica--podgorica-og84375284me": "2026-11-03T10:52:05.264289",
       "https://www.oglasi.me/nekretnine/stanovi/izdavanje--dvosoban-stan--65m---stari-aerodrom--podgorica-og84407491me": "2026-11-05T02:28:23.099268",
@@ -2474,7 +2447,6 @@
   },
   "38267554791": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdajem-sobu-podgorica-kod-ekonomskog-fakulteta--85907": "2026-10-30T18:37:39.738321",
       "https://www.patuljak.me/oglas/izdajem-sobu-podgorica-kod-ekonomskog-fakulteta--86130": "2026-11-02T11:04:39.691254"
     },
     "imena": [
@@ -2506,14 +2478,6 @@
     },
     "imena": [
       "Vesna"
-    ]
-  },
-  "38269010406": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeru--zabjelo--320-eur-og84342571me": "2026-10-30T22:58:43.450675"
-    },
-    "imena": [
-      "Rajko"
     ]
   },
   "38267977777": {
@@ -2587,38 +2551,6 @@
     },
     "imena": [
       "Ivan"
-    ]
-  },
-  "38268938595": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og84338461me": "2026-10-30T18:38:07.443014"
-    },
-    "imena": [
-      "Eldin"
-    ]
-  },
-  "38267223851": {
-    "urls": {
-      "https://www.patuljak.me/oglas/izdajem-garazno-mjesto-u-master-kvartu-2--85885": "2026-10-30T18:38:15.684153"
-    },
-    "imena": [
-      "Stevo"
-    ]
-  },
-  "38267252566": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeru-og84342746me": "2026-10-30T22:58:43.450579"
-    },
-    "imena": [
-      "Luka"
-    ]
-  },
-  "38269459899": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac--dahna-og84342234me": "2026-10-30T22:58:43.450932"
-    },
-    "imena": [
-      "Aco"
     ]
   },
   "38268832800": {
@@ -4010,6 +3942,22 @@
     },
     "imena": [
       "Pedja"
+    ]
+  },
+  "38267169929": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/zemljiste/prodaja--plac--2300-m---murtovina--podgorica-og84430074me": "2026-11-30T00:13:25.344964"
+    },
+    "imena": [
+      "Lana"
+    ]
+  },
+  "38267069410": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/kuce/prodaja--kuca--180m---drac--podgorica-og84705687me": "2026-11-30T00:13:25.345642"
+    },
+    "imena": [
+      "Petar"
     ]
   }
 }
