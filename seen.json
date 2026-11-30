@@ -1,9 +1,4 @@
 {
-  "https://www.patuljak.me/oglas/izdaje-se-lijepo-opremljen-jednosoban-stan-zgrada--89163": {
-    "ts": "2026-11-22T03:13:21.803187",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.patuljak.me/oglas/blok-9-opremljen-dvosoban-stan-60m2--89172": {
     "ts": "2026-11-22T11:25:31.271601",
     "status": "posrednik",
@@ -6738,6 +6733,184 @@
   "https://www.patuljak.me/oglas/kuca-ljesevici-256m2--90431": {
     "ts": "2026-11-30T00:13:27.825799",
     "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90531": {
+    "ts": "2026-11-30T08:22:27.433302",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90530": {
+    "ts": "2026-11-30T08:22:28.932991",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90528": {
+    "ts": "2026-11-30T08:22:30.449991",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90525": {
+    "ts": "2026-11-30T08:22:32.003251",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90524": {
+    "ts": "2026-11-30T08:22:33.486890",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/ekskluzivno-privatno-imanje-sa-dvije-kuce-donji-kokoti-podgorica/": {
+    "ts": "2026-11-30T08:22:33.890567",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--90520": {
+    "ts": "2026-11-30T08:22:34.978983",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90518": {
+    "ts": "2026-11-30T08:22:36.464211",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-cetvorosoban-stan--90516": {
+    "ts": "2026-11-30T08:22:37.967494",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-39m2--stari-aerodrom-og84707740me": {
+    "ts": "2026-11-30T08:22:38.880083",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/ekskluzivno-privatno-imanje-sa-dvije-kuce---donji-kokoti--podgorica-og84707499me": {
+    "ts": "2026-11-30T08:22:38.880269",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--90513": {
+    "ts": "2026-11-30T08:22:39.495706",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-mali-smjestaj-u-budvi--90512": {
+    "ts": "2026-11-30T08:22:40.908246",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/plac-700m2-novo-selo-klikovace--90509": {
+    "ts": "2026-11-30T08:22:42.402322",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/poslovni-prostor-26m2-drac-podgorica--90505": {
+    "ts": "2026-11-30T08:22:43.892144",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Toka",
+      "oglas_link": "https://www.patuljak.me/oglas/poslovni-prostor-26m2-drac-podgorica--90505",
+      "lokacija": "Podgorica",
+      "cijena": "51000.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38269155195"
+      ],
+      "_opis": "Poslovni prostor 26m2, Drač,blizu Centra Podgorice, prizemlje. Nalazi se izmedju centra i Starog Aerodroma. Cijena 51.000€. Tel. 069 155 195",
+      "_count": 1
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/izdajem-namjestenu-garsonjeru-na-svetoj-vraci-dobr--90491": {
+    "ts": "2026-11-30T08:22:45.373494",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-55-m3-budva--90477": {
+    "ts": "2026-11-30T08:22:46.853105",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-garsonjeru--90462": {
+    "ts": "2026-11-30T08:22:48.327224",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Stefan",
+      "oglas_link": "https://www.patuljak.me/oglas/izdajem-garsonjeru--90462",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38267552258"
+      ],
+      "_opis": "Izdaje se garsonjera iza multikoma Parking pid rampom 067 55 22 58",
+      "_count": 1,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je veoma kratak i ne sadrži specifične ključne riječi koje bi jasno potvrdile vlasništvo ili rad agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodajem-plac-na-verusu--90455": {
+    "ts": "2026-11-30T08:22:49.803632",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Milka",
+      "oglas_link": "https://www.patuljak.me/oglas/prodajem-plac-na-verusu--90455",
+      "lokacija": "Podgorica",
+      "cijena": "35.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38269320728"
+      ],
+      "_opis": "???? PRODAJA PLACEVA – VERUŠA | JOŠ MALO JE OSTALO! ???? ISKORISTITE PRILIKU DOK SU PLACEVI DOSTUPNI PO SADAŠNJOJ CIJENI! Na prodaju placevi na Veruši, na veoma lijepoj i atraktivnoj lokaciji, udaljeni svega oko 500 metara vazdušne linije od odmarališta i u blizini Ribnjaka Vešović. ???? ODLIČNA LOKACIJA: - Placevi se nalaze uz glavni put. - Struja je dovedena do placeva. - Prelijep prirodni ambijent, idealan za odmor, vikendicu ili investiciju. - Mirna lokacija, uz dobru pristupačnost. ???? Površina placeva od 450 m² do 600 m². ???? Uredno vlasništvo 1/1 – čisti papiri. ???? Struja i pristup glavnom putu. ???? TRENUTNA CIJENA: 35 € po m² ⏳ JOŠ MALO JE OSTALO PO OVOJ CIJENI! Ko planira da kupi plac na Veruši, sada je pravo vrijeme da iskoristi ovu priliku. Cijena od 35 € po m² važi za trenutnu ponudu, dok nakon Nove godine planiramo korekciju cijena. Zato nemojte čekati da cijene porastu, pa da istu lokaciju plaćate skuplje. Oni koji reaguju na vrijeme imaju priliku da obezbijede svoj plac po povoljnijim uslovima! ➡️ Mogućnost kupovine više placeva u cjelini, za one koji žele veću površinu. ✨ Veruša pruža ono što je danas sve teže pronaći – čist planinski vazduh, netaknutu prirodu, mir i pravi ambijent za odmor i bijeg od gradske gužve. ???? Za informacije i dogovor: 069 320 728 ???? Iskoristite priliku i obezbijedite svoj plac na Veruši po trenutnoj cijeni od 35 € po m², jer nakon Nove godine slijedi korekcija cijena! ???? Lijepa lokacija. Uredni papiri. Struja. Pristup glav",
+      "_count": 1
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/garsonjera-iznajmljivanje--90450": {
+    "ts": "2026-11-30T08:22:51.273793",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Danko",
+      "oglas_link": "https://www.patuljak.me/oglas/garsonjera-iznajmljivanje--90450",
+      "lokacija": "Podgorica",
+      "cijena": "300.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdajem garsonjeru zenskoj osobi Agencije stop",
+      "_count": 1,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglašivač je naveo 'Agencije stop' i koristi lično ime, što jasno ukazuje na privatnog vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90447": {
+    "ts": "2026-11-30T08:22:52.800838",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--90446": {
+    "ts": "2026-11-30T08:22:54.289834",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90445": {
+    "ts": "2026-11-30T08:22:55.805711",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--90444": {
+    "ts": "2026-11-30T08:22:57.292843",
+    "status": "posrednik",
     "lead": null
   }
 }
