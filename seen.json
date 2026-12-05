@@ -1,891 +1,4 @@
 {
-  "https://www.pazar3.me/oglas/izdavanje-dvosoban-stan-54m-gintas-podgorica/3315588": {
-    "ts": "2026-11-27T08:30:02.739352",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/trosoban-stan-preko-morace-105m2--90122": {
-    "ts": "2026-11-27T08:30:10.152836",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-43m2-podgorica-drac/": {
-    "ts": "2026-11-27T08:30:10.568009",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/poslovni-prostor-preko-morace-60m2--90121": {
-    "ts": "2026-11-27T08:30:11.748428",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/podgorica-pod-ljubovic-jednosoban-stan-50-m--90120": {
-    "ts": "2026-11-27T08:30:13.304200",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-76m%c2%b2-podgorica-zeta/": {
-    "ts": "2026-11-27T08:30:13.817997",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/podgorica-zabjelo-stan-495-m--90119": {
-    "ts": "2026-11-27T08:30:14.875417",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-42m2-parking-tolosi-podgorica--90118": {
-    "ts": "2026-11-27T08:30:16.443794",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-33m%c2%b2-podgorica-zagoric/": {
-    "ts": "2026-11-27T08:30:17.134130",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/kuca-256m2-na-placu-460m2-zabjelo-podgorica--90117": {
-    "ts": "2026-11-27T08:30:17.988649",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-nov-stan-42m2-stari-aerodrom-podgorica--90116": {
-    "ts": "2026-11-27T08:30:19.541051",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-100m2-podgorica-kuci-2/": {
-    "ts": "2026-11-27T08:30:20.286900",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/opremljen-poslovni-prostor-23m2-parking-ljubovic--90115": {
-    "ts": "2026-11-27T08:30:21.084255",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-356m%c2%b2-podgorica-zagoric-2/": {
-    "ts": "2026-11-27T08:30:23.565554",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/nova-garsonjera-32m2-garaza-zagoric-podgorica--90114": {
-    "ts": "2026-11-27T08:30:24.130773",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-preko-morace-4--90113": {
-    "ts": "2026-11-27T08:30:25.691400",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-zabjelo-4/": {
-    "ts": "2026-11-27T08:30:26.867801",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-podgorica-centar-64m2--90112": {
-    "ts": "2026-11-27T08:30:27.255644",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-stari-aerodrom--90111": {
-    "ts": "2026-11-27T08:30:28.850521",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-89m2-podgorica-gorica-c-2/": {
-    "ts": "2026-11-27T08:30:30.307095",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-stari-aerodrom--90110": {
-    "ts": "2026-11-27T08:30:30.403201",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-podgorica-1-maj-91m2--90109": {
-    "ts": "2026-11-27T08:30:31.972434",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-dvosoban-stan-podgorica-zagoric-74m2--90108": {
-    "ts": "2026-11-27T08:30:33.542374",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-95m2-podgorica-preko-morace-2/": {
-    "ts": "2026-11-27T08:30:33.845195",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-podgorica-vezirov-most-116m2--90107": {
-    "ts": "2026-11-27T08:30:35.117108",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/pizdaje-se�strongjednosoban-namjesten-stanst--90106": {
-    "ts": "2026-11-27T08:30:37.001894",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-91m2-podgorica-1-maj-2/": {
-    "ts": "2026-11-27T08:30:37.149882",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/pstronginfrastruktura-strong-kompletno-obezb--90105": {
-    "ts": "2026-11-27T08:30:38.558794",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/pstronginfrastruktura-strong-kompletno-obezb--90104": {
-    "ts": "2026-11-27T08:30:40.102889",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-51m2-podgorica-zagoric/": {
-    "ts": "2026-11-27T08:30:40.472253",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/pstronginfrastruktura-strong-kompletno-obezb--90103": {
-    "ts": "2026-11-27T08:30:41.644081",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-poslovni-prostor-546m2-spuz-id-ml-180--90102": {
-    "ts": "2026-11-27T08:30:43.193941",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-104m2-podgorica-zabjelo/": {
-    "ts": "2026-11-27T08:30:43.803731",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90101": {
-    "ts": "2026-11-27T08:30:44.759833",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90100": {
-    "ts": "2026-11-27T08:30:46.373695",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-26m%c2%b2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-11-27T08:30:47.128400",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-imanja-82432-m-sa-tri-uknjizene-brvnare--90099": {
-    "ts": "2026-11-27T08:30:47.912333",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-urbanizovanog-zemljista-3768-m-sa-mogucn--90098": {
-    "ts": "2026-11-27T08:30:49.470169",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-35m2-podgorica-drac-2/": {
-    "ts": "2026-11-27T08:30:50.439892",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-opremljenog-poslovnog-prostora-17-m--90097": {
-    "ts": "2026-11-27T08:30:51.046225",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanje-dvosobnog-stana-stari-aerodrom-podgor--90096": {
-    "ts": "2026-11-27T08:30:52.624308",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-63m2-podgorica-drac-2/": {
-    "ts": "2026-11-27T08:30:53.848074",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90095": {
-    "ts": "2026-11-27T08:30:54.194299",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90094": {
-    "ts": "2026-11-27T08:30:55.816517",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-129m2-podgorica-donja-gorica-2/": {
-    "ts": "2026-11-27T08:30:57.188856",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90093": {
-    "ts": "2026-11-27T08:30:57.395021",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90092": {
-    "ts": "2026-11-27T08:30:58.968276",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-318m%c2%b2-podgorica-zlatica-2/": {
-    "ts": "2026-11-27T08:31:00.418326",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90091": {
-    "ts": "2026-11-27T08:31:00.538788",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90090": {
-    "ts": "2026-11-27T08:31:02.148459",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-zemljiste-397m%c2%b2-podgorica-donja-gorica-2/": {
-    "ts": "2026-11-27T08:31:03.768005",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90089": {
-    "ts": "2026-11-27T08:31:03.778798",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90088": {
-    "ts": "2026-11-27T08:31:05.371971",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90087": {
-    "ts": "2026-11-27T08:31:06.985343",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-54m2-podgorica-zelenika/": {
-    "ts": "2026-11-27T08:31:07.005822",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90086": {
-    "ts": "2026-11-27T08:31:08.569161",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-29m2-podgorica-city-kvart-4/": {
-    "ts": "2026-11-27T08:31:10.184890",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90085": {
-    "ts": "2026-11-27T08:31:11.817356",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-29m%c2%b2-podgorica-city-kvart-2/": {
-    "ts": "2026-11-27T08:31:13.348019",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90084": {
-    "ts": "2026-11-27T08:31:13.387852",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90083": {
-    "ts": "2026-11-27T08:31:14.982859",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90082": {
-    "ts": "2026-11-27T08:31:16.552602",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-29m2-podgorica-city-kvart-2/": {
-    "ts": "2026-11-27T08:31:16.740635",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90081": {
-    "ts": "2026-11-27T08:31:18.134791",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90080": {
-    "ts": "2026-11-27T08:31:19.759664",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-134m2-podgorica-tolosi-2/": {
-    "ts": "2026-11-27T08:31:20.077758",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90079": {
-    "ts": "2026-11-27T08:31:21.335937",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90078": {
-    "ts": "2026-11-27T08:31:22.913394",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-93m2-podgorica-city-kvart-2/": {
-    "ts": "2026-11-27T08:31:23.326108",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90077": {
-    "ts": "2026-11-27T08:31:24.489528",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90076": {
-    "ts": "2026-11-27T08:31:26.064309",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-120m2-podgorica-dalmatinska-2/": {
-    "ts": "2026-11-27T08:31:26.524132",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90075": {
-    "ts": "2026-11-27T08:31:27.651974",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90074": {
-    "ts": "2026-11-27T08:31:29.223244",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-54m2-podgorica-tuski-put-2/": {
-    "ts": "2026-11-27T08:31:29.848549",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90073": {
-    "ts": "2026-11-27T08:31:30.793647",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90072": {
-    "ts": "2026-11-27T08:31:32.367645",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-40m2-podgorica-drac/": {
-    "ts": "2026-11-27T08:31:33.073995",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90071": {
-    "ts": "2026-11-27T08:31:33.934088",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90070": {
-    "ts": "2026-11-27T08:31:35.553810",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-48m2-podgorica-krusevac-2/": {
-    "ts": "2026-11-27T08:31:36.418862",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90069": {
-    "ts": "2026-11-27T08:31:37.121791",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90068": {
-    "ts": "2026-11-27T08:31:38.695131",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-44m%c2%b2-podgorica-tolosi-2/": {
-    "ts": "2026-11-27T08:31:39.641203",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90067": {
-    "ts": "2026-11-27T08:31:40.257921",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90066": {
-    "ts": "2026-11-27T08:31:41.827291",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-43m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-11-27T08:31:43.137269",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90065": {
-    "ts": "2026-11-27T08:31:43.418191",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90064": {
-    "ts": "2026-11-27T08:31:44.987718",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-220m%c2%b2-podgorica-grbavci/": {
-    "ts": "2026-11-27T08:31:46.500079",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90063": {
-    "ts": "2026-11-27T08:31:46.555389",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90062": {
-    "ts": "2026-11-27T08:31:48.126480",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90061": {
-    "ts": "2026-11-27T08:31:49.718226",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-zabjelo-3/": {
-    "ts": "2026-11-27T08:31:49.773866",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/studio-apartman-u-novom-ekskluzivnom-kompleksu-u-s--90060": {
-    "ts": "2026-11-27T08:31:51.337574",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90059": {
-    "ts": "2026-11-27T08:31:52.906310",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-56m2-podgorica-zabjelo/": {
-    "ts": "2026-11-27T08:31:52.975624",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/dvosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90058": {
-    "ts": "2026-11-27T08:31:54.476704",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/trosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90057": {
-    "ts": "2026-11-27T08:31:56.041316",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-11-27T08:31:56.243329",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/trosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90056": {
-    "ts": "2026-11-27T08:31:57.625445",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/trosoban-stan-u-novom-ekskluzivnom-kompleksu-u-src--90055": {
-    "ts": "2026-11-27T08:31:59.193958",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-63m2-podgorica-preko-morace/": {
-    "ts": "2026-11-27T08:31:59.365137",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90054": {
-    "ts": "2026-11-27T08:32:00.763214",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90053": {
-    "ts": "2026-11-27T08:32:02.352477",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-40m2-podgorica-preko-morace/": {
-    "ts": "2026-11-27T08:32:02.745525",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90052": {
-    "ts": "2026-11-27T08:32:03.930634",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-u-novom-ekskluzivnom-kompleksu-u-s--90051": {
-    "ts": "2026-11-27T08:32:05.520422",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-momisici-jednosoban-stan-54-m%c2%b2/": {
-    "ts": "2026-11-27T08:32:05.983264",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosobnog-stana-43m-becici--90050": {
-    "ts": "2026-11-27T08:32:07.128858",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/najamizdavanje-kuca-76m-podgorica-zeta--90049": {
-    "ts": "2026-11-27T08:32:08.676268",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-stan-33m-podgorica-zagoric--90048": {
-    "ts": "2026-11-27T08:32:10.266074",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-100m2-podgorica-kuci--90047": {
-    "ts": "2026-11-27T08:32:11.819501",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-356m-podgorica-zagoric--90046": {
-    "ts": "2026-11-27T08:32:13.369575",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-42m2-podgorica-zabje--90045": {
-    "ts": "2026-11-27T08:32:14.916910",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-89m2-podgorica-gorica--90044": {
-    "ts": "2026-11-27T08:32:16.481802",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-95m2-podgorica-preko-m--90043": {
-    "ts": "2026-11-27T08:32:18.037703",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-91m2-podgorica-1-maj--90042": {
-    "ts": "2026-11-27T08:32:19.595467",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-51m2-podgorica-zagoric--90041": {
-    "ts": "2026-11-27T08:32:21.158947",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-104m2-podgorica-zabjelo--90040": {
-    "ts": "2026-11-27T08:32:22.702718",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-104m2-budva-becici--90039": {
-    "ts": "2026-11-27T08:32:24.255071",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-stan-26m-podgorica-stari-aerodrom--90038": {
-    "ts": "2026-11-27T08:32:25.805383",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-garsonjera-35m2-podgorica-drac--90037": {
-    "ts": "2026-11-27T08:32:27.356113",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-63m2-podgorica-drac--90036": {
-    "ts": "2026-11-27T08:32:28.905288",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-90m-zeta-zabljak-crnojevica--90035": {
-    "ts": "2026-11-27T08:32:30.449852",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-129m2-podgorica-donja-gorica--90034": {
-    "ts": "2026-11-27T08:32:32.040224",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-318m-podgorica-zlatica--90033": {
-    "ts": "2026-11-27T08:32:33.579361",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-zemljiste-397m-podgorica-donja-gor--90032": {
-    "ts": "2026-11-27T08:32:35.123910",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-54m2-podgorica-zelenik--90031": {
-    "ts": "2026-11-27T08:32:36.671044",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-garsonjera-29m2-podgorica-city-kvart--90030": {
-    "ts": "2026-11-27T08:32:38.246188",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-stan-29m-podgorica-city-kvart--90029": {
-    "ts": "2026-11-27T08:32:40.356540",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-garsonjera-29m2-podgorica-city-kvart--90028": {
-    "ts": "2026-11-27T08:32:41.913900",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-134m2-podgorica-tolosi--90027": {
-    "ts": "2026-11-27T08:32:43.488918",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-93m2-podgorica-city-kv--90026": {
-    "ts": "2026-11-27T08:32:45.119129",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-120m2-podgorica-dalmatinska--90025": {
-    "ts": "2026-11-27T08:32:46.667067",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-70m2-bar-misici--90024": {
-    "ts": "2026-11-27T08:32:48.233513",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-54m2-podgorica-tuski--90023": {
-    "ts": "2026-11-27T08:32:49.783598",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-40m2-podgorica-drac--90022": {
-    "ts": "2026-11-27T08:32:51.325410",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-48m2-podgorica-kruse--90021": {
-    "ts": "2026-11-27T08:32:52.878812",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-stan-44m-podgorica-tolosi--90020": {
-    "ts": "2026-11-27T08:32:54.430843",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-43m2-podgorica-stari--90019": {
-    "ts": "2026-11-27T08:32:55.983682",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-kuca-220m-podgorica-grbavci--90018": {
-    "ts": "2026-11-27T08:32:57.566320",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-42m2-podgorica-zabje--90017": {
-    "ts": "2026-11-27T08:32:59.127491",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-56m2-podgorica-zabje--90016": {
-    "ts": "2026-11-27T08:33:00.680427",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-42m2-podgorica-stari--90015": {
-    "ts": "2026-11-27T08:33:02.232716",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-63m2-podgorica-preko--90014": {
-    "ts": "2026-11-27T08:33:03.812435",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-40m2-podgorica--90013": {
-    "ts": "2026-11-27T08:33:05.378807",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodajem-ili-izdajem-poslovni-prostor--90007": {
-    "ts": "2026-11-27T08:33:06.908964",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--90003": {
-    "ts": "2026-11-27T08:33:08.488150",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--89999": {
-    "ts": "2026-11-27T08:33:10.045673",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--89998": {
-    "ts": "2026-11-27T08:33:11.635814",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/neuseljavan-dvosoban-stan-sa-parkingom--89993": {
-    "ts": "2026-11-27T08:33:13.209316",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Marina",
-      "oglas_link": "https://www.patuljak.me/oglas/neuseljavan-dvosoban-stan-sa-parkingom--89993",
-      "lokacija": "Podgorica",
-      "cijena": "700.00€",
-      "izvor": "Patuljak.me",
-      "telefoni": [],
-      "_opis": "Izdaje se neuseljavan, luksuzno opremljen dvosoban stan površine 70m2, sa pripadajućim parking mjestom u sklopu cijene. Novogradnja sa liftom na Zabjelu, kod Multikoma, tek useljena zgrada. Stan je u procesu opremanja, druga spavaća soba se oprema po želji budućih Zakupaca. Ugovor na minimum godinu dana obavezan. Viber whatsapp za više informacija.",
-      "_count": 1,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Ime je lično i tekst je informativan, ali nema jasnih indikatora poput 'izdaje vlasnik' ili agencijskih šifri i provizija."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.patuljak.me/oglas/nov-jednosoban-stanparking--89992": {
-    "ts": "2026-11-27T08:33:14.759101",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdajem-opremljen-dvosoban-stanstara-varospodgoric--89991": {
-    "ts": "2026-11-27T08:33:16.319775",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Bisera",
-      "oglas_link": "https://www.patuljak.me/oglas/izdajem-opremljen-dvosoban-stanstara-varospodgoric--89991",
-      "lokacija": "Podgorica",
-      "cijena": "750.00€",
-      "izvor": "Patuljak.me",
-      "telefoni": [],
-      "_opis": "",
-      "_count": 1
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--89988": {
-    "ts": "2026-11-27T08:33:17.876974",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--89987": {
-    "ts": "2026-11-27T08:33:19.471321",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--89986": {
-    "ts": "2026-11-27T08:33:21.038776",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--89985": {
-    "ts": "2026-11-27T08:33:22.600623",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--89984": {
-    "ts": "2026-11-27T08:33:24.163748",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdajem-poslovni-14-x-5-metara--89983": {
-    "ts": "2026-11-27T08:33:25.688906",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/prodajem-plac--89979": {
-    "ts": "2026-11-27T08:33:27.211034",
-    "status": "drugi_grad",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdajem-jednosoban-stan--89972": {
-    "ts": "2026-11-27T08:33:28.752428",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Milena",
-      "oglas_link": "https://www.patuljak.me/oglas/izdajem-jednosoban-stan--89972",
-      "lokacija": "Podgorica",
-      "cijena": "500.00€",
-      "izvor": "Patuljak.me",
-      "telefoni": [],
-      "_opis": "Izdajem namešten jednosoban stan na duži period.Slobodna od 1.12.",
-      "_count": 1
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.patuljak.me/oglas/izdavanje-poslovni-prostor-momisici-podgorica--89967": {
-    "ts": "2026-11-27T08:33:30.271232",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanjejednosoban-stancity-kvart--89964": {
-    "ts": "2026-11-27T08:33:31.844175",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanjegarsonjera-stari-aerodrom--89963": {
-    "ts": "2026-11-27T08:33:33.399670",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdaje-se-luksuzno-opremljen-jednosoban-stan-u-mas--89962": {
-    "ts": "2026-11-27T08:33:34.950500",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/jednosoban-stan-45m2-new-city--89961": {
-    "ts": "2026-11-27T08:33:36.506393",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-stan-povrsine-70m-u-naselju-zab--89960": {
-    "ts": "2026-11-27T08:33:38.070708",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanjegarsonjera-dalmatinska--89959": {
-    "ts": "2026-11-27T08:33:39.631907",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-preko-morace--89958": {
-    "ts": "2026-11-27T08:33:41.195421",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.patuljak.me/oglas/izdaje-se-jednosoban-stan-povrsine-43m-u-naselju-s--90178": {
     "ts": "2026-11-27T18:58:10.743590",
     "status": "posrednik",
@@ -6724,7 +5837,8 @@
         "razlog": "Ime oglašivača 'CITY' jasno ukazuje na naziv agencije za nekretnine, a ne na privatnog vlasnika."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-70-m--91234": {
     "ts": "2026-12-04T08:38:07.233130",
@@ -7063,7 +6177,8 @@
         "razlog": "Oglas je objavljen pod ličnim imenom i veoma je detaljan, ali nedostaju jasne oznake agencije ili potvrda o direktnoj prodaji od vlasnika."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.patuljak.me/oglas/izdavanjedvosoban-standrac--700029": {
     "ts": "2026-12-04T17:57:56.895082",
@@ -7301,7 +6416,8 @@
         "razlog": "Profesionalno formatiran tekst sa marketinškim tonom i ponudom više različitih parcela ukazuje na posrednika ili investitora."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.patuljak.me/oglas/poslovni-prostor-od-75-m-ul-princeze-ksenije-za--91367": {
     "ts": "2026-12-04T17:58:20.316318",
@@ -7488,6 +6604,540 @@
   },
   "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan--kod-vezirovog-mosta-og84758558me": {
     "ts": "2026-12-05T00:57:31.541774",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-krivi-most-45m--700183": {
+    "ts": "2026-12-05T09:02:11.069432",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-podgorica-zabjelo-98m2--700182": {
+    "ts": "2026-12-05T09:02:12.560221",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-89m2-podgorica-tuski-put/": {
+    "ts": "2026-12-05T09:02:12.765072",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-zemljiste-kotor-radanovici-7368m2--700181": {
+    "ts": "2026-12-05T09:02:14.046736",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-zemljiste-podgorica-donji-kokoti-3000m2--700180": {
+    "ts": "2026-12-05T09:02:15.540064",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-61m2-podgorica-preko-morace/": {
+    "ts": "2026-12-05T09:02:16.072100",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/pstrongprodajestrong�sestrong-jednosoban--700179": {
+    "ts": "2026-12-05T09:02:17.222616",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/pstrongprodajestrong�sestrong-jednosoban--700178": {
+    "ts": "2026-12-05T09:02:18.799823",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-37m2-podgorica-tolosi-2/": {
+    "ts": "2026-12-05T09:02:19.031814",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-garsonjera--zabjelo-og84760522me": {
+    "ts": "2026-12-05T09:02:19.767107",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/piperi-15e-og78462049me": {
+    "ts": "2026-12-05T09:02:19.767232",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "luka",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/piperi-15e-og78462049me",
+      "lokacija": "Podgorica",
+      "cijena": "25.00€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269889192"
+      ],
+      "_opis": "Opis oglasa Na 10 km od centra Podgorice na prodaju placevi od po 1000 m.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas sadrži lično ime i veoma kratak, neformalan tekst bez ikakvih profesionalnih oznaka ili šifri karakterističnih za agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-bandici-2000m2-og24007823me": {
+    "ts": "2026-12-05T09:02:19.767314",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Bbb",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-bandici-2000m2-og24007823me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267382923"
+      ],
+      "_opis": "Opis oglasa Priključak za vodu i struju, asfalt .",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je pseudonim, a opis je previše kratak bez jasnih indikatora za agenciju ili vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/pstrongprodajestrong�sestrong-jednosoban--700177": {
+    "ts": "2026-12-05T09:02:20.395315",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/pprodaje-se-stronglijepo-namjestena-garsonjera--700176": {
+    "ts": "2026-12-05T09:02:21.917284",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-46m2-podgorica-tolosi-2/": {
+    "ts": "2026-12-05T09:02:22.043810",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan-73m2-tuski-put-id-ml-18--700175": {
+    "ts": "2026-12-05T09:02:23.432485",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-5447-m-sa-pogledo--700174": {
+    "ts": "2026-12-05T09:02:24.960148",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-100m%c2%b2-podgorica-tolosi/": {
+    "ts": "2026-12-05T09:02:25.035701",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-6117-m-sa-pogledo--700173": {
+    "ts": "2026-12-05T09:02:26.493982",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-tolosi-2/": {
+    "ts": "2026-12-05T09:02:27.969681",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-6079-m-sa-pogledo--700172": {
+    "ts": "2026-12-05T09:02:28.009990",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-6172-m-sa-pogledo--700171": {
+    "ts": "2026-12-05T09:02:29.529378",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-82m2-podgorica-velje-brdo/": {
+    "ts": "2026-12-05T09:02:31.062749",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-6026-m-sa-pogledo--700170": {
+    "ts": "2026-12-05T09:02:31.075585",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-609-m-sa-pogledom--700169": {
+    "ts": "2026-12-05T09:02:32.584306",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-73m2-podgorica-tuski-put/": {
+    "ts": "2026-12-05T09:02:33.990435",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-5536-m-sa-pogledo--700168": {
+    "ts": "2026-12-05T09:02:34.083341",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-dvosoban-stan-7889-m-sa-pogledom--700167": {
+    "ts": "2026-12-05T09:02:35.595691",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-300m2-podgorica-zagoric-2/": {
+    "ts": "2026-12-05T09:02:37.052707",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-nov-jednosoban-stan-465-m-sa-pogledom--700166": {
+    "ts": "2026-12-05T09:02:37.113091",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-renovirana-namjestena-garsonjera-23-m--700165": {
+    "ts": "2026-12-05T09:02:38.611874",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-dalmatinska/": {
+    "ts": "2026-12-05T09:02:40.045452",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-jednosoban-stan-40-m-u-gornjoj-gorici--700164": {
+    "ts": "2026-12-05T09:02:40.103058",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-stan-45-m-preko-puta-hotela-q--700163": {
+    "ts": "2026-12-05T09:02:41.595138",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-300m2-podgorica-zabjelo/": {
+    "ts": "2026-12-05T09:02:42.983303",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-novi-dvosobni-stanovi-63026361-m-s--700162": {
+    "ts": "2026-12-05T09:02:43.122786",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4492-m-u-novom-komple--700161": {
+    "ts": "2026-12-05T09:02:44.638329",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-65m%c2%b2-podgorica-donja-gorica/": {
+    "ts": "2026-12-05T09:02:46.135211",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4497-m-u-novom-komple--700160": {
+    "ts": "2026-12-05T09:02:46.155900",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-51-m-u-novom-kompleks--700159": {
+    "ts": "2026-12-05T09:02:47.649942",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-dvosoban-stan-10907-m-u-novom-komplek--700158": {
+    "ts": "2026-12-05T09:02:49.154175",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-5078-m-u-novom-stambe--700157": {
+    "ts": "2026-12-05T09:02:50.652747",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-3074-m-u-novom-stambe--700156": {
+    "ts": "2026-12-05T09:02:52.182063",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-3152-m-u-novom-stambe--700155": {
+    "ts": "2026-12-05T09:02:53.700902",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4956-m-u-novom-stambe--700154": {
+    "ts": "2026-12-05T09:02:55.207755",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-5094-m-u-novom-stambe--700153": {
+    "ts": "2026-12-05T09:02:56.708264",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-5078-m-u-novom-stambe--700152": {
+    "ts": "2026-12-05T09:02:58.225769",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-3006-m-u-novom-stambe--700151": {
+    "ts": "2026-12-05T09:02:59.731765",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4745-m-u-novom-stambe--700150": {
+    "ts": "2026-12-05T09:03:01.298705",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-3152-m-u-novom-stambe--700149": {
+    "ts": "2026-12-05T09:03:02.835392",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4956-m-u-novom-stambe--700148": {
+    "ts": "2026-12-05T09:03:04.352417",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-5094-m-u-novom-stambe--700147": {
+    "ts": "2026-12-05T09:03:05.869372",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-5078-m-u-novom-stambe--700146": {
+    "ts": "2026-12-05T09:03:07.375780",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-8699-m-u-novom-stambe--700145": {
+    "ts": "2026-12-05T09:03:08.930082",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4745-m-u-novom-stambe--700144": {
+    "ts": "2026-12-05T09:03:10.458220",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-3152-m-u-novom-stambe--700143": {
+    "ts": "2026-12-05T09:03:12.015122",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-4580-m-u-novom-stambe--700142": {
+    "ts": "2026-12-05T09:03:13.530246",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-studio-apartman-2793-m-u-novom-stambe--700141": {
+    "ts": "2026-12-05T09:03:15.055467",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-dvosoban-stan-7633-m-u-novom-stambeno--700140": {
+    "ts": "2026-12-05T09:03:16.588807",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-jednosoban-stan-7743-m-u-novom-stambe--700139": {
+    "ts": "2026-12-05T09:03:18.104546",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-dvosoban-stan-9994-m-u-novom-stambeno--700138": {
+    "ts": "2026-12-05T09:03:19.623037",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-dvosoban-stan-113-m-sa-pogledom-na-mo--700137": {
+    "ts": "2026-12-05T09:03:21.167464",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-dvosoban-stan-94-m-sa-pogledom-na-mor--700136": {
+    "ts": "2026-12-05T09:03:22.657451",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-trosoban-stan-89m2-podgorica-tuski-p--700135": {
+    "ts": "2026-12-05T09:03:24.150832",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-37m2-podgoric--700134": {
+    "ts": "2026-12-05T09:03:25.666479",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-46m2-podgoric--700133": {
+    "ts": "2026-12-05T09:03:27.159155",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-stan-100m-podgorica-tolosi--700132": {
+    "ts": "2026-12-05T09:03:28.650184",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-50m2-podgoric--700131": {
+    "ts": "2026-12-05T09:03:30.140408",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-kuca-82m2-podgorica-velje-brdo--700130": {
+    "ts": "2026-12-05T09:03:31.619964",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-73m2-podgorica-tuski-p--700129": {
+    "ts": "2026-12-05T09:03:33.139578",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-kuca-300m2-podgorica-zagoric--700128": {
+    "ts": "2026-12-05T09:03:34.620177",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-50m2-podgoric--700127": {
+    "ts": "2026-12-05T09:03:36.114961",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-300m2-podgor--700126": {
+    "ts": "2026-12-05T09:03:37.586048",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-kuca-65m-podgorica-donja-go--700125": {
+    "ts": "2026-12-05T09:03:39.077706",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/usluzni-oglas-gradjevinski-radovi--700121": {
+    "ts": "2026-12-05T09:03:40.568735",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-u-centru-budve--700120": {
+    "ts": "2026-12-05T09:03:42.058337",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-stana-u-tivtu-odlicna-lokacija--700119": {
+    "ts": "2026-12-05T09:03:43.629034",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/trosobna-kuca-204m2-gornja-gorica--700118": {
+    "ts": "2026-12-05T09:03:45.114359",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700114": {
+    "ts": "2026-12-05T09:03:46.600509",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--700113": {
+    "ts": "2026-12-05T09:03:48.090880",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-59m2-blok-5-izdavanje--700109": {
+    "ts": "2026-12-05T09:03:49.578843",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700107": {
+    "ts": "2026-12-05T09:03:51.084274",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--700106": {
+    "ts": "2026-12-05T09:03:52.578245",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700105": {
+    "ts": "2026-12-05T09:03:54.072631",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700102": {
+    "ts": "2026-12-05T09:03:55.565560",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700100": {
+    "ts": "2026-12-05T09:03:57.071301",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700099": {
+    "ts": "2026-12-05T09:03:58.567125",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700097": {
+    "ts": "2026-12-05T09:04:00.053791",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700096": {
+    "ts": "2026-12-05T09:04:01.552375",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700094": {
+    "ts": "2026-12-05T09:04:03.045530",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--700093": {
+    "ts": "2026-12-05T09:04:04.563783",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700092": {
+    "ts": "2026-12-05T09:04:06.133863",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-namjestenu-garsonjeru-u-kuci--700089": {
+    "ts": "2026-12-05T09:04:07.603175",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Svetlana",
+      "oglas_link": "https://www.patuljak.me/oglas/izdajem-namjestenu-garsonjeru-u-kuci--700089",
+      "lokacija": "Podgorica",
+      "cijena": "270.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdaje se garsonjera Blok 6,kod teretane Hulk,Idea market,na duzi period ,svi sadrzaji u bikini.",
+      "_count": 1,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i neformalan tekst sa greškama, ali nema dovoljno konkretnih indikatora da se sa sigurnošću razlikuje privatni vlasnik od agenta."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-namjestena-garsonjera-povrsine-18-m--700086": {
+    "ts": "2026-12-05T09:04:09.099176",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-stara-varos--700085": {
+    "ts": "2026-12-05T09:04:10.590860",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan-u-izgradnji-povrsine-84-m--700084": {
+    "ts": "2026-12-05T09:04:12.073694",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan-u-izgradnji-povrsine-77-m--700083": {
+    "ts": "2026-12-05T09:04:13.573107",
     "status": "posrednik",
     "lead": null
   }
