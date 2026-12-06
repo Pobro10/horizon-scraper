@@ -235,7 +235,9 @@
       "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--700242": "2026-12-06T17:07:38.062824",
       "https://www.patuljak.me/oglas/prodaje-se-garsonjera--700241": "2026-12-06T17:07:39.559573",
       "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700240": "2026-12-06T17:07:41.060648",
-      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700238": "2026-12-06T17:07:44.040845"
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700238": "2026-12-06T17:07:44.040845",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700248": "2026-12-06T23:21:37.695468",
+      "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700247": "2026-12-06T23:21:39.184815"
     },
     "imena": [
       "Tvoj agent"
@@ -1989,7 +1991,7 @@
   },
   "38267498210": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-u-bloku-5-og78361251me": "2026-11-14T10:28:32.672317"
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-u-bloku-5-og78361251me": "2026-12-06T23:21:33.087053"
     },
     "imena": [
       "Miras"
@@ -2050,7 +2052,8 @@
       "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-podgorica-zabjelo-69m2--91342": "2026-12-04T08:36:42.600695",
       "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-krivi-most-45m--700183": "2026-12-05T09:02:11.069416",
       "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-podgorica-zabjelo-98m2--700182": "2026-12-05T09:02:12.560201",
-      "https://www.patuljak.me/oglas/izdavanje-trosoban-stan-podgorica-centar-150m2--700184": "2026-12-05T17:58:44.737188"
+      "https://www.patuljak.me/oglas/izdavanje-trosoban-stan-podgorica-centar-150m2--700184": "2026-12-05T17:58:44.737188",
+      "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-98-m2-ljubovic-podgorica--700279": "2026-12-06T23:21:22.740905"
     },
     "imena": [
       "Kvadrat nekretnine"
@@ -2335,7 +2338,6 @@
   },
   "38269457717": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/poslovni-prostori/makacin-mahala-zeta----og84325651me": "2026-11-06T20:54:13.470423",
       "https://www.oglasi.me/nekretnine/zemljiste/parking-renta-car-og84536757me": "2026-11-16T20:29:06.604729"
     },
     "imena": [
@@ -2395,14 +2397,6 @@
     },
     "imena": [
       "Mihajlo"
-    ]
-  },
-  "38267867525": {
-    "urls": {
-      "https://www.patuljak.me/oglas/prodaja-jednosobnog-stana-u-central-pointu--86853": "2026-11-06T20:53:56.720711"
-    },
-    "imena": [
-      "Most nekretnine"
     ]
   },
   "38268123495": {
@@ -2622,7 +2616,9 @@
   "38269690022": {
     "urls": {
       "https://www.patuljak.me/oglas/jednosoban-stan-48m2-city-kvart-izdavanje--87013": "2026-11-08T02:29:26.245059",
-      "https://www.patuljak.me/oglas/jednosoban-stan-59m2-blok-5-izdavanje--700109": "2026-12-05T09:03:49.578822"
+      "https://www.patuljak.me/oglas/jednosoban-stan-59m2-blok-5-izdavanje--700109": "2026-12-05T09:03:49.578822",
+      "https://www.patuljak.me/oglas/jednosoban-stan-46m2-tolosi-izdavanje--700302": "2026-12-06T23:21:18.235047",
+      "https://www.patuljak.me/oglas/jednosoban-stan-43m2-blok-9-izdavanje--700270": "2026-12-06T23:21:31.740135"
     },
     "imena": [
       "MI nekretnine"
@@ -2650,22 +2646,6 @@
     },
     "imena": [
       "Mario"
-    ]
-  },
-  "38267994683": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/zemljiste/prodaja--plac--2300-m---murtovina--podgorica-og84430074me": "2026-11-06T20:54:13.469800"
-    },
-    "imena": [
-      "Aleksandar"
-    ]
-  },
-  "38267184575": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeru-og84427644me": "2026-11-06T20:54:13.469958"
-    },
-    "imena": [
-      "Igor"
     ]
   },
   "38267254000": {
@@ -3359,7 +3339,7 @@
     "urls": {
       "https://www.oglasi.me/nekretnine/stanovi/city-key-45m2---450-e-og84586291me": "2026-11-29T17:50:13.620102",
       "https://www.oglasi.me/nekretnine/stanovi/central-point-70m2-sa-garaznim-njestom--og84677301me": "2026-12-06T07:30:14.197652",
-      "https://www.oglasi.me/nekretnine/stanovi/zabjelo-jednosoban-55m2-sa-svojim-parkingom-450-e-og84677153me": "2026-11-27T18:58:59.683856",
+      "https://www.oglasi.me/nekretnine/stanovi/zabjelo-jednosoban-55m2-sa-svojim-parkingom-450-e-og84677153me": "2026-12-06T23:21:33.086911",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--city-kvart-500e-og84761754me": "2026-12-05T17:58:46.385190",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--stari-aerodrom-450e-og84761855me": "2026-12-05T17:58:46.385369"
     },
@@ -3698,7 +3678,8 @@
     "urls": {
       "https://www.patuljak.me/oglas/poslovni-prostor-26m2-drac-podgorica--90505": "2026-11-30T08:22:43.892122",
       "https://www.patuljak.me/oglas/poslovni-prostor-kancelarija-12m2-preko-moracepri--91232": "2026-12-04T08:38:10.401374",
-      "https://www.patuljak.me/oglas/trosobna-kuca-204m2-gornja-gorica--700118": "2026-12-05T09:03:45.114336"
+      "https://www.patuljak.me/oglas/trosobna-kuca-204m2-gornja-gorica--700118": "2026-12-05T09:03:45.114336",
+      "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-40-m2-stari-ae--700266": "2026-12-06T23:21:33.234631"
     },
     "imena": [
       "Toka"
@@ -3883,6 +3864,38 @@
     },
     "imena": [
       "Igor"
+    ]
+  },
+  "382611506949": {
+    "urls": {
+      "https://www.oglasicg.me/kuca-na-prodaju-zemun-busije-7498.html": "2026-12-06T23:21:11.753993"
+    },
+    "imena": [
+      "ruzicasili"
+    ]
+  },
+  "38268177961": {
+    "urls": {
+      "https://www.patuljak.me/oglas/prodaja-stambeni-kontenjer-18-m2--700307": "2026-12-06T23:21:12.322767"
+    },
+    "imena": [
+      "Miki"
+    ]
+  },
+  "38267181046": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/kuce/izdaje-se-jednosoban-stan---gornja-gorica--podgorica--og84771205me": "2026-12-06T23:21:33.087020"
+    },
+    "imena": [
+      "Bojan"
+    ]
+  },
+  "38268022302": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/stanovi/izdajem-nov--moderno-opremljen--jednosoban-stan-u-mirnom-dijelu-zagorica---og84770474me": "2026-12-06T23:21:33.087084"
+    },
+    "imena": [
+      "Mladen"
     ]
   }
 }
