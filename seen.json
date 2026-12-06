@@ -1,96 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-300m2-podgorica-tolosi-2/": {
-    "ts": "2026-11-28T10:25:39.354666",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-47m2-podgorica-city-kvart-2/": {
-    "ts": "2026-11-28T10:25:42.641453",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me": {
-    "ts": "2026-11-28T10:25:44.035695",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Ivan",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me",
-      "lokacija": "Podgorica",
-      "cijena": "550.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267628289"
-      ],
-      "_opis": "Opis oglasa Izdajem lijepo opremljen jednosoban stan od 55m² u City kvartu, zgrada \"Beko\", naspram Super Voli.\n067/628-289",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas sadrži lično ime i neformalan tekst bez ikakvih agencijskih obilježja."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-52m%c2%b2-podgorica-city-kvart/": {
-    "ts": "2026-11-28T10:25:46.002162",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-trosoban-stan-100m2-podgorica-masline/": {
-    "ts": "2026-11-28T10:25:50.738147",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-zemljiste-5000m%c2%b2-podgorica-botun/": {
-    "ts": "2026-11-28T10:25:53.990382",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-52m2-podgorica-vezirov-most/": {
-    "ts": "2026-11-28T10:25:57.109461",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-64m2-podgorica-centar/": {
-    "ts": "2026-11-28T10:26:00.401077",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-stan-71m%c2%b2-podgorica-zagoric-2/": {
-    "ts": "2026-11-28T10:26:04.026064",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-82m2-podgorica-zabjelo/": {
-    "ts": "2026-11-28T10:26:07.294665",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-96m2-podgorica-zabjelo-2/": {
-    "ts": "2026-11-28T10:26:10.614452",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-48m2-podgorica-zagoric-2/": {
-    "ts": "2026-11-28T10:26:13.918769",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-101m2-podgorica-centar-2/": {
-    "ts": "2026-11-28T10:26:17.262335",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-70m%c2%b2-podgorica-stari-aerodrom/": {
-    "ts": "2026-11-28T10:26:20.646104",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-45m%c2%b2-podgorica-tolosi-2/": {
-    "ts": "2026-11-28T10:26:23.892495",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.patuljak.me/oglas/izdaje-se-kuca-200m2-golubovci-id-ml-1809--90325": {
     "ts": "2026-11-28T18:56:32.965947",
     "status": "drugi_grad",
@@ -6357,7 +6265,8 @@
         "razlog": "Korišćenje množine 'nas' u pozivu za kontakt i profesionalno struktuiran opis ukazuju na agenciju."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.patuljak.me/oglas/poslovni-prostor-1150-m-na-izdavanje-tolosi--700205": {
     "ts": "2026-12-06T07:30:03.520379",
@@ -6454,5 +6363,104 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700244": {
+    "ts": "2026-12-06T17:07:35.048267",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--700243": {
+    "ts": "2026-12-06T17:07:36.561417",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--700242": {
+    "ts": "2026-12-06T17:07:38.062842",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--700241": {
+    "ts": "2026-12-06T17:07:39.559590",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--700240": {
+    "ts": "2026-12-06T17:07:41.060665",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-47-m2-city-kvart-podgori--700239": {
+    "ts": "2026-12-06T17:07:42.545004",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mico",
+      "oglas_link": "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-47-m2-city-kvart-podgori--700239",
+      "lokacija": "Podgorica",
+      "cijena": "550.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38269195686"
+      ],
+      "_opis": "Izdajem jednosoban stan od 47m2 u City kvartu. Nalazi se na 4 spratu stambene zgade koja posjeduje dva velika lifta. Istocno je orjentisan i osvjetljen je tokom cijeloga dana, sto daje prijatan osjecaj dok boravite u njemu. Lokacija stana je na sto metara od trznog centra Big fashion. Restorani, supermarketi, knjizare, banke i ostali sadrzaji su na nekoliko metara od zgrade. Depozit u iznosu jedne mjesecne kirije i ugovor na godinu dana su obavezni. Broj telefona 069195686 I am letting a one-bedroom flat of 47m² in the City Quarter. It is on the fourth floor of a residential building which has two large lifts. It is east-facing and is lit throughout the day, which creates a pleasant atmosphere while you are in it. The flat is located 100 metres from the Big Fashion shopping centre. Restaurants, supermarkets, bookshops, banks and other amenities are just a few metres from the building. A deposit equivalent to one month’s rent and a one-year tenancy agreement are required. Tel number 069195686",
+      "_count": 1,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično, ali oglas ne sadrži jasne indikatore poput 'vlasnik' ili 'agencija' niti specifične šifre nekretnine."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--700238": {
+    "ts": "2026-12-06T17:07:44.040864",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/stan-za-izdavanje--700226": {
+    "ts": "2026-12-06T17:07:45.513870",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Sadik",
+      "oglas_link": "https://www.patuljak.me/oglas/stan-za-izdavanje--700226",
+      "lokacija": "Podgorica",
+      "cijena": "350.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdaje se garsonjera 33m2 (sa odvojenom sobom za spavanje), renovirana i do sad nekoriscena. Adresa Momišići, zgrada iza Palade, na dva minuta od Pravnog i Ekonomskog fakulteta, suda. Lokacija odlučna!",
+      "_count": 1,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime oglašivača i jednostavan, neformalan tekst bez agencijskih oznaka ukazuju na privatnog vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/premium-stan-za-izdavanje-og84767271me": {
+    "ts": "2026-12-06T17:07:46.074765",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Igor",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/premium-stan-za-izdavanje-og84767271me",
+      "lokacija": "Podgorica",
+      "cijena": "600.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268213003"
+      ],
+      "_opis": "Opis oglasa Izdajem nov, ekskluzivno urađen stan površine 40m2, na najatraktivnijoj lokaciji u Podgorici-Central point.\n\nStan se izdvaja po vrhunskom dizajnu enterijera, sofisticiranom estetikom i izuzetnom funkcionalnošću.\n\nStrukturu stana čine kuhinja, trpezarija, spavaća soba, kupatilo i ulazni hol.\n\nProstor je arhitektonski prilagođen uklanjanjem pregradnog zida, čime je postignut osjećaj prostranosti i maksimalna iskorišćenost kvadrature.\n\n\nPosebnu vrijednost stanu daju brojni ugradni plakari, namještaj izrađen po mjeri, pažljivo odabrani materijali, elegantni detalji i integrisana ambijentalna LED rasvjeta.\n\nSvaki segment enterijera osmišljen je sa posebnom pažnjom, stvarajući savršen spoj savremenog dizajna, luksuza i komfora.\n\nIdealan izbor za zakupce sa istančanim ukusom i visokim kriterijumima stanovanja.\n\nLokacija: Central point, Podgorica\nPovršina 40m2\nDostupaN: 01.01.2027.\nMjesečna zakupnina: 600 eura uz mogućnost pregovora\nKontakt:  WhatsApp & Viber   +38268213003    Igor",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je napisan veoma profesionalnim i marketinškim stilom, ali se navodi lično ime bez šifre ili naziva agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-44m2-budva-rozino--700218": {
+    "ts": "2026-12-06T17:07:47.000585",
+    "status": "drugi_grad",
+    "lead": null
   }
 }
