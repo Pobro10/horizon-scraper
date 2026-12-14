@@ -707,10 +707,16 @@ def ai_opis(lead: dict) -> str:
         if not key:
             return ""
         model = _gemini_kandidati(key)[0]
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                          headers={"x-goog-api-key": key}, timeout=GEMINI_TIMEOUT,
-                          json={"systemInstruction": {"parts": [{"text": OPIS_SYSTEM}]},
-                                "contents": [{"parts": [{"text": user}]}], "generationConfig": {"maxOutputTokens": 2048}})
+        for pokusaj in range(4):
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key}, timeout=GEMINI_TIMEOUT,
+                              json={"systemInstruction": {"parts": [{"text": OPIS_SYSTEM}]},
+                                    "contents": [{"parts": [{"text": user}]}], "generationConfig": {"maxOutputTokens": 2048}})
+            if r.status_code not in (429, 503) or pokusaj == 3:
+                break
+            # besplatni nivo: previse zahtjeva u minuti, sacekaj pa ponovi (20, 40, 60 s)
+            log.info("AI opis: Gemini %s, ponavljam za %d s.", r.status_code, 20 * (pokusaj + 1))
+            time.sleep(20 * (pokusaj + 1))
         r.raise_for_status()
         return "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]).strip()
     except Exception as e:
@@ -944,6 +950,7 @@ def _blokada_reset(sajt: str) -> None:
     with _SEEN_LOCK:
         if SEEN.pop(f"__blokada__{sajt}", None):
             log.info("ℹ  %s opet odgovara, blokada prošla.", sajt)
+        SEEN.pop(f"__nula__{sajt}", None)
 
 
 def send_warning_email(sajt: str, fail_count: int, total: int, detalj: str = "",
@@ -955,6 +962,16 @@ def send_warning_email(sajt: str, fail_count: int, total: int, detalj: str = "",
     if not (SEND_EMAIL or MAIL_PROZOR):
         log.info("Upozorenje za %s se ne šalje (SEND_EMAIL=false).", sajt)
         return
+    if vrsta == "selektori" and total == 0:
+        # sajt zna jednom vratiti praznu stranicu (12.12 Patuljak, vec sljedeci run 353 oglasa):
+        # mejl tek kad se 0 oglasa ponovi u dva runa zaredom
+        k_nula = f"__nula__{sajt}"
+        with _SEEN_LOCK:
+            prije = (SEEN.get(k_nula) or {}).get("ts")
+        if not prije:
+            seen_record(k_nula, "nula")
+            log.warning("⚠  %s: 0 oglasa u ovom runu; mejl tek ako se ponovi i u sljedećem.", sajt)
+            return
     od = ""
     if vrsta == "http":
         k_blok = f"__blokada__{sajt}"
