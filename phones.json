@@ -550,8 +550,6 @@
   },
   "38268068531": {
     "urls": {
-      "https://www.patuljak.me/oglas/central-point-70m2-dvosoban-stan--88415": "2026-11-17T13:24:49.931718",
-      "https://www.patuljak.me/oglas/premium-kvart-75m2-dvosoban-stan--88414": "2026-11-17T13:24:51.497750",
       "https://www.patuljak.me/oglas/zabjelo-69m2-dvosoban-stan--88606": "2026-11-18T13:57:43.261384",
       "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-82-m-preko-morace-podgoric--88957": "2026-11-20T20:18:06.526164",
       "https://www.patuljak.me/oglas/stan-82-m-na-prodaju-preko-morace-podgorica--88957": "2026-11-21T02:15:05.314733",
@@ -607,8 +605,6 @@
   },
   "38268321550": {
     "urls": {
-      "https://www.patuljak.me/oglas/jednosoban-stan-54m2-zagoric-izdavanje--88418": "2026-11-17T13:24:44.333255",
-      "https://www.patuljak.me/oglas/dvosobna-kuca-100m2-donji-kokoti-izdavanje--88416": "2026-11-17T13:24:48.377361",
       "https://www.patuljak.me/oglas/poslovni-prostor-46-m-na-prodaju-centar-podg--89510": "2026-11-24T17:44:30.784935",
       "https://www.patuljak.me/oglas/poslovni-prostor-46-m-na-izdavanje-centar-po--89510": "2026-11-25T02:28:59.400813",
       "https://www.patuljak.me/oglas/plac-580m2-donja-gorica-prodaja--89701": "2026-11-25T12:52:59.911906",
@@ -1370,9 +1366,6 @@
   "38268156405": {
     "urls": {
       "https://www.oglasi.me/nekretnine/zemljiste/plac-1139m2--donji-kokoti-og84477111me": "2026-11-26T15:15:09.212140",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-53m2--ljubovic-og84543406me": "2026-11-17T13:25:13.946053",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-53m2--stari-aerodrom-og84544087me": "2026-11-17T13:25:13.946265",
-      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-80m2--zabjelo-og84541035me": "2026-11-17T13:25:13.946596",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-42m2--centar-podgorica-og84558113me": "2026-11-18T13:58:26.926191",
       "https://www.oglasi.me/nekretnine/kuce/kuca-96m2--zabjelo-og84557849me": "2026-11-18T13:58:26.931412",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-48m2--tuski-put-og84556180me": "2026-11-18T13:58:26.931591",
@@ -1475,7 +1468,16 @@
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-43m2--centar-podgorica-og84876428me": "2026-12-16T12:23:40.796532",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-68m2--central-point-og84881161me": "2026-12-16T21:44:00.014619",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-50m2--ljubovic-og84886264me": "2026-12-17T09:48:17.981832",
-      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-54m2--centar-podgorica-og84886089me": "2026-12-17T09:48:17.981948"
+      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-54m2--centar-podgorica-og84886089me": "2026-12-17T09:48:17.981948",
+      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-73m2--tuski-put-og84887544me": "2026-12-17T16:33:58.901916",
+      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-38m2--stari-aerodrom-og84888508me": "2026-12-17T16:33:58.902018",
+      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-40m2--stari-aerodrom-og84888719me": "2026-12-17T16:33:58.902067",
+      "https://www.oglasi.me/nekretnine/kuce/kuca-128m2--stari-aerodrom-og85000051me": "2026-12-17T16:33:58.902114",
+      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-64m2--gornja-gorica-og84887796me": "2026-12-17T16:33:58.902251",
+      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-45m2--city-kvart-og85001273me": "2026-12-17T16:33:58.902296",
+      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-70m2--donja-gorica-og85002090me": "2026-12-17T16:33:58.902343",
+      "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-51m2--zagoric-og84887140me": "2026-12-17T16:33:58.902421",
+      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-85m2--konik-og84887087me": "2026-12-17T16:33:58.902469"
     },
     "imena": [
       "Kvart Nekretnine"
@@ -1533,13 +1535,6 @@
   },
   "38267090210": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-namjesten-dvosoban-stan-povrsine-86m--u-stambenom-kompleksu-emerald-garden--u-naselju-zagoric--podgorica--og84545152me": "2026-11-17T13:25:13.945568",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-namjesten-jednosoban-stan-povrsine-45m--u-city-kvartu--u-zgradi-investitora-acton--podgorica--og84544525me": "2026-11-17T13:25:13.945878",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-53m--u-naselju-ljubovic--podgorica--u-zgradi-investitora-gradnja-promet--og84544323me": "2026-11-17T13:25:13.946118",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-55m--u-izgradnji--u-naselju-zabjelo--podgorica--og84543671me": "2026-11-17T13:25:13.946168",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-56m--u-izgradnji--na-zabjelu-u-podgorici--og84543815me": "2026-11-17T13:25:13.946215",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-43m--u-naselju-stari-aerodrom--podgorica--og84544133me": "2026-11-17T13:25:13.946313",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-kompletno-namjesten-jednosoban-stan-povrsine-47m--u-city-kvartu--podgorica--u-zgradi-investitora-acton--og84541570me": "2026-11-17T13:25:13.946484",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-nenamjesten-dvosoban-stan-povrsine-90m--u-naselju-stari-aerodrom--podgorica--u-zgradi-investitora-dadi-gradnja--og84546308me": "2026-11-17T22:23:06.349573",
       "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan-povrsine-56m-u-izgradnji--88443": "2026-11-17T22:23:20.976467",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-opremljena-garsonjera-povrsine-23m--u-naselju-zabjelo--podgorica--u-stambenom-kompleksu-garden-complex--og84558076me": "2026-11-18T13:58:26.926070",
@@ -1741,7 +1736,14 @@
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-56m--u-naselju-zagoric--podgorica--og84881224me": "2026-12-16T21:44:00.014418",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-56m--u-izgradnji--u-naselju-zabjelo--podgorica--og84880684me": "2026-12-16T21:44:00.014538",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--ljubovic--podgorica--og84886681me": "2026-12-17T09:48:17.981558",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og84886447me": "2026-12-17T09:48:17.981739"
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og84886447me": "2026-12-17T09:48:17.981739",
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-72-5m--u-naselju-zabjelo--podgorica--u-zgradi-investitora-gradnja-promet--og84887232me": "2026-12-17T16:33:58.901630",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-42m--u-naselju-stari-aerodrom--podgorica--og84887351me": "2026-12-17T16:33:58.901757",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-stan-povrsine-48m--u-naselju-new-city--podgorica--u-zgradi-investitora-kips--og84887445me": "2026-12-17T16:33:58.901856",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-51m--u-naselju-ljubovic--podgorica--og84888324me": "2026-12-17T16:33:58.901969",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-52m---sa-dodatnih-10m--terase--u-stambenom-objektu-casa-imperia--u-naselju-zabjelo--podgorica--og85000813me": "2026-12-17T16:33:58.902159",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-43m--u-naselju-zabjelo--podgorica--u-novogradnji-investitora-cg-gradnja--og85001092me": "2026-12-17T16:33:58.902206",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m--u-stambenom-kompleksu-city-kej--u-naselju-zagoric--podgorica--og84886839me": "2026-12-17T16:33:58.902513"
     },
     "imena": [
       "Prestige",
@@ -2032,8 +2034,6 @@
   "38267070801": {
     "urls": {
       "https://www.oglasi.me/nekretnine/poslovni-prostori/prodaje-se-poslovni-prostor-47m2--zabjelo--podgorica-og84404421me": "2026-11-23T21:23:10.987687",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-moderno-namjesten-dvosoban-stan-69m2--master-kvart--podgorica-og84543042me": "2026-11-17T13:25:13.945974",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-namjesten-jednosoban-stan-40m2--pored-mall-of-montenegro-trznog-centra-og84542261me": "2026-11-17T13:25:13.946403",
       "https://www.patuljak.me/oglas/izdaje-se-namjesten-jednosoban-stan-40m2-pored-mal--88433": "2026-11-17T22:23:29.625389",
       "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-opremljen-kancelarijski-prostor-35m2--preko-morace-og84603703me": "2026-11-21T17:30:44.698376",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban--lijepo-namjesten-stan--city-kej--zgrada-zetagradnja-og84603086me": "2026-11-21T17:30:44.698577",
@@ -2550,10 +2550,6 @@
   },
   "38267874663": {
     "urls": {
-      "https://www.patuljak.me/oglas/zagoric-jednosoban-45-m2-izdavanje--88421": "2026-11-17T13:24:39.614929",
-      "https://www.patuljak.me/oglas/zabjelo-poslovni-prostor-91-m2-izdavanje--88420": "2026-11-17T13:24:41.154556",
-      "https://www.patuljak.me/oglas/zagoric-jednosoban-44-m2-prodaja--88419": "2026-11-17T13:24:42.715925",
-      "https://www.patuljak.me/oglas/zabjelo-jednosoban-40-m2-izdavanje--88417": "2026-11-17T13:24:45.892265",
       "https://www.patuljak.me/oglas/malo-brdo-garsonjera-30-m2-izdavanje--88605": "2026-11-18T13:57:44.794648",
       "https://www.patuljak.me/oglas/zabjelo-garaonjera-23-m2-izdavanje--88788": "2026-11-19T13:04:17.985713",
       "https://www.patuljak.me/oglas/zabjelo-poslovni-prostor-46-m2-izdavanje--88787": "2026-11-19T13:04:19.538603",
@@ -2636,7 +2632,6 @@
   },
   "38267111123": {
     "urls": {
-      "https://www.patuljak.me/oglas/kuca-300m2-tolosi--88405": "2026-11-17T13:25:05.472250",
       "https://www.patuljak.me/oglas/kuca-300m2-tolosi--89120": "2026-11-21T17:30:32.122112",
       "https://www.patuljak.me/oglas/kuca-300m2-tolosi--90340": "2026-11-29T08:46:34.657210",
       "https://www.patuljak.me/oglas/kuca-300m2-tolosi--91360": "2026-12-04T17:58:31.943943",
@@ -2648,7 +2643,7 @@
   },
   "38269832157": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me": "2026-11-22T19:39:03.213723"
+      "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me": "2026-12-17T16:33:58.902596"
     },
     "imena": [
       "Veljo"
@@ -2700,7 +2695,6 @@
   },
   "38267943000": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/kuce/luksuzno-opremljena-kuca-dostupna-je-za-zakup-og78154098me": "2026-11-17T13:25:13.946363",
       "https://www.patuljak.me/oglas/luksuzno-opremljena-kuca-sa-4-stambene-jedinice-do--88439": "2026-11-17T22:23:26.141304"
     },
     "imena": [
@@ -2709,7 +2703,6 @@
   },
   "38269303663": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-40m2--iza-multicoma--zabjelo-og84540695me": "2026-11-17T13:25:13.946565",
       "https://www.oglasi.me/nekretnine/kuce/montazna-kuca-90m2--zelenika-og84851744me": "2026-12-13T17:39:34.656462"
     },
     "imena": [
@@ -3387,7 +3380,7 @@
   },
   "38268019600": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-u-city-kvartu-og78388561me": "2026-12-05T00:57:31.541715"
+      "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-u-city-kvartu-og78388561me": "2026-12-17T16:33:58.902389"
     },
     "imena": [
       "Korisnik"
