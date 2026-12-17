@@ -5883,5 +5883,36 @@
     "ts": "2026-12-16T21:44:00.014627",
     "status": "posrednik",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/jednosoban-namjesten-stan-51m2-zabjelo-podgorica/": {
+    "ts": "2026-12-17T02:24:00.339352",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/ikuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199": {
+    "ts": "2026-12-17T02:24:02.265462",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Stanovi Apartmani Podgorica",
+      "oglas_link": "https://www.pazar3.me/oglas/ikuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199",
+      "lokacija": "Podgorica",
+      "cijena": "",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38267161616"
+      ],
+      "_opis": "Kuća za izdavanje Podgorica | Dvosobna kuća sa dvorištem, Masline Izdaje se komforna, potpuno namještena dvosobna kuća površine 80 m² u Maslinama, preko puta hotela Holiday, na svega 1,5 km od samog centra Podgorice. Nalazi se na prostranom imanju od 1.200 m², što pruža rijedak spoj mira, privatnosti i blizine grada. Dostupna je i za kratkoročni najam. Kuća ima dvije spavaće sobe, prostran dnevni boravak, kuhinju, kupatilo, balkon, ostavu i podrum. Kuća je djelimično renovirana: uređeno je kupatilo i drugi dijelovi kuće, a zidovi unutra i spolja su okrečeni. Na raspolaganju su privatni parking za više vozila i uređeno dvorište sa voćnjakom u kojem rastu smokve, nar, divlji šipak i drugo bilje. U neposrednoj blizini su prodavnice, supermarketi, škola i javni prevoz, što lokaciju čini izuzetno praktičnom za svakodnevni život. Idealna je za sve koji cijene mir, prostor i boravak u prirodi, a žele biti na nekoliko minuta od centra grada. 📞 Za više informacija i zakazivanje razgledanja, slobodno nas kontaktirajte. T: +382 67 16 16 16 WhatsApp, Viber, Telegram E: info@rentastanovi.com",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Naziv oglašivača, profesionalna email adresa i upotreba prvog lica množine jasno ukazuju na agenciju ili firmu za izdavanje."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/jednosoban-lijepo-namjesten-stan-50m2-master-kvart-podgorica/": {
+    "ts": "2026-12-17T02:24:03.292508",
+    "status": "posrednik",
+    "lead": null
   }
 }
