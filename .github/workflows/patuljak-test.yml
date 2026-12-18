@@ -1,0 +1,28 @@
+name: patuljak-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          U=https://www.patuljak.me/c/nekretnine/namjena-sve/strana-1
+          echo "== DNS"; dig +short www.patuljak.me A; dig +short patuljak.me A; dig +short www.patuljak.me AAAA; dig +short NS patuljak.me
+          for x in "https://www.patuljak.me/" "https://patuljak.me/" "$U" "https://www.patuljak.me/c/nekretnine" "http://www.patuljak.me/"; do
+            echo "== curl $x"; curl -sS -o /dev/null -m 20 -w "%{http_code} -> %{redirect_url} ip=%{remote_ip} v=%{http_version}\n" "$x" 2>&1
+          done
+          echo "== curl chrome headers"; curl -sS -o /dev/null -m 20 -w "%{http_code}\n" -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" -H "Accept-Language: sr,en;q=0.8" "$U" 2>&1
+          echo "== curl http1.1 -v"; curl -sv -o /dev/null -m 20 --http1.1 "$U" 2>&1 | grep -E "Connected|SSL connection|ALPN|HTTP/|server:|Server:|cf-ray|Empty|closed|error" | head -20
+          echo "== headers home"; curl -sI -m 20 https://www.patuljak.me/ 2>&1 | head -15
+          pip -q install requests curl_cffi
+          python3 - <<'P'
+          import requests
+          U="https://www.patuljak.me/c/nekretnine/namjena-sve/strana-1"
+          for h in [{}, {"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Accept":"text/html,*/*","Accept-Language":"sr,en;q=0.8"}]:
+              try:
+                  r=requests.get(U,headers=h,timeout=20); print("requests",r.status_code,r.url,len(r.text))
+              except Exception as e: print("requests ERR",e)
+          from curl_cffi import requests as cr
+          try:
+              r=cr.get(U,impersonate="chrome",timeout=20); print("curl_cffi chrome",r.status_code,r.url,len(r.text)); print(r.text[:300])
+          except Exception as e: print("cffi ERR",e)
+          P
