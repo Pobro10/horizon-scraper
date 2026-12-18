@@ -4,10 +4,11 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          U=https://www.patuljak.me/c/nekretnine/namjena-sve/strana-1
+      - shell: bash {0}
+        run: |
+          U=https://patuljak.me/c/nekretnine/namjena-sve/strana-1
           echo "== DNS"; dig +short www.patuljak.me A; dig +short patuljak.me A; dig +short www.patuljak.me AAAA; dig +short NS patuljak.me
-          for x in "https://www.patuljak.me/" "https://patuljak.me/" "$U" "https://www.patuljak.me/c/nekretnine" "http://www.patuljak.me/"; do
+          for x in "$U" "https://patuljak.me/c/nekretnine" "https://www.patuljak.me/c/nekretnine" "http://patuljak.me/c/nekretnine/namjena-sve/strana-1"; do
             echo "== curl $x"; curl -sS -o /dev/null -m 20 -w "%{http_code} -> %{redirect_url} ip=%{remote_ip} v=%{http_version}\n" "$x" 2>&1
           done
           echo "== curl chrome headers"; curl -sS -o /dev/null -m 20 -w "%{http_code}\n" -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" -H "Accept-Language: sr,en;q=0.8" "$U" 2>&1
@@ -16,7 +17,7 @@ jobs:
           pip -q install requests curl_cffi
           python3 - <<'P'
           import requests
-          U="https://www.patuljak.me/c/nekretnine/namjena-sve/strana-1"
+          U="https://patuljak.me/c/nekretnine/namjena-sve/strana-1"
           for h in [{}, {"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36","Accept":"text/html,*/*","Accept-Language":"sr,en;q=0.8"}]:
               try:
                   r=requests.get(U,headers=h,timeout=20); print("requests",r.status_code,r.url,len(r.text))
