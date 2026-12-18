@@ -4837,5 +4837,36 @@
     },
     "p": 1,
     "o": 1
+  },
+  "__upozorenje__Patuljak.me__http": {
+    "ts": "2026-12-18T06:34:29.937375",
+    "status": "upozorenje",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199": {
+    "ts": "2026-12-18T06:34:30.274273",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Stanovi Apartmani Podgorica",
+      "oglas_link": "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199",
+      "lokacija": "Podgorica",
+      "cijena": "",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38267161616"
+      ],
+      "_opis": "Kuća za izdavanje Podgorica | Dvosobna kuća sa dvorištem, Masline Izdaje se komforna, potpuno namještena dvosobna kuća površine 80 m² u Maslinama, preko puta hotela Holiday, na svega 1,5 km od samog centra Podgorice. Nalazi se na prostranom imanju od 1.200 m², što pruža rijedak spoj mira, privatnosti i blizine grada. Dostupna je i za kratkoročni najam. Kuća ima dvije spavaće sobe, prostran dnevni boravak, kuhinju, kupatilo, balkon, ostavu i podrum. Opremljena je klimom i šporetom na drva. Kuća je djelimično renovirana: uređeno je kupatilo i drugi dijelovi kuće, a zidovi unutra i spolja su okrečeni. Na raspolaganju su privatni parking za više vozila i uređeno dvorište sa voćnjakom u kojem rastu smokve, jabuke, pitomi i divlji šipak i drugo bilje. U neposrednoj blizini su prodavnice, supermarketi, škola i javni prevoz, što lokaciju čini izuzetno praktičnom za svakodnevni život. Idealna je za sve koji cijene mir, prostor i boravak u prirodi, a žele biti na nekoliko minuta od centra grada. 📞 Za više informacija i zakazivanje razgledanja, slobodno nas kontaktirajte. Tel: +382 67 16 16 16 (WhatsApp & Viber) E: info@rentastanovi.com",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Ime oglašivača i profesionalna email adresa jasno ukazuju na firmu ili servis za nekretnine."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/poslovni-prostor-41m2-preko-morace-podgorica/": {
+    "ts": "2026-12-18T06:34:31.333121",
+    "status": "posrednik",
+    "lead": null
   }
 }
