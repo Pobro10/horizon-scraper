@@ -300,7 +300,6 @@
   },
   "382670007300": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stan-master-kvart--88649": "2026-11-18T21:56:19.053815",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-stari-aerodrom--88689": "2026-11-19T03:27:11.155006",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-centar--88687": "2026-11-19T03:27:12.629331",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-gornja-gorica--88686": "2026-11-19T03:27:14.108599",
@@ -1055,7 +1054,6 @@
   },
   "382670007100": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdavanjedvosoban-stan-master-kvart--88649": "2026-11-18T21:56:19.053826",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-stari-aerodrom--88689": "2026-11-19T03:27:11.155017",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-centar--88687": "2026-11-19T03:27:12.629343",
       "https://www.patuljak.me/oglas/izdavanjejednosoban-stan-gornja-gorica--88686": "2026-11-19T03:27:14.108610",
@@ -1307,7 +1305,6 @@
   "38268156405": {
     "urls": {
       "https://www.oglasi.me/nekretnine/zemljiste/plac-1139m2--donji-kokoti-og84477111me": "2026-11-26T15:15:09.212140",
-      "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-85m2--zabjelo-og84560212me": "2026-11-18T21:56:33.660320",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-82m2--preko-morace-og84567725me": "2026-11-19T13:04:42.640895",
       "https://www.oglasi.me/nekretnine/stanovi/garsonjera-31m2--city-kvart-og84567351me": "2026-11-19T13:04:42.640956",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-57m2--stari-aerodrom-og84570172me": "2026-11-19T21:32:58.821523",
@@ -1473,8 +1470,6 @@
   },
   "38267090210": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-66m2-u-izgradnji--u-jednom-od-najatraktivnijih-novih-projekata-na-starom-aerodromu---dadi-plaza--og84561323me": "2026-11-18T21:56:33.659748",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-62m2-u-izgradnji--u-jednom-od-najatraktivnijih-novih-projekata-na-starom-aerodromu---dadi-plaza--og84561100me": "2026-11-18T21:56:33.659983",
       "https://www.patuljak.me/oglas/prodaje-se-polunamjesten-jednosoban-stan-povrsine--88795": "2026-11-19T13:04:11.648704",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-polunamjesten-jednosoban-stan-povrsine-44m--u-naselju-pobrezje--podgorica--og84567555me": "2026-11-19T13:04:42.640690",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-71-m2-u-izgradnji--u-jednom-od-najatraktivnijih-novih-projekata-na-starom-aerodromu---dadi-plaza--og84567414me": "2026-11-19T13:04:42.640825",
@@ -2343,9 +2338,6 @@
   },
   "38267447444": {
     "urls": {
-      "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-52-m2-tolosi-podgorica--88639": "2026-11-18T21:56:28.065925",
-      "https://www.patuljak.me/oglas/prodajem-novu-garsonjeru-35m2-gorica-c--88635": "2026-11-18T21:56:32.549556",
-      "https://www.patuljak.me/oglas/izdajem-garsonjeru-30m2-iza-delte-kod-klinickog-ce--88633": "2026-11-18T21:56:34.045634",
       "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-50m2-stari-aerodrom--91062": "2026-12-03T13:25:38.699241"
     },
     "imena": [
@@ -2649,19 +2641,10 @@
   },
   "38267007717": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/stanovi/prodaja---kompletno-opremljen-dvosoban-stan-72-5-m----zabjelo-og84560082me": "2026-11-18T21:56:33.660213",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--novogradnja--73m2--zabjelo-og84836670me": "2026-12-11T20:52:01.329830"
     },
     "imena": [
       "Sara"
-    ]
-  },
-  "38269999291": {
-    "urls": {
-      "https://www.oglasi.me/nekretnine/kuce/izdajem-kucu-sa-dva-dvosobna-namjestena-stana-71-i-79m2----og84560122me": "2026-11-18T21:56:33.660272"
-    },
-    "imena": [
-      "Mladen"
     ]
   },
   "38268054898": {
@@ -3827,6 +3810,14 @@
     },
     "imena": [
       "Mićo"
+    ]
+  },
+  "38267025887": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/stanovi/izdajem-vecu-garsonjeru-u-blitzing-city-kvarta--og78880653me": "2026-12-18T22:46:45.190375"
+    },
+    "imena": [
+      "Darko"
     ]
   }
 }

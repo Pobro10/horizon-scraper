@@ -4435,5 +4435,37 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-gornja-gorica-jednosoban-stan-50-m%c2%b2/": {
+    "ts": "2026-12-18T22:46:34.194360",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-zagoric-jednosoban-stan-41-m%c2%b2-2/": {
+    "ts": "2026-12-18T22:46:37.168594",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-vecu-garsonjeru-u-blitzing-city-kvarta--og78880653me": {
+    "ts": "2026-12-18T22:46:45.190394",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Darko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-vecu-garsonjeru-u-blitzing-city-kvarta--og78880653me",
+      "lokacija": "Podgorica",
+      "cijena": "270.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267025887"
+      ],
+      "_opis": "Opis oglasa Izdajem vecu garsonjeru, u blizini city kvarta, iza novih Kipsovih zgrada \nPogodna je I za 2 osobe, u cijenu ukljuceni kablovska tv, internet i voda \nStruja se placa posebno",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime oglašivača i jednostavan, neformalan opis bez agencijskih obilježja ukazuju na privatnog vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
