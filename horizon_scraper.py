@@ -1464,8 +1464,11 @@ def _parse_patuljak_listing(url: str) -> dict | str | None:
     r = get(url)
     if r is None:
         return None
+    return _parse_patuljak_html(url, r.text)
 
-    soup      = BeautifulSoup(r.text, "lxml")
+
+def _parse_patuljak_html(url: str, html: str) -> dict | str:
+    soup      = BeautifulSoup(html, "lxml")
     page_text = soup.get_text(" ")
 
     # ── Datum + sat (npr. "datum: 05.05.2026 20:31") ────────────
@@ -1555,6 +1558,63 @@ def _parse_patuljak_listing(url: str) -> dict | str | None:
     }
 
 
+# Od 15.12.2026 Patuljak na stranicama sa oglasima traži provjeru browsera
+# (JS), pa ih server ne može čitati. Marko ih šalje dugmetom iz svog browsera
+# (admin panel, Vlasnici): oglasi stižu u Firestore kolekciju patuljak_inbox.
+
+def _fs_db():
+    sa = os.environ.get("FIREBASE_SA", "").strip()
+    if not sa:
+        return None
+    try:
+        import firebase_admin
+        from firebase_admin import credentials, firestore
+        if not firebase_admin._apps:
+            firebase_admin.initialize_app(credentials.Certificate(json.loads(sa)))
+        return firestore.client()
+    except Exception as e:
+        log.warning("Firestore nije dostupan: %s", e)
+        return None
+
+
+def patuljak_inbox() -> list[tuple[str, str, object]]:
+    """(url, html, ref) za oglase koje je Marko poslao dugmetom; ključ za dugme pravi se sam."""
+    db = _fs_db()
+    if db is None:
+        return []
+    try:
+        cfg = db.collection("scraper_cfg").document("patuljak")
+        if not cfg.get().exists:
+            import secrets
+            cfg.set({"k": secrets.token_urlsafe(24)})
+            log.info("Patuljak: napravljen ključ za dugme.")
+        out = []
+        for d in db.collection("patuljak_inbox").limit(200).stream():
+            x = d.to_dict() or {}
+            u, h = x.get("url") or "", x.get("html") or ""
+            if u.startswith(PATULJAK_BASE + "/oglas/") and h:
+                out.append((u, h, d.reference))
+            else:
+                d.reference.delete()
+        return out
+    except Exception as e:
+        log.warning("Patuljak inbox nije učitan: %s", e)
+        return []
+
+
+def patuljak_objavi_vidjene() -> None:
+    """Lista već obrađenih Patuljak oglasa, da dugme ne otvara iste oglase ponovo."""
+    db = _fs_db()
+    if db is None:
+        return
+    try:
+        with _SEEN_LOCK:
+            us = sorted(u for u in SEEN if u.startswith(PATULJAK_BASE + "/oglas/"))
+        db.collection("scraper_pub").document("patuljak_seen").set({"u": us[-3000:]})
+    except Exception as e:
+        log.warning("Patuljak lista viđenih nije objavljena: %s", e)
+
+
 def run_patuljak() -> tuple[list[dict], list[dict]]:
     log.info("═" * 60)
     log.info("  PATULJAK.ME  (od %s)", CUTOFF.strftime("%d.%m.%Y %H:%M"))
@@ -1585,6 +1645,16 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
             log.info("  str. %d: sve već obrađeno, prekidam paginaciju.", page)
             break
         time.sleep(DELAY_LISTING)
+
+    inbox = patuljak_inbox()
+    inbox_html: dict[str, str] = {}
+    for u, h, ref in inbox:
+        inbox_html[u] = h
+        if u not in u_queue:
+            u_queue.add(u)
+            queue.append(u)
+    if inbox:
+        log.info("  dugme: %d oglasa iz browsera", len(inbox))
 
     log.info("URLs za obraditi: %d", len(queue))
 
@@ -1627,7 +1697,10 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
             continue
 
         log.info("  [%4d/%d] %s", i, len(queue), url)
-        result = _parse_patuljak_listing(url)
+        if url in inbox_html:
+            result = _parse_patuljak_html(url, inbox_html[url])
+        else:
+            result = _parse_patuljak_listing(url)
         fetched += 1
 
         if result == "old":
@@ -1650,7 +1723,15 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
         # NEMA prekida na "N uzastopnih starih": na vrhu indexa stoje stari
         # IZDVOJENI (plaćeni) oglasi pa bi prekid preskočio svježe ispod njih.
         # Keš garantuje da se svaki oglas ionako skida samo jednom.
-        time.sleep(DELAY_LISTING)
+        if url not in inbox_html:
+            time.sleep(DELAY_LISTING)
+
+    for u, h, ref in inbox:
+        try:
+            ref.delete()
+        except Exception:
+            pass
+    patuljak_objavi_vidjene()
 
     if cache_hits:
         log.info("  keš: %d/%d oglasa preskočeno (već obrađeni).", cache_hits, len(queue))
@@ -1658,8 +1739,8 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
     if queue:
         _blokada_reset("Patuljak.me")
     if len(queue) == 0 and http_fail:
-        log.warning("⚠  Patuljak.me: index ne odgovara (HTTP greška/blokada).")
-        send_warning_email("Patuljak.me", 0, 0, vrsta="http")
+        # poznato: provjera browsera od 15.12.2026; oglasi stižu dugmetom, bez mejla
+        log.info("Patuljak.me: index traži provjeru browsera, čekam oglase sa dugmeta.")
     elif len(queue) == 0:
         log.warning("⚠  Patuljak.me: 0 oglasa pronađeno — stranica vjerovatno promijenjena!")
         send_warning_email("Patuljak.me", 0, 0)
