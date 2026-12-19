@@ -4467,5 +4467,27 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.pazar3.me/oglas/prodaje-se-plac-u-berima-1420m2/3316280": {
+    "ts": "2026-12-19T02:08:40.819482",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Sava Brakovic",
+      "oglas_link": "https://www.pazar3.me/oglas/prodaje-se-plac-u-berima-1420m2/3316280",
+      "lokacija": "Podgorica",
+      "cijena": "68160 €",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38269022459",
+        "38269493286"
+      ],
+      "_opis": "Plac je površine 1.420 m², na lokaciji Beri, prema Krušima. * Širina placa: 11 metara * Dužina placa: 141 metar * Voda i struja dostupne. * Vlasništvo 1/1. Za više informacija i dogovor oko cijene kontaktirati putem telefona ili poruke. Tel:069/022-459. Viber:069/493286",
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je objavljen pod ličnim imenom bez ikakvih identifikatora agencije kao što su šifra ili naziv firme."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
