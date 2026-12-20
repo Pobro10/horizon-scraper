@@ -3181,5 +3181,27 @@
     "ts": "2026-12-20T18:21:45.249009",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/garaze-parking/izdajem-garazna-mjesta-zabjelo-og85025204me": {
+    "ts": "2026-12-20T22:22:27.460655",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Andjela",
+      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/izdajem-garazna-mjesta-zabjelo-og85025204me",
+      "lokacija": "Podgorica",
+      "cijena": "60.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267473234"
+      ],
+      "_opis": "Opis oglasa Izdajem tri garažna parking mjesta na Zabjelu, u blizini Bistro Diagonal. Odlična lokacija i lak pristup. \n\nThree garage parking spaces available for rent in Zabjelo, Podgorica, near Bistro Diagonal.\n\nConvenient location with easy access.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst je kratak i neutralan bez specifičnih ključnih riječi koje bi jasno potvrdile vlasništvo ili agencijsko zastupanje."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
