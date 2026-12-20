@@ -1,225 +1,4 @@
 {
-  "__upozorenje__Patuljak.me__selektori": {
-    "ts": "2026-12-12T11:04:10.677067",
-    "status": "upozorenje",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-69m2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-12-12T11:04:19.180406",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-318m%c2%b2-podgorica-zlatica/": {
-    "ts": "2026-12-12T11:04:22.179001",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-352m2-podgorica-masline/": {
-    "ts": "2026-12-12T11:04:25.165204",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-poslovni-prostor-15m%c2%b2-podgorica-zabjelo-2/": {
-    "ts": "2026-12-12T11:04:28.192629",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-65m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-12T11:04:31.171390",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-95m2-podgorica-zabjelo/": {
-    "ts": "2026-12-12T11:04:34.482420",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-81m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-12T11:04:37.771022",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-stari-aerodrom-3/": {
-    "ts": "2026-12-12T11:04:40.836856",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me": {
-    "ts": "2026-12-12T11:04:42.541779",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Dalibor",
-      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me",
-      "lokacija": "Podgorica",
-      "cijena": "Cijena na upit",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269015035"
-      ],
-      "_opis": "Opis oglasa Arenda doma , For Rent , Izdaje se ..\nSlobodno , dostupno , hvala",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Oglas je veoma kratak i sadrži samo opšte ključne riječi bez specifičnih znakova agencije ili potvrde vlasnika."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og84841555me": {
-    "ts": "2026-12-12T11:04:42.541835",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Seka",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og84841555me",
-      "lokacija": "Podgorica",
-      "cijena": "Cijena na upit",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267345095"
-      ],
-      "_opis": "Opis oglasa stan se izdaje na duzi vremenski period. stan ima dvije spavace sobe,dnevnu sobu sa kuhinjom koja je opremljena elementima i friziderom,veseraj,ostavu i dva toaleta. takodje,stan ima i prostranu terasu sa pogledom na dvoriste zgrade",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Lično ime i neformalan stil pisanja bez agencijskih oznaka ili profesionalnog formatiranja ukazuju na privatnog vlasnika."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zagoric-og84841311me": {
-    "ts": "2026-12-12T11:04:42.541877",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zagoric-og84840109me": {
-    "ts": "2026-12-12T11:04:42.542054",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--blok-9-og84840883me": {
-    "ts": "2026-12-12T11:04:42.542165",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zabjelo-og84838799me": {
-    "ts": "2026-12-12T11:04:42.542290",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--central-point-og84838804me": {
-    "ts": "2026-12-12T11:04:42.542390",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--41m---tuski-put--podgorica-og84838522me": {
-    "ts": "2026-12-12T11:04:42.542484",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-og81802465me": {
-    "ts": "2026-12-12T11:04:42.542587",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/placevi-og81362377me": {
-    "ts": "2026-12-12T11:04:42.542849",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Milovan",
-      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/placevi-og81362377me",
-      "lokacija": "Podgorica",
-      "cijena": "45.00€",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38268829324"
-      ],
-      "_opis": "Opis oglasa Prodajem placeve u mjestu Cerovice,Piperi udaljen 8 km od centra Podgorice.Put,voda,struja.Kvadratura placeva od 1000 pa nadalje.Cijena je od 30-45 e u zavisnosti od uredjenosti placa.Tel 068829324",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Lično ime oglašivača i jednostavan, neformalan tekst oglasa bez agencijskih oznaka."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste--6951m2--podgorica-og57018862me": {
-    "ts": "2026-12-12T11:04:42.542885",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-12T11:04:43.940928",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m2-podgorica-momisici/": {
-    "ts": "2026-12-12T11:04:47.118981",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-112m2-podgorica-preko-morace/": {
-    "ts": "2026-12-12T11:04:50.263155",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-15m2-podgorica-centar-2/": {
-    "ts": "2026-12-12T11:04:53.348177",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-46m2-podgorica-stari-aerodrom-4/": {
-    "ts": "2026-12-12T11:04:56.409130",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-49m2-podgorica-zabjelo/": {
-    "ts": "2026-12-12T11:04:59.804206",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-75m%c2%b2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-12T11:05:03.084726",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-70m2-podgorica-donja-gorica/": {
-    "ts": "2026-12-12T11:05:06.253905",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-38m%c2%b2-podgorica-pobrezje/": {
-    "ts": "2026-12-12T11:05:09.444628",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-40m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-12T11:05:12.573825",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-70m2-podgorica-donja-gorica/": {
-    "ts": "2026-12-12T11:05:15.539490",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-stan-40m%c2%b2-podgorica-preko-morace/": {
-    "ts": "2026-12-12T11:05:18.896809",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-zagoric-jednosoban-stan-41-m%c2%b2/": {
-    "ts": "2026-12-12T11:05:21.985879",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/jednosoban-lijepo-namjesten-stan-47m2-city-kvart-podgorica/": {
-    "ts": "2026-12-12T11:05:25.074819",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.pazar3.me/oglas/izdavanje-jednosoban-stan-41m-tuski-put-podgorica/3316101": {
     "ts": "2026-12-13T02:53:07.056620",
     "status": "posrednik",
@@ -3186,5 +2965,117 @@
     "ts": "2026-12-19T22:07:22.556465",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja--jednosoban-stan--47m---zagoric--podgorica-og85017253me": {
+    "ts": "2026-12-20T13:18:19.832571",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan--og85020295me": {
+    "ts": "2026-12-20T13:18:19.832771",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Ifet",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan--og85020295me",
+      "lokacija": "Podgorica",
+      "cijena": "600.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267412401"
+      ],
+      "_opis": "Opis oglasa Izdajem jednosovan stan u City kvartu, Profesorka zgrada prva.\nStan je namješten.\nNa trećem je spratu.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan jednostavnim i neformalnim stilom pod ličnim imenom bez ikakvih agencijskih obilježja."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodajem-dvije-kuce-sa-velikim-dvoristem-067349181-og84315209me": {
+    "ts": "2026-12-20T13:18:19.832796",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Momir",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/prodajem-dvije-kuce-sa-velikim-dvoristem-067349181-og84315209me",
+      "lokacija": "Podgorica",
+      "cijena": "350000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268388363",
+        "38267349181"
+      ],
+      "_opis": "Opis oglasa Sve informacije na 067349181 prodajem dvije kuce sa velikim dvoristem. 067349181 \n\n067349181",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Kratak i neformalan tekst uz lično ime ukazuje na privatnog prodavca."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/stara-varos---dvosoban-stan--terasa-i-parking-og85020468me": {
+    "ts": "2026-12-20T13:18:19.832816",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Samir",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/stara-varos---dvosoban-stan--terasa-i-parking-og85020468me",
+      "lokacija": "Podgorica",
+      "cijena": "700.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269616347"
+      ],
+      "_opis": "Opis oglasa U Ulici Petra Prlje, nadomak Sahat-kule, izdaje se namješten dvosoban stan sa privatnim parking mjestom. Prizemlje zgrade iz 2024. godine. Stan ima 58 kvadrata unutrašnjeg prostora i terasu od 28 kvadrata. U prvoj sobi je bračni krevet, a u drugoj dva kreveta 90 x 200 cm. Opremljena kuhinja, mašina za suđe, kombinovana mašina za pranje i sušenje veša, Wi-Fi, TV od 65 inča i klima. Useljiv odmah. Zakup najmanje tri mjeseca, 700 € mjesečno uz depozit od 700 €. Računi se plaćaju posebno. Bez kućnih ljubimaca. Pušenje je dozvoljeno.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i nema agencijskih oznaka, ali nedostaje direktna potvrda da je oglašivač vlasnik."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/izdajem-dvosobnu-kucu-sa-dvoristem--tolosi-og85020084me": {
+    "ts": "2026-12-20T13:18:19.832849",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Filip",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdajem-dvosobnu-kucu-sa-dvoristem--tolosi-og85020084me",
+      "lokacija": "Podgorica",
+      "cijena": "500.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267817121"
+      ],
+      "_opis": "Opis oglasa Izdaje s namjestena dvosobna kuca 45m",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je kratak, neformalan, sadrži slovnu grešku i postavljen je pod ličnim imenom bez agencijskih oznaka."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/ustupanje-aktivnog-butika-zenske-garderobe---centar-podgorice-og84817870me": {
+    "ts": "2026-12-20T13:18:19.832870",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "VELORA Butik",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/ustupanje-aktivnog-butika-zenske-garderobe---centar-podgorice-og84817870me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267993988"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
   }
 }
