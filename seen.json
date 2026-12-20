@@ -3077,5 +3077,109 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-zagoric-jednosoban-stan-41-m%c2%b2/": {
+    "ts": "2026-12-20T18:21:27.310037",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan--og85024070me": {
+    "ts": "2026-12-20T18:21:45.248449",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Adela",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan--og85024070me",
+      "lokacija": "Podgorica",
+      "cijena": "600.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269915729"
+      ],
+      "_opis": "Opis oglasa Izdajem jednosoban stan u City kvartu, Profesorka zgrada prva od MasterQuart.\nNa trećem spratu se nalazi. Stan je namješten.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i neformalan tekst, ali nema dovoljno jasnih signala koji bi potvrdili vlasništvo ili rad agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-garsonjera--gintas-og85023102me": {
+    "ts": "2026-12-20T18:21:45.248496",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjestenu-garsonjeru-od-01-01-2027-g--og85021153me": {
+    "ts": "2026-12-20T18:21:45.248599",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Senad.S.",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjestenu-garsonjeru-od-01-01-2027-g--og85021153me",
+      "lokacija": "Podgorica",
+      "cijena": "300.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267068887"
+      ],
+      "_opis": "Opis oglasa Garsonjera potpuno opremljena",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst oglasa je previše kratak i ne sadrži dovoljno indikatora za preciznu identifikaciju oglašivača."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/magacin-og85022665me": {
+    "ts": "2026-12-20T18:21:45.248636",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Suzana",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/magacin-og85022665me",
+      "lokacija": "Podgorica",
+      "cijena": "6.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267042561"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--40m---stari-aerodrom--podgorica-og85022380me": {
+    "ts": "2026-12-20T18:21:45.248671",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Predrag",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--40m---stari-aerodrom--podgorica-og85022380me",
+      "lokacija": "Podgorica",
+      "cijena": "350.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268583118"
+      ],
+      "_opis": "Opis oglasa Izdaje se komforan jednosoban stan u mirnom dijelu Podgorice, na Starom Aerodromu, idealan za ugodan život.\n\nZa vise informacija pozovite na broj telefon 068-583-118",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je kratak i ne sadrži specifične termine koji bi jasno ukazali na to da li je oglašivač vlasnik ili agent."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-og81802465me": {
+    "ts": "2026-12-20T18:21:45.248755",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste--6951m2--podgorica-og57018862me": {
+    "ts": "2026-12-20T18:21:45.249009",
+    "status": "posrednik",
+    "lead": null
   }
 }
