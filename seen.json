@@ -3298,5 +3298,98 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.pazar3.me/oglas/garsonjera-u-citi-kvartu/3315887": {
+    "ts": "2026-12-22T01:24:01.239539",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Evgenij",
+      "oglas_link": "https://www.pazar3.me/oglas/garsonjera-u-citi-kvartu/3315887",
+      "lokacija": "Podgorica",
+      "cijena": "400 €",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38265970677"
+      ],
+      "_opis": "#Iznajmljuje se #Podgorica 📍 Distrikt: City Kvart Garsonjera, 36 kvadratnih metara, 2. sprat. Potpuno namještena, mašina za veš, TV, klima uređaj, dobro opremljena kuhinja. ✅ Veoma popularno mjesto za život u Podgorici. 🏡 Godišnji ugovor o zakupu. 📝 ✅ Cijena: 400 €/mjesečno. Pošaljite mi privatnu poruku: ☎️ +79126833605 (Viber, WhatsApp, Telegram)"
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-vranici-kuca-308-m%c2%b2/": {
+    "ts": "2026-12-22T01:24:06.020027",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-city-kvart-jednosoban-stan-54-m%c2%b2-2/": {
+    "ts": "2026-12-22T01:24:09.086623",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-gornja-gorica-dvosoban-stan-60-m%c2%b2/": {
+    "ts": "2026-12-22T01:24:12.116510",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/lux-jednosoban-stan-iza-delte-og85035287me": {
+    "ts": "2026-12-22T01:24:19.390921",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/garaze-parking/parking-mesto--og85034590me": {
+    "ts": "2026-12-22T01:24:19.391037",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Elena",
+      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/parking-mesto--og85034590me",
+      "lokacija": "Podgorica",
+      "cijena": "70.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269999376",
+        "38269482795"
+      ],
+      "_opis": "Opis oglasa Izdaje se parking mjesto u stambenoj zgradi u ulici 4.jula preko puta Tehnomax-a.\nGaražno mjesto je idealno za sigurno i prakticno parkiranje za sve koje žele da izbegnu svakodnevnu potragu za parkiranjem.\nIzdajem na period od godinu dana ,unapred plaćanje za cijelu godinu.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan u prvom licu jednine uz jednostavnu formu i bez agencijskih oznaka."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-city-kvart-og85034392me": {
+    "ts": "2026-12-22T01:24:19.391147",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-stari-aerodrom-og85034184me": {
+    "ts": "2026-12-22T01:24:19.391225",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og85034096me": {
+    "ts": "2026-12-22T01:24:19.391287",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Danijela",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og85034096me",
+      "lokacija": "Podgorica",
+      "cijena": "400.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269674549"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--city-kvart-og85033843me": {
+    "ts": "2026-12-22T01:24:19.391319",
+    "status": "posrednik",
+    "lead": null
   }
 }
