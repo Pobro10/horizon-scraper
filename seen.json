@@ -3770,5 +3770,160 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-niksicki-put-vila-560m%c2%b2/": {
+    "ts": "2026-12-22T21:57:00.197394",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-gorica-c-kuca-460m%c2%b2/": {
+    "ts": "2026-12-22T21:57:03.213543",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-zelenika-kuca-120-m%c2%b2/": {
+    "ts": "2026-12-22T21:57:06.378185",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-tuski-put-jednosoban-40-m%c2%b2/": {
+    "ts": "2026-12-22T21:57:09.439056",
+    "status": "posrednik",
+    "lead": null
+  },
+  "__blokada__Pazar3.me": {
+    "ts": "2026-12-22T21:57:10.210767",
+    "status": "blokada",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-pobrezje-dvosoban-stan-71-m%c2%b2/": {
+    "ts": "2026-12-22T21:57:12.648047",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--42m---city-kvart--podgorica-og85048322me": {
+    "ts": "2026-12-22T21:57:22.162885",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--42m---city-kvart--podgorica-og85048527me": {
+    "ts": "2026-12-22T21:57:22.163057",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja--trosoban-stan--82m---zabjelo--podgorica-og85048673me": {
+    "ts": "2026-12-22T21:57:22.163136",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/placevi-og84114102me": {
+    "ts": "2026-12-22T21:57:22.163201",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Milovan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/placevi-og84114102me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268829324"
+      ],
+      "_opis": "Opis oglasa Prodajem placeve povrsine 1000 m2drezga ,piperi udaljeno od centara glavnog grada8 km",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime i kratak, neformalan tekst bez agencijskih obilježja ukazuju na privatnog vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-56-m2-na-starom-aerodromu-zgrada-zetagradnje--kod-sicilije---og84807533me": {
+    "ts": "2026-12-22T21:57:22.163268",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Predrag",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-56-m2-na-starom-aerodromu-zgrada-zetagradnje--kod-sicilije---og84807533me",
+      "lokacija": "Podgorica",
+      "cijena": "500.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267852392"
+      ],
+      "_opis": "Opis oglasa Izdaje se lijepo opremljen stan od 56m2 na Starom Aerodromu u zgradi Zetagradnje. Stan je kompletno namješten i spreman za useljenje. Nalazi se na odličnoj lokaciji koja nudi sve potrebne sadržaje za život.  \nStan se izdaje po cijeni od 500 eura mjesečno uz mogućnost manje korekcije cijene.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst oglasa je neutralan i ne sadrži jasne ključne riječi poput 'bez posrednika' ili agencijsku šifru."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/prodajem-poslovni-prostor-u-sivoj-fazi-na-starom-aerodromu-og66865104me": {
+    "ts": "2026-12-22T21:57:22.163303",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mirsad",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/prodajem-poslovni-prostor-u-sivoj-fazi-na-starom-aerodromu-og66865104me",
+      "lokacija": "Podgorica",
+      "cijena": "100000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269510600"
+      ],
+      "_opis": "Opis oglasa Prodaje se poslovni prostor u sivoj fazi, površine 44m2. Poslovni prostor se nalazi u dvorišnoj strani. Posjeduje zaštitnu roletnu. Moguća zamjena za stan u Podgorici.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas sadrži lično ime i nudi mogućnost zamjene nekretnine, bez identifikacionih kodova ili agencijskih fraza."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me": {
+    "ts": "2026-12-22T21:57:22.163335",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Dalibor",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269015035"
+      ],
+      "_opis": "Opis oglasa Arenda doma , For Rent , Izdaje se ..\nSlobodno , dostupno , hvala",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst je suviše kratak i ne sadrži specifične ključne riječi koje bi jasno razlikovale vlasnika od agencijskog posrednika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-u-city-kvartu-og85046804me": {
+    "ts": "2026-12-22T21:57:22.163371",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Ivan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-u-city-kvartu-og85046804me",
+      "lokacija": "Podgorica",
+      "cijena": "550.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38263299686"
+      ],
+      "_opis": "Opis oglasa Izdajem moderno uređen i potpuno opremljen jednosoban stan, osmišljen za udoban i prijatan svakodnevni život.\n\nStan odiše toplinom i savremenim stilom, a poseban užitak pruža prelijepa terasa sa očaravajućim pogledom, idealna za jutarnju kafu i opuštanje nakon napornog dana.\n\nSavršen izbor za one koji cijene udobnost, funkcionalnost i lijep ambijent.\n\nZa više informacija i dogovor oko obilaska, kontaktirajte me. 063 299 686",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst je napisan u promotivnom tonu karakterističnom za agencije, ali nedostaju konkretni identifikatori poput šifre ili naziva firme."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
