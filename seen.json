@@ -3854,5 +3854,92 @@
     "ts": "2026-12-23T09:58:57.833011",
     "status": "posrednik",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/iydaje-se-jednosoban-stan-blok-9-podgorica/": {
+    "ts": "2026-12-23T17:15:57.280880",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m2-u-stambenom-kompleksu-old-town--u-naselju-stara-varos--podgorica--og85053627me": {
+    "ts": "2026-12-23T17:16:27.562928",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-45m2--blok-9-og85054046me": {
+    "ts": "2026-12-23T17:16:27.563118",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-140m2--preko-morace-og85054352me": {
+    "ts": "2026-12-23T17:16:27.563219",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m--u-stambenom-kompleksu-city-kej--u-naselju-zagoric--podgorica--og85054265me": {
+    "ts": "2026-12-23T17:16:27.563307",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/prodajem-poljoprivredno-zemljiste-ukupne-povrsine-placa-1000m2-cijena-1m2-40e--og61334009me": {
+    "ts": "2026-12-23T17:16:27.563396",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "goran",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/prodajem-poljoprivredno-zemljiste-ukupne-povrsine-placa-1000m2-cijena-1m2-40e--og61334009me",
+      "lokacija": "Podgorica",
+      "cijena": "40000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268409930"
+      ],
+      "_opis": "Opis oglasa Prodajem poljoprivredno zemljište ukupne površine placa 1000m2 udaljenost od centra pg 9km put rogama ili poslije restorana djedovina pricelje put voda struja sve na placu vlasništvo 1/1 sve informacije na broj telefona molimo 068-409-930",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime oglašivača i neformalan ton oglasa bez agencijskih oznaka ukazuju na privatnu prodaju."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-42m--u-naselju-stari-aerodrom--podgorica--og85052137me": {
+    "ts": "2026-12-23T17:16:27.563446",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-86m2--stara-varos-og85053573me": {
+    "ts": "2026-12-23T17:16:27.563531",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zabjelo-og85052440me": {
+    "ts": "2026-12-23T17:16:27.563610",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--ljubovic--podgorica--og85052673me": {
+    "ts": "2026-12-23T17:16:27.563685",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-54m--u-stambeno-poslovnom-kompleksu-master-kvart--podgorica--og85052885me": {
+    "ts": "2026-12-23T17:16:27.563747",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-140m2--preko-morace-og85053086me": {
+    "ts": "2026-12-23T17:16:27.563802",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-kompletno-namjesten-dvosoban-stan-povrsine-72m--u-naselju-master-kvart--podgorica--og85053154me": {
+    "ts": "2026-12-23T17:16:27.563875",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-49m--u-stambenom-kompleksu-green-level--neposredno-uz-tolosku-sumu--podgorica--og85053357me": {
+    "ts": "2026-12-23T17:16:27.563940",
+    "status": "posrednik",
+    "lead": null
   }
 }
