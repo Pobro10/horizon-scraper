@@ -3941,5 +3941,37 @@
     "ts": "2026-12-23T17:16:27.563940",
     "status": "posrednik",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-pobrezje-jednosoban-stan-35-m%c2%b2/": {
+    "ts": "2026-12-23T21:57:38.364488",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-dajbabe-plac-1204m2-2/": {
+    "ts": "2026-12-23T21:57:41.384267",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-magacin-zanatska-radionica-u-zagoricu--62m2-og84765282me": {
+    "ts": "2026-12-23T21:57:46.769277",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Jovan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-magacin-zanatska-radionica-u-zagoricu--62m2-og84765282me",
+      "lokacija": "Podgorica",
+      "cijena": "330.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268542550"
+      ],
+      "_opis": "Opis oglasa Izdaje se magacin/zanatski servis povrsine 62m2 u Zagoricu na odlicnoj lokaciji. Prostor posjeduje kupatilo, po potrebi i mini kuhinju. Parking obezbijedjen. Ulica Nikole Tesle 23",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime oglašivača i jednostavan, direktan opis bez agencijskih šifri ili profesionalnih fraza."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
