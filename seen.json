@@ -3602,7 +3602,11 @@
         "38267628918"
       ],
       "_opis": "Opis oglasa izdavanje magacinskog prostora za vas biznis,namjestaj ili vozilo. dostupno 24 sata.",
-      "_uid": null
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime i kratak, neformalan tekst bez ikakvih obilježja agencijskog oglašavanja."
+      }
     },
     "p": 1,
     "o": 1
@@ -3927,6 +3931,11 @@
   },
   "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-54m2--zagoric-og85062260me": {
     "ts": "2026-12-24T14:35:55.241897",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og85064457me": {
+    "ts": "2026-12-24T17:43:47.286581",
     "status": "posrednik",
     "lead": null
   }
