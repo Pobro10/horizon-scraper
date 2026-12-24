@@ -1,171 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/podgorica-pod-ljubovic-jednosoban-stan-50-m%c2%b2-2/": {
-    "ts": "2026-12-16T21:43:31.148591",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-central-point-jednosoban-stan-40-m%c2%b2/": {
-    "ts": "2026-12-16T21:43:34.192036",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/dvosoban-stan-66m2-parking-centar-podgorica/": {
-    "ts": "2026-12-16T21:43:37.103927",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/jednosoban-nov-stan-57m2-parking-zagoric-podgorica/": {
-    "ts": "2026-12-16T21:43:39.976926",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-konik-poslovni-prostor-250-m%c2%b2/": {
-    "ts": "2026-12-16T21:43:42.897823",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdavanje-og83631678me": {
-    "ts": "2026-12-16T21:44:00.013554",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Radojica",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdavanje-og83631678me",
-      "lokacija": "Podgorica",
-      "cijena": "220.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269013162"
-      ],
-      "_opis": "",
-      "_uid": null
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-namjesten-jednosoban-stan---stari-aerodrom--podgorica-og84885063me": {
-    "ts": "2026-12-16T21:44:00.013719",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Zorica",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-namjesten-jednosoban-stan---stari-aerodrom--podgorica-og84885063me",
-      "lokacija": "Podgorica",
-      "cijena": "450.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269052035"
-      ],
-      "_opis": "Opis oglasa Izdaje se namješten jednosoban stan površine 57 m2, na Starom aerodromu u Podgorici. Odlikuje ga odlična lokacija, između škole, Arome i Volija, u neposrednoj blizini svih sadržaja potrebnih za udoban svakodnevni život. Za više informacija i dogovor oko obilaska stana, kontaktirati vlasnika.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je objavljen pod ličnim imenom i sadrži direktan poziv da se kontaktira vlasnik."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-duplex-stan-u-centru-podgorice-og55053597me": {
-    "ts": "2026-12-16T21:44:00.013748",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Vojo",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-duplex-stan-u-centru-podgorice-og55053597me",
-      "lokacija": "Podgorica",
-      "cijena": "Cijena na upit",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269075315"
-      ],
-      "_opis": "Opis oglasa Prodaje se duplex stan u centru Podgorice .  57m2 + dva balkona 8m2,  potkrovlje 65m2, uređen suteren 16 +2 m2 . Sve uknjiženo. Tel.069 075 315",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je napisan jednostavnim stilom uz lično ime i bez agencijskih oznaka poput šifre ili profesionalnog formatiranja."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac-1-000m2-doljani-og84884397me": {
-    "ts": "2026-12-16T21:44:00.013782",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og84883138me": {
-    "ts": "2026-12-16T21:44:00.013907",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Mevludin Đole",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og84883138me",
-      "lokacija": "Podgorica",
-      "cijena": "400.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38268873134"
-      ],
-      "_opis": "",
-      "_uid": null
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me": {
-    "ts": "2026-12-16T21:44:00.013961",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Ivan",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me",
-      "lokacija": "Podgorica",
-      "cijena": "550.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267628289"
-      ],
-      "_opis": "Opis oglasa Izdajem lijepo opremljen jednosoban stan od 55m² u City kvartu, zgrada \"Beko\", naspram Super Voli.\n067/628-289",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Tekst je kratak i neformalan, objavljen pod ličnim imenom bez ikakvih profesionalnih obilježja ili šifara."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-zagoric-og84882461me": {
-    "ts": "2026-12-16T21:44:00.014009",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-77m--u-stambenom-objektu-brera--u-naselju-blok-9--podgorica--og84881834me": {
-    "ts": "2026-12-16T21:44:00.014117",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodajem-dvosoban-stan---zagoric----og84882075me": {
-    "ts": "2026-12-16T21:44:00.014225",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-57m--u-zgradi-linea--u-neposrednoj-blizini-atlas-capital-centra--og84881325me": {
-    "ts": "2026-12-16T21:44:00.014333",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-56m--u-naselju-zagoric--podgorica--og84881224me": {
-    "ts": "2026-12-16T21:44:00.014426",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-56m--u-izgradnji--u-naselju-zabjelo--podgorica--og84880684me": {
-    "ts": "2026-12-16T21:44:00.014544",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-68m2--central-point-og84881161me": {
-    "ts": "2026-12-16T21:44:00.014627",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/jednosoban-namjesten-stan-51m2-zabjelo-podgorica/": {
     "ts": "2026-12-17T02:24:00.339352",
     "status": "posrednik",
@@ -3938,5 +3771,77 @@
     "ts": "2026-12-24T17:43:47.286581",
     "status": "posrednik",
     "lead": null
+  },
+  "__blokada__Pazar3.me": {
+    "ts": "2026-12-24T22:53:07.216954",
+    "status": "blokada",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-bandici-2000m2-og24007823me": {
+    "ts": "2026-12-24T22:53:09.130748",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Bbb",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-bandici-2000m2-og24007823me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267382923"
+      ],
+      "_opis": "Opis oglasa Priključak za vodu i struju, asfalt .",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je previše kratak i ime oglašivača je generičko bez jasnih indikatora agencije ili vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/piperi-15e-og78462049me": {
+    "ts": "2026-12-24T22:53:09.130827",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "luka",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/piperi-15e-og78462049me",
+      "lokacija": "Podgorica",
+      "cijena": "25.00€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269889192"
+      ],
+      "_opis": "Opis oglasa Na samo 5 km od mosta na Vranjskim njivama u mjestu Stijena placevi na prodaju.\nPlacevi su izparcelisani na po 1000.\nZa vise informacija pozovite.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Lično ime i kratak, neformalan tekst bez ikakvih agencijskih obilježja."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me": {
+    "ts": "2026-12-24T22:53:09.130898",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Bojana",
+      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me",
+      "lokacija": "Podgorica",
+      "cijena": "600.00€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268001196",
+        "38267649444"
+      ],
+      "_opis": "Opis oglasa Strazarska kucica, sa ekranom i dvr sa instalacijama. Cijena 600 eur. 067649444",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je kratak, neformalan i objavljen pod ličnim imenom bez ikakvih agencijskih oznaka."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
