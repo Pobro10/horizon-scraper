@@ -3709,5 +3709,93 @@
     "ts": "2026-12-24T02:37:54.331219",
     "status": "star",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/dvosoban-namjesten-stan-70m2-tuski-put-podgorica/": {
+    "ts": "2026-12-24T10:20:21.692871",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/trosoban-stan-108m2-master-kvart-podgorica/": {
+    "ts": "2026-12-24T10:20:24.726718",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/dvosoban-namjesten-stan-55m2-ljubovic-podgorica-2/": {
+    "ts": "2026-12-24T10:20:27.774857",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-39m2-podgorica-stari-aerodrom/": {
+    "ts": "2026-12-24T10:20:30.873243",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-34m2-podgorica-blok-9/": {
+    "ts": "2026-12-24T10:20:33.830024",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-74m2-podgorica-blok-6-2/": {
+    "ts": "2026-12-24T10:20:36.878513",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-75m--u-naselju-city-kvart--podgorica--og85058725me": {
+    "ts": "2026-12-24T10:20:37.054933",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-garsonjera--zabjelo-og85060223me": {
+    "ts": "2026-12-24T10:20:37.055108",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-51m2--iza-delte-og85058400me": {
+    "ts": "2026-12-24T10:20:37.055291",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje-magacinskog-prostora-kontenjerskog-tipa-og72138579me": {
+    "ts": "2026-12-24T10:20:37.056058",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Filip",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje-magacinskog-prostora-kontenjerskog-tipa-og72138579me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267628918"
+      ],
+      "_opis": "Opis oglasa izdavanje magacinskog prostora za vas biznis,namjestaj ili vozilo. dostupno 24 sata.",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-57m2-podgorica-stari-aerodrom/": {
+    "ts": "2026-12-24T10:20:40.029583",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-46m2-podgorica-tuski-put-2/": {
+    "ts": "2026-12-24T10:20:43.048728",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-37m2-podgorica-tolosi/": {
+    "ts": "2026-12-24T10:20:46.002343",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-96m2-podgorica-zabjelo/": {
+    "ts": "2026-12-24T10:20:49.038097",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-40m2-podgorica-pobrezje/": {
+    "ts": "2026-12-24T10:20:52.043454",
+    "status": "posrednik",
+    "lead": null
   }
 }
