@@ -2499,6 +2499,18 @@ def run_realitica() -> tuple[list[dict], list[dict]]:
 # ──────────────────────────────────────────────────────────────
 
 def main() -> None:
+    # pokrenuto Patuljak dugmetom: kljuc mora odgovarati onom u Firestoreu, inace odmah izlazimo
+    kl = os.environ.get("PATULJAK_KLJUC", "").strip()
+    if kl:
+        db = _fs_db()
+        try:
+            ok = db is not None and (db.collection("scraper_cfg").document("patuljak").get().to_dict() or {}).get("k") == kl
+        except Exception:
+            ok = False
+        if not ok:
+            log.warning("Pokretanje sa Patuljak dugmeta: pogrešan ključ, prekidam.")
+            return
+        log.info("Pokrenuto Patuljak dugmetom.")
     log.info("▶  Horizon Scraper  %s", datetime.now().strftime("%Y-%m-%d %H:%M"))
     try:
         log.info("Javna adresa runnera: %s",

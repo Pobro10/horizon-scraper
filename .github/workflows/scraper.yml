@@ -8,7 +8,12 @@ on:
     # kasni 2-3 h sa pojedinim terminima (04:23 UTC nije izvršen ni 6. ni
     # 7.10.), pa satni raspored garantuje da bar jedan run upadne u prozor.
     - cron: '17 * * * *'
-  workflow_dispatch:         # ručno pokretanje: šalje email odmah, bez čekanja prozora
+  workflow_dispatch:         # ručno pokretanje (i Patuljak dugme iz browsera)
+    inputs:
+      kljuc:
+        description: "Ključ Patuljak dugmeta (prazno za obično ručno pokretanje)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -37,6 +42,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          PATULJAK_KLJUC: ${{ inputs.kljuc }}
           # schedule: "prozor" = vlasnici se nakupljaju, mejl ide u prozorima
           # 07:30 i 15:30 (lokalno). Ručno pokretanje šalje odmah ("true").
           # sent.json garantuje da isti oglas ne ide dvaput.
