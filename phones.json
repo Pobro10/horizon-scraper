@@ -1225,7 +1225,8 @@
       "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-18m2--preko-morace-og85062427me": "2026-12-24T14:35:55.238571",
       "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-56m2--stari-aerodrom-og85061367me": "2026-12-24T14:35:55.238791",
       "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-52m2--zagoric-og85061493me": "2026-12-24T14:35:55.238826",
-      "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-54m2--zagoric-og85062260me": "2026-12-24T14:35:55.241894"
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-54m2--zagoric-og85062260me": "2026-12-24T14:35:55.241894",
+      "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-115m2--donja-gorica-og85070586me": "2026-12-25T10:29:50.826401"
     },
     "imena": [
       "Kvart Nekretnine"
@@ -1482,7 +1483,9 @@
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-47-62m--u-stambenom-projektu-hill-house--u-naselju-zagoric--podgorica--og85061502me": "2026-12-24T14:35:55.241714",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-111-12m--sa-pripadajucom-terasom-povrsine-163-02m--u-stambenom-projektu-hill-house--u-naselju-zagoric--podgorica--og85061669me": "2026-12-24T14:35:55.241788",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-garsonjera-povrsine-26m--u-stambenom-kompleksu-urban-house--u-ulici-romanovih-na-zabjelu--og85062022me": "2026-12-24T14:35:55.241843",
-      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og85064457me": "2026-12-24T17:43:47.286564"
+      "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og85064457me": "2026-12-24T17:43:47.286564",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-moderno-opremljen-dvosoban-stan-povrsine-60m--u-city-kvartu--podgorica--og85070841me": "2026-12-25T10:29:50.826113",
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-46m--u-stambeno-poslovnom-kompleksu-central-point--podgorica--og85070159me": "2026-12-25T10:29:50.826801"
     },
     "imena": [
       "Prestige",
@@ -2840,10 +2843,12 @@
   },
   "38269135077": {
     "urls": {
-      "https://www.patuljak.me/oglas/magazin-hala--700406": "2026-12-07T21:53:02.109856"
+      "https://www.patuljak.me/oglas/magazin-hala--700406": "2026-12-07T21:53:02.109856",
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-magacin-500kvm-u-tolosima-na-bulevar-prena-marezi--objekat-posjeduje-sve-potrebne-papire-i-dozvole--kontakt-telefon-069-135-037-og85068874me": "2026-12-25T10:29:50.826750"
     },
     "imena": [
-      "Dalibor"
+      "Dalibor",
+      "DALIBOR"
     ]
   },
   "38268573752": {
@@ -3217,7 +3222,8 @@
     "urls": {
       "https://www.oglasicg.me/prodajem-stan-39062.html": "2026-12-15T05:04:50.801178",
       "https://www.oglasi.me/nekretnine/stanovi/prodaja-garsonjere-gintas-og84856034me": "2026-12-15T05:05:36.924070",
-      "https://www.pazar3.me/oglas/izdajem-stan/3316449": "2026-12-25T03:04:51.379580"
+      "https://www.pazar3.me/oglas/izdajem-stan/3316449": "2026-12-25T03:04:51.379580",
+      "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og85068515me": "2026-12-25T10:29:50.826536"
     },
     "imena": [
       "deas-s",
@@ -3484,6 +3490,22 @@
     },
     "imena": [
       "Bojana"
+    ]
+  },
+  "38269135037": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-magacin-500kvm-u-tolosima-na-bulevar-prena-marezi--objekat-posjeduje-sve-potrebne-papire-i-dozvole--kontakt-telefon-069-135-037-og85068874me": "2026-12-25T10:29:50.826756"
+    },
+    "imena": [
+      "DALIBOR"
+    ]
+  },
+  "38269279360": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/stanovi/prodajem-jednosoban-stan-u-podgorici-og85070228me": "2026-12-25T10:29:50.827037"
+    },
+    "imena": [
+      "Ивана"
     ]
   }
 }
