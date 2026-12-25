@@ -1,128 +1,4 @@
 {
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-dvosoban-stan-povrsine-72-5m--u-naselju-zabjelo--podgorica--u-zgradi-investitora-gradnja-promet--og84887232me": {
-    "ts": "2026-12-17T16:33:58.901650",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-42m--u-naselju-stari-aerodrom--podgorica--og84887351me": {
-    "ts": "2026-12-17T16:33:58.901766",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-stan-povrsine-48m--u-naselju-new-city--podgorica--u-zgradi-investitora-kips--og84887445me": {
-    "ts": "2026-12-17T16:33:58.901862",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-73m2--tuski-put-og84887544me": {
-    "ts": "2026-12-17T16:33:58.901922",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-51m--u-naselju-ljubovic--podgorica--og84888324me": {
-    "ts": "2026-12-17T16:33:58.901974",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-38m2--stari-aerodrom-og84888508me": {
-    "ts": "2026-12-17T16:33:58.902023",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-40m2--stari-aerodrom-og84888719me": {
-    "ts": "2026-12-17T16:33:58.902071",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/kuce/kuca-128m2--stari-aerodrom-og85000051me": {
-    "ts": "2026-12-17T16:33:58.902118",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-52m---sa-dodatnih-10m--terase--u-stambenom-objektu-casa-imperia--u-naselju-zabjelo--podgorica--og85000813me": {
-    "ts": "2026-12-17T16:33:58.902163",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-43m--u-naselju-zabjelo--podgorica--u-novogradnji-investitora-cg-gradnja--og85001092me": {
-    "ts": "2026-12-17T16:33:58.902211",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-64m2--gornja-gorica-og84887796me": {
-    "ts": "2026-12-17T16:33:58.902255",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-45m2--city-kvart-og85001273me": {
-    "ts": "2026-12-17T16:33:58.902300",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-70m2--donja-gorica-og85002090me": {
-    "ts": "2026-12-17T16:33:58.902347",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-u-city-kvartu-og78388561me": {
-    "ts": "2026-12-17T16:33:58.902401",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Korisnik",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-u-city-kvartu-og78388561me",
-      "lokacija": "Podgorica",
-      "cijena": "1500 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38268019600"
-      ],
-      "_opis": "Opis oglasa Izdaje se potpuno renovirani opremljen trosoban stan, površine 103m2, u ulici Baku(city kvart). Stan se nalazi na visokom prizemlju. Oko zgrafe je uvijek dostupan parking. Stan je prozracan i svijetao, a sastoji se od: ulaznog hodnika, kuhinje, trpezarije, 3 spavace sobe, 2kupatila, 1 wc-a, ostave i 3 terase.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Tekst je neutralan i ne sadrži specifične termine koji bi jasno ukazali na vlasnika ili agenciju."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-51m2--zagoric-og84887140me": {
-    "ts": "2026-12-17T16:33:58.902425",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-85m2--konik-og84887087me": {
-    "ts": "2026-12-17T16:33:58.902472",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m--u-stambenom-kompleksu-city-kej--u-naselju-zagoric--podgorica--og84886839me": {
-    "ts": "2026-12-17T16:33:58.902517",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me": {
-    "ts": "2026-12-17T16:33:58.902604",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Veljo",
-      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me",
-      "lokacija": "Podgorica",
-      "cijena": "Cijena na upit",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269832157"
-      ],
-      "_opis": "Opis oglasa Izdaje se zemljište u Zeti, 5700m2. Nalazi se iza Volija, kod kružnog toka za aerodrom. Postoje 2 prilaza placu,sa gornje strane preko kružnog toka i drugi okolo.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je napisan jednostavnim tonom pod ličnim imenom bez ikakvih agencijskih oznaka."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://www.oglasi.me/nekretnine/kuce/izdajem-kucu-og85004243me": {
     "ts": "2026-12-17T21:12:30.486097",
     "status": "vlasnik",
@@ -3800,5 +3676,35 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-36m--na-zabjelu--podgorica--og85073847me": {
+    "ts": "2026-12-25T17:44:51.740498",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--ljubovic--podgorica--og85072772me": {
+    "ts": "2026-12-25T17:44:51.740615",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-52m---sa-dodatnih-10m--terase--u-stambenom-objektu-casa-imperia--u-naselju-zabjelo--podgorica--og85071724me": {
+    "ts": "2026-12-25T17:44:51.740704",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-75m---u-stambenom-objektu--kuci--u-donjoj-gorici--podgorica--og85071489me": {
+    "ts": "2026-12-25T17:44:51.740788",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-100m2--zagoric-og85071091me": {
+    "ts": "2026-12-25T17:44:51.740871",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-50m2-u-podnozju-brda-ljubovic--u-kompleksu-hill-homes--og85071190me": {
+    "ts": "2026-12-25T17:44:51.740949",
+    "status": "posrednik",
+    "lead": null
   }
 }
