@@ -1,22 +1,4 @@
 {
-  "https://www.oglasi.me/nekretnine/kuce/izdajem-kucu-og85004243me": {
-    "ts": "2026-12-17T21:12:30.486097",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Zivko",
-      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdajem-kucu-og85004243me",
-      "lokacija": "Podgorica",
-      "cijena": "350.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269559739"
-      ],
-      "_opis": "",
-      "_uid": null
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://oglasi.vijesti.me/ponuda/podgorica-zabjelo-dvosoban-stan-59-m%c2%b2/": {
     "ts": "2026-12-18T00:33:42.130506",
     "status": "posrednik",
@@ -3706,5 +3688,56 @@
     "ts": "2026-12-25T17:44:51.740949",
     "status": "posrednik",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-dajbabe-plac-1204m2/": {
+    "ts": "2026-12-25T22:53:28.918811",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdavanje-og83631678me": {
+    "ts": "2026-12-25T22:53:42.937250",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Radojica",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdavanje-og83631678me",
+      "lokacija": "Podgorica",
+      "cijena": "220.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269013162"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/nov-dvosoban--stan-71-m2--dadi-plaza-ii--stari-aerodrom-og85077409me": {
+    "ts": "2026-12-25T22:53:42.937405",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-garsonjera--zabjelo-og85076669me": {
+    "ts": "2026-12-25T22:53:42.937610",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me": {
+    "ts": "2026-12-25T22:53:42.937772",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Veljo",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-zeta---5700m2-og73541490me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269832157"
+      ],
+      "_opis": "Opis oglasa Izdaje se zemljište u Zeti, 5700m2. Nalazi se iza Volija, kod kružnog toka za aerodrom. Postoje 2 prilaza placu,sa gornje strane preko kružnog toka i drugi okolo.",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
   }
 }
