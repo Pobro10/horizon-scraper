@@ -1,35 +1,4 @@
 {
-  "__upozorenje__Patuljak.me__http": {
-    "ts": "2026-12-18T06:34:29.937375",
-    "status": "upozorenje",
-    "lead": null
-  },
-  "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199": {
-    "ts": "2026-12-18T06:34:30.274273",
-    "status": "provjeri",
-    "lead": {
-      "ime": "Stanovi Apartmani Podgorica",
-      "oglas_link": "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199",
-      "lokacija": "Podgorica",
-      "cijena": "",
-      "izvor": "Pazar3.me",
-      "telefoni": [
-        "38267161616"
-      ],
-      "_opis": "Kuća za izdavanje Podgorica | Dvosobna kuća sa dvorištem, Masline Izdaje se komforna, potpuno namještena dvosobna kuća površine 80 m² u Maslinama, preko puta hotela Holiday, na svega 1,5 km od samog centra Podgorice. Nalazi se na prostranom imanju od 1.200 m², što pruža rijedak spoj mira, privatnosti i blizine grada. Dostupna je i za kratkoročni najam. Kuća ima dvije spavaće sobe, prostran dnevni boravak, kuhinju, kupatilo, balkon, ostavu i podrum. Opremljena je klimom i šporetom na drva. Kuća je djelimično renovirana: uređeno je kupatilo i drugi dijelovi kuće, a zidovi unutra i spolja su okrečeni. Na raspolaganju su privatni parking za više vozila i uređeno dvorište sa voćnjakom u kojem rastu smokve, jabuke, pitomi i divlji šipak i drugo bilje. U neposrednoj blizini su prodavnice, supermarketi, škola i javni prevoz, što lokaciju čini izuzetno praktičnom za svakodnevni život. Idealna je za sve koji cijene mir, prostor i boravak u prirodi, a žele biti na nekoliko minuta od centra grada. 📞 Za više informacija i zakazivanje razgledanja, slobodno nas kontaktirajte. Tel: +382 67 16 16 16 (WhatsApp & Viber) E: info@rentastanovi.com",
-      "_ai": {
-        "presuda": "agencija",
-        "razlog": "Ime oglašivača i profesionalna email adresa jasno ukazuju na firmu ili servis za nekretnine."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://oglasi.vijesti.me/ponuda/poslovni-prostor-41m2-preko-morace-podgorica/": {
-    "ts": "2026-12-18T06:34:31.333121",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m%c2%b2-podgorica-krusevac-2/": {
     "ts": "2026-12-18T13:51:45.391570",
     "status": "posrednik",
@@ -3709,6 +3678,78 @@
   },
   "https://www.pazar3.me/oglas/izdavanje-kuca-100m-zeta-podgorica/3316466": {
     "ts": "2026-12-26T02:59:27.922037",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-30m2-podgorica-preko-morace/": {
+    "ts": "2026-12-26T09:56:44.974010",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-donja-gorica/": {
+    "ts": "2026-12-26T09:56:48.249305",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-92m2-podgorica-zabjelo-2/": {
+    "ts": "2026-12-26T09:56:51.633874",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac-og84874423me": {
+    "ts": "2026-12-26T09:56:51.874421",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Vojin",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/prodajem-plac-og84874423me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268542787"
+      ],
+      "_opis": "Opis oglasa Prodajem plac na Zlatici, Podgorica.666m².Voda i struja dostupna na placu. Ima UT uslove. Plac je ogradjen. Gradnja P+2. Primorska ulica",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je objavljen pod ličnim imenom uz jednostavan i direktan opis bez agencijskih obilježja."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/investiciono-zemljiste-2-519-m----bandici-og85080295me": {
+    "ts": "2026-12-26T09:56:51.874525",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-15m2-podgorica-centar-2/": {
+    "ts": "2026-12-26T09:56:54.856807",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-drac/": {
+    "ts": "2026-12-26T09:56:58.040209",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m2-podgorica-dalmatinska/": {
+    "ts": "2026-12-26T09:57:01.529158",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m%c2%b2-podgorica-zabjelo-3/": {
+    "ts": "2026-12-26T09:57:04.659499",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-poslovni-prostor-15m%c2%b2-podgorica-zabjelo-2/": {
+    "ts": "2026-12-26T09:57:08.110508",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-318m%c2%b2-podgorica-zlatica-2/": {
+    "ts": "2026-12-26T09:57:12.566344",
     "status": "posrednik",
     "lead": null
   }
