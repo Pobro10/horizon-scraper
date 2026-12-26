@@ -1,41 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/podgorica-zabjelo-dvosoban-stan-59-m%c2%b2/": {
-    "ts": "2026-12-18T00:33:42.130506",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje--poslovni-prostor--150m---gornja-gorica--podgorica-og85004536me": {
-    "ts": "2026-12-18T00:34:02.830092",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--42m---tolosi--podgorica-og85004618me": {
-    "ts": "2026-12-18T00:34:02.830312",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeri--zabjelo-og77633876me": {
-    "ts": "2026-12-18T00:34:02.830725",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Nenad",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeri--zabjelo-og77633876me",
-      "lokacija": "Podgorica",
-      "cijena": "300.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267630110"
-      ],
-      "_opis": "Opis oglasa Izdajem namještenu garsonjeru na Zabjelu preko puta Agrarije. Stop agencije!!!",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas sadrži izričitu napomenu \"Stop agencije!!!\" uz korišćenje ličnog imena."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "__upozorenje__Patuljak.me__http": {
     "ts": "2026-12-18T06:34:29.937375",
     "status": "upozorenje",
@@ -3735,9 +3698,18 @@
         "38269832157"
       ],
       "_opis": "Opis oglasa Izdaje se zemljište u Zeti, 5700m2. Nalazi se iza Volija, kod kružnog toka za aerodrom. Postoje 2 prilaza placu,sa gornje strane preko kružnog toka i drugi okolo.",
-      "_uid": null
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan neformalnim tonom uz lično ime i bez elemenata agencijskog oglašavanja."
+      }
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.pazar3.me/oglas/izdavanje-kuca-100m-zeta-podgorica/3316466": {
+    "ts": "2026-12-26T02:59:27.922037",
+    "status": "posrednik",
+    "lead": null
   }
 }
