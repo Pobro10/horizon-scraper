@@ -1,26 +1,4 @@
 {
-  "https://www.pazar3.me/oglas/prodaje-se-plac-u-berima-1420m2/3316280": {
-    "ts": "2026-12-19T02:08:40.819482",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Sava Brakovic",
-      "oglas_link": "https://www.pazar3.me/oglas/prodaje-se-plac-u-berima-1420m2/3316280",
-      "lokacija": "Podgorica",
-      "cijena": "68160 €",
-      "izvor": "Pazar3.me",
-      "telefoni": [
-        "38269022459",
-        "38269493286"
-      ],
-      "_opis": "Plac je površine 1.420 m², na lokaciji Beri, prema Krušima. * Širina placa: 11 metara * Dužina placa: 141 metar * Voda i struja dostupne. * Vlasništvo 1/1. Za više informacija i dogovor oko cijene kontaktirati putem telefona ili poruke. Tel:069/022-459. Viber:069/493286",
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je objavljen pod ličnim imenom bez ikakvih identifikatora agencije kao što su šifra ili naziv firme."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://www.pazar3.me/oglas/izdavanje-jednosoban-stan-42m-tolosi-podgorica/3316229": {
     "ts": "2026-12-19T07:36:14.755548",
     "status": "posrednik",
@@ -3283,5 +3261,120 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-poslovni-prostor-2542m%c2%b2-podgorica-centar/": {
+    "ts": "2026-12-27T07:13:29.414838",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-58m2-podgorica-zabjelo-2/": {
+    "ts": "2026-12-27T07:13:32.540770",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-43m2-podgorica-drac/": {
+    "ts": "2026-12-27T07:13:35.576694",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-73m%c2%b2-podgorica-city-kvart-2/": {
+    "ts": "2026-12-27T07:13:38.655816",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-51m2-podgorica-pobrezje-2/": {
+    "ts": "2026-12-27T07:13:41.766399",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-60m2-podgorica-stari-aerodrom-2/": {
+    "ts": "2026-12-27T07:13:44.900066",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-130m2-podgorica-stara-varos-2/": {
+    "ts": "2026-12-27T07:13:47.972568",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-90m2-podgorica-donja-gorica-2/": {
+    "ts": "2026-12-27T07:13:51.086193",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m%c2%b2-podgorica-stari-aerodrom-3/": {
+    "ts": "2026-12-27T07:13:54.317643",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-38m%c2%b2-podgorica-pobrezje-2/": {
+    "ts": "2026-12-27T07:13:57.725110",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-25m2-podgorica-stari-aerodrom/": {
+    "ts": "2026-12-27T07:14:00.905165",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-8m%c2%b2-podgorica-centar-2/": {
+    "ts": "2026-12-27T07:14:04.132350",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-30m2-podgorica-tolosi-2/": {
+    "ts": "2026-12-27T07:14:07.245532",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-25m2-podgorica-centar/": {
+    "ts": "2026-12-27T07:14:10.318961",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-28m2-podgorica-stari-aerodrom/": {
+    "ts": "2026-12-27T07:14:14.104060",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m2-podgorica-zabjelo/": {
+    "ts": "2026-12-27T07:14:17.377147",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-30m2-podgorica-centar-2/": {
+    "ts": "2026-12-27T07:14:20.618609",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-40m2-podgorica-preko-morace-2/": {
+    "ts": "2026-12-27T07:14:24.202637",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-60m2-podgorica-vranici-2/": {
+    "ts": "2026-12-27T07:14:28.097084",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-zabjelo-3/": {
+    "ts": "2026-12-27T07:14:31.197484",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-stari-aerodrom-4/": {
+    "ts": "2026-12-27T07:14:34.514100",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-stari-aerodrom-3/": {
+    "ts": "2026-12-27T07:14:37.714309",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-48m2-podgorica-zabjelo/": {
+    "ts": "2026-12-27T07:14:40.894204",
+    "status": "posrednik",
+    "lead": null
   }
 }
