@@ -1,36 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/podgorica-gornja-gorica-jednosoban-stan-50-m%c2%b2/": {
-    "ts": "2026-12-18T22:46:34.194360",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-zagoric-jednosoban-stan-41-m%c2%b2-2/": {
-    "ts": "2026-12-18T22:46:37.168594",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-vecu-garsonjeru-u-blitzing-city-kvarta--og78880653me": {
-    "ts": "2026-12-18T22:46:45.190394",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Darko",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-vecu-garsonjeru-u-blitzing-city-kvarta--og78880653me",
-      "lokacija": "Podgorica",
-      "cijena": "270.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267025887"
-      ],
-      "_opis": "Opis oglasa Izdajem vecu garsonjeru, u blizini city kvarta, iza novih Kipsovih zgrada \nPogodna je I za 2 osobe, u cijenu ukljuceni kablovska tv, internet i voda \nStruja se placa posebno",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Lično ime oglašivača i jednostavan, neformalan opis bez agencijskih obilježja ukazuju na privatnog vlasnika."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://www.pazar3.me/oglas/prodaje-se-plac-u-berima-1420m2/3316280": {
     "ts": "2026-12-19T02:08:40.819482",
     "status": "vlasnik",
@@ -3287,5 +3255,33 @@
     "ts": "2026-12-26T20:53:28.905116",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan--stari-aerodrom-og85101647me": {
+    "ts": "2026-12-27T00:46:43.322865",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-new-city-og85101556me": {
+    "ts": "2026-12-27T00:46:43.323059",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-na-pobrezju-og85012242me": {
+    "ts": "2026-12-27T00:46:43.323413",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mićo",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-na-pobrezju-og85012242me",
+      "lokacija": "Podgorica",
+      "cijena": "450.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268553920"
+      ],
+      "_opis": "Opis oglasa Izdaje se jednosoban stan od 51m² na prvom spratu na Pobrežju. Južno je orijentisan, ima dosta prirodne svjetlosti i tako je pozicioniran da zahtijeva  minimalno grijanja zimi i hlađenja ljeti. Sadrži hodnik, prostran dnevni boravak sa trpezarijom, kuhinju, kupatilo, veliku spavaću sobu i dvije terase. Kompletno je opremljen namještajem i tehnikom za ugodan život, useljiv odmah, a oko zgrade je dostupan parking. U neposrednoj blizini su marketi, apoteka, parkovi, vrtići, osnovne škole i dječija igraonica.\nMjesečna kirija i depozit u visini kirije mjesec unaprijed. \n\nNE SARAĐUJEMO SA AGENCIJAMA NI AGENTIMA! BEZ POSREDNIKA.",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
   }
 }
