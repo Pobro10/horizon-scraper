@@ -2890,7 +2890,11 @@
         "38268553920"
       ],
       "_opis": "Opis oglasa Izdaje se jednosoban stan od 51m² na prvom spratu na Pobrežju. Južno je orijentisan, ima dosta prirodne svjetlosti i tako je pozicioniran da zahtijeva  minimalno grijanja zimi i hlađenja ljeti. Sadrži hodnik, prostran dnevni boravak sa trpezarijom, kuhinju, kupatilo, veliku spavaću sobu i dvije terase. Kompletno je opremljen namještajem i tehnikom za ugodan život, useljiv odmah, a oko zgrade je dostupan parking. U neposrednoj blizini su marketi, apoteka, parkovi, vrtići, osnovne škole i dječija igraonica.\nMjesečna kirija i depozit u visini kirije mjesec unaprijed. \n\nNE SARAĐUJEMO SA AGENCIJAMA NI AGENTIMA! BEZ POSREDNIKA.",
-      "_uid": null
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglašivač izričito navodi da ne sarađuje sa agencijama i da se nekretnina izdaje bez posrednika."
+      }
     },
     "p": 1,
     "o": 1
