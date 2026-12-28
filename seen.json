@@ -3262,5 +3262,49 @@
     "ts": "2026-12-27T14:34:59.575179",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me": {
+    "ts": "2026-12-28T06:29:07.825623",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Ivan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-u-city-kvartu-og84335648me",
+      "lokacija": "Podgorica",
+      "cijena": "550.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267628289"
+      ],
+      "_opis": "Opis oglasa Izdajem lijepo opremljen jednosoban stan od 55m² u City kvartu, zgrada \"Beko\", naspram Super Voli.\n067/628-289",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Nema jasnih ključnih riječi koje bi potvrdile da je vlasnik niti prepoznatljivih znakova agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-50m2--podgorica--zabjelo-og84772448me": {
+    "ts": "2026-12-28T06:29:07.825659",
+    "status": "provjeri",
+    "lead": {
+      "ime": "G1",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-50m2--podgorica--zabjelo-og84772448me",
+      "lokacija": "Podgorica",
+      "cijena": "550.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269230120"
+      ],
+      "_opis": "Opis oglasa Izdaje se neuseljavan i namješten stan, površine 50 m2 na Zabjelu u Podgorici. Nalazi se u novom stambeno-poslovnom objektu \"Ventura Republika\" , ul. Ilije Plamenca (pored Mega Centra -MULTICOM). U potpunosti je opremljen sa svim neophodnim uredjajima. Stan je klimatizovan (Multi-Split Sistemom) i nalazi na trećem spratu a zgrada posjeduje 2 lifta.\nStan se sastoji od dnevnog boravka koji je povezan sa kuhinjom, spavaće sobe,hodnika, kupatila i terase.  Stan se nalazi u blizini marketa, škola, vrtića , igrališta, restorana, apoteka i drugih sadržaja uz dobru povezanost sa centrom i ostalim djelovima grada.\nStan se izdaje na duži vremenski period. Za više informacija možete nas kontaktirati  putem Vibera ili WhatsApp-a na broj 069-230-120.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Korišćenje množine 'nas' u kontaktu i ime oglašivača koje liči na šifru ili firmu ukazuju na agenciju."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
