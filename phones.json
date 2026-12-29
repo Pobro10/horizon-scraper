@@ -895,7 +895,8 @@
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-51-m--703450": "2026-12-28T17:47:38.470873",
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-50-m--703449": "2026-12-28T17:47:38.485057",
       "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-47-m--703451": "2026-12-28T17:47:38.500819",
-      "https://www.patuljak.me/oglas/izdaje-se-namjestena-garsonjera-povrsine-22-m--703448": "2026-12-28T17:47:38.572014"
+      "https://www.patuljak.me/oglas/izdaje-se-namjestena-garsonjera-povrsine-22-m--703448": "2026-12-28T17:47:38.572014",
+      "https://www.patuljak.me/oglas/prodaje-se-trosoban-namjesten-stan-povrsine-100-m--703682": "2026-12-29T23:36:55.891901"
     },
     "imena": [
       "Trust real estate consulting"
@@ -1341,7 +1342,8 @@
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m--u-stambenom-kompleksu-city-kej--u-naselju-zagoric--podgorica--og85123604me": "2026-12-29T18:00:14.327027",
       "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban--polunamjesten-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--pod-ljubovic--podgorica--og85123883me": "2026-12-29T18:00:14.327111",
       "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-50m2-u-podnozju-brda-ljubovic--u-kompleksu-hill-homes--og85122748me": "2026-12-29T18:00:14.327287",
-      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-u-master-kvartu--podgorica--og85123078me": "2026-12-29T18:00:14.327484"
+      "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-u-master-kvartu--podgorica--og85123078me": "2026-12-29T18:00:14.327484",
+      "https://www.patuljak.me/oglas/izdaje-se-kompletno-namjesten-dvosoban-stan-povrsi--703684": "2026-12-29T23:36:55.790812"
     },
     "imena": [
       "Prestige",
@@ -1375,7 +1377,8 @@
   },
   "38267605130": {
     "urls": {
-      "https://www.patuljak.me/oglas/lux-trosoban-stan-preko-morace--700032": "2026-12-04T17:57:55.235780"
+      "https://www.patuljak.me/oglas/lux-trosoban-stan-preko-morace--700032": "2026-12-04T17:57:55.235780",
+      "https://www.patuljak.me/oglas/lux-trosoban-stan-preko-morace--703687": "2026-12-29T23:36:56.005566"
     },
     "imena": [
       "Stefan"
@@ -1440,7 +1443,9 @@
       "https://www.pazar3.me/oglas/prodaja-trosoban-stan-82m-zabjelo-podgorica/3316414": "2026-12-23T09:57:24.536282",
       "https://www.pazar3.me/oglas/izdavanje-jednosoban-stan-42m-city-kvart-podgorica/3316413": "2026-12-23T09:57:26.153867",
       "https://www.pazar3.me/oglas/izdavanje-jednosoban-stan-42m-city-kvart-podgorica/3316412": "2026-12-23T09:57:27.798847",
-      "https://www.pazar3.me/oglas/izdavanje-kuca-100m-zeta-podgorica/3316466": "2026-12-26T02:59:27.922019"
+      "https://www.pazar3.me/oglas/izdavanje-kuca-100m-zeta-podgorica/3316466": "2026-12-26T02:59:27.922019",
+      "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--50m---ljubovic--podgorica-og85131471me": "2026-12-29T23:37:15.128517",
+      "https://www.oglasi.me/nekretnine/stanovi/izdavanje--dvosoban-stan--60m---blok-9--podgorica-og85131207me": "2026-12-29T23:37:15.128912"
     },
     "imena": [
       "Stellar Nekretnine"
@@ -3165,7 +3170,8 @@
   },
   "38268001196": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me": "2026-12-24T22:53:09.130879"
+      "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me": "2026-12-24T22:53:09.130879",
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/market-boneli-og85130309me": "2026-12-29T23:37:15.128842"
     },
     "imena": [
       "Bojana"
@@ -3173,7 +3179,8 @@
   },
   "38267649444": {
     "urls": {
-      "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me": "2026-12-24T22:53:09.130885"
+      "https://www.oglasi.me/nekretnine/garaze-parking/strazarska-kucica-og85067014me": "2026-12-24T22:53:09.130885",
+      "https://www.oglasi.me/nekretnine/poslovni-prostori/market-boneli-og85130309me": "2026-12-29T23:37:15.128852"
     },
     "imena": [
       "Bojana"
@@ -3249,6 +3256,22 @@
     },
     "imena": [
       "Sass"
+    ]
+  },
+  "38269373505": {
+    "urls": {
+      "https://www.patuljak.me/oglas/izdajem-dvosoban-stan-63-m2--703685": "2026-12-29T23:36:55.858006"
+    },
+    "imena": [
+      "B"
+    ]
+  },
+  "38267284400": {
+    "urls": {
+      "https://www.oglasi.me/nekretnine/stanovi/izdajem-garsonjeru-22m2-preko-puta-djecije-bolnice-og85128832me": "2026-12-29T23:37:15.129086"
+    },
+    "imena": [
+      "Goran"
     ]
   }
 }
