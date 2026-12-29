@@ -1,130 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/podgorica-zagoric-jednosoban-stan-41-m%c2%b2/": {
-    "ts": "2026-12-20T18:21:27.310037",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan--og85024070me": {
-    "ts": "2026-12-20T18:21:45.248449",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Adela",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan--og85024070me",
-      "lokacija": "Podgorica",
-      "cijena": "600.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269915729"
-      ],
-      "_opis": "Opis oglasa Izdajem jednosoban stan u City kvartu, Profesorka zgrada prva od MasterQuart.\nNa trećem spratu se nalazi. Stan je namješten.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Oglas sadrži lično ime i neformalan tekst, ali nema dovoljno jasnih signala koji bi potvrdili vlasništvo ili rad agencije."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-garsonjera--gintas-og85023102me": {
-    "ts": "2026-12-20T18:21:45.248496",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjestenu-garsonjeru-od-01-01-2027-g--og85021153me": {
-    "ts": "2026-12-20T18:21:45.248599",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Senad.S.",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjestenu-garsonjeru-od-01-01-2027-g--og85021153me",
-      "lokacija": "Podgorica",
-      "cijena": "300.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267068887"
-      ],
-      "_opis": "Opis oglasa Garsonjera potpuno opremljena",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Tekst oglasa je previše kratak i ne sadrži dovoljno indikatora za preciznu identifikaciju oglašivača."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/poslovni-prostori/magacin-og85022665me": {
-    "ts": "2026-12-20T18:21:45.248636",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Suzana",
-      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/magacin-og85022665me",
-      "lokacija": "Podgorica",
-      "cijena": "6.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267042561"
-      ],
-      "_opis": "",
-      "_uid": null
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--40m---stari-aerodrom--podgorica-og85022380me": {
-    "ts": "2026-12-20T18:21:45.248671",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Predrag",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdavanje--jednosoban-stan--40m---stari-aerodrom--podgorica-og85022380me",
-      "lokacija": "Podgorica",
-      "cijena": "350.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38268583118"
-      ],
-      "_opis": "Opis oglasa Izdaje se komforan jednosoban stan u mirnom dijelu Podgorice, na Starom Aerodromu, idealan za ugodan život.\n\nZa vise informacija pozovite na broj telefon 068-583-118",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Oglas je kratak i ne sadrži specifične termine koji bi jasno ukazali na to da li je oglašivač vlasnik ili agent."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-og81802465me": {
-    "ts": "2026-12-20T18:21:45.248755",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste--6951m2--podgorica-og57018862me": {
-    "ts": "2026-12-20T18:21:45.249009",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/garaze-parking/izdajem-garazna-mjesta-zabjelo-og85025204me": {
-    "ts": "2026-12-20T22:22:27.460655",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Andjela",
-      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/izdajem-garazna-mjesta-zabjelo-og85025204me",
-      "lokacija": "Podgorica",
-      "cijena": "60.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38267473234"
-      ],
-      "_opis": "Opis oglasa Izdajem tri garažna parking mjesta na Zabjelu, u blizini Bistro Diagonal. Odlična lokacija i lak pristup. \n\nThree garage parking spaces available for rent in Zabjelo, Podgorica, near Bistro Diagonal.\n\nConvenient location with easy access.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "nesigurno",
-        "razlog": "Tekst je kratak i neutralan bez specifičnih ključnih riječi koje bi jasno potvrdile vlasništvo ili agencijsko zastupanje."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-29m2-podgorica-city-kvart-4/": {
     "ts": "2026-12-21T08:52:22.084851",
     "status": "posrednik",
@@ -3482,5 +3356,59 @@
     "ts": "2026-12-28T17:48:15.187194",
     "status": "posrednik",
     "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-stari-aerodrom-dvosoban-stan-71-m%c2%b2/": {
+    "ts": "2026-12-29T01:53:07.955292",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199": {
+    "ts": "2026-12-29T01:53:09.884319",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Stanovi Apartmani Podgorica",
+      "oglas_link": "https://www.pazar3.me/oglas/kuca-za-izdavanje-podgorica-dvosobna-kuca-sa-dvoristem/3316199",
+      "lokacija": "Podgorica",
+      "cijena": "",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38267161616"
+      ],
+      "_opis": "Kuća za izdavanje Podgorica | Dvosobna kuća sa dvorištem, Masline Izdaje se komforna, potpuno namještena dvosobna kuća površine 80 m² u Maslinama, preko puta hotela Holiday, na svega 1,5 km od samog centra Podgorice. Nalazi se na prostranom imanju od 1.200 m², što pruža rijedak spoj mira, privatnosti i blizine grada. Dostupna je i za kratkoročni najam. Kuća ima dvije spavaće sobe, prostran dnevni boravak, kuhinju, kupatilo, balkon, ostavu i podrum. Opremljena je klimom i šporetom na drva. Kuća je djelimično renovirana: uređeno je kupatilo i drugi dijelovi kuće, a zidovi unutra i spolja su okrečeni. Na raspolaganju su privatni parking za više vozila i uređeno dvorište sa voćnjakom u kojem rastu smokve, jabuke, pitomi i divlji šipak i drugo bilje. U neposrednoj blizini su prodavnice, supermarketi, škola i javni prevoz, što lokaciju čini izuzetno praktičnom za svakodnevni život. Idealna je za sve koji cijene mir, prostor i boravak u prirodi, a žele biti na nekoliko minuta od centra grada. 📞 Za više informacija i zakazivanje razgledanja, slobodno nas kontaktirajte. Tel: +382 67 16 16 16 (WhatsApp & Viber) E: info@rentastanovi.com",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Naziv oglašivača predstavlja firmu, koristi se množina u obraćanju i navedena je profesionalna imejl adresa sa domenom kompanije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/podgorica-dalmatinska-dvosoban-stan-100-m%c2%b2/": {
+    "ts": "2026-12-29T01:53:10.871897",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-garsonjera--zagoric-og85117136me": {
+    "ts": "2026-12-29T01:53:14.353389",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/ustupanje-aktivnog-butika-zenske-garderobe---centar-podgorice-og84817870me": {
+    "ts": "2026-12-29T01:53:14.353969",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "VELORA Butik",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/ustupanje-aktivnog-butika-zenske-garderobe---centar-podgorice-og84817870me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267993988"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
   }
 }
