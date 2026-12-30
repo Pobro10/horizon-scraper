@@ -1,97 +1,4 @@
 {
-  "https://www.pazar3.me/oglas/garsonjera-u-citi-kvartu/3315887": {
-    "ts": "2026-12-22T01:24:01.239539",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Evgenij",
-      "oglas_link": "https://www.pazar3.me/oglas/garsonjera-u-citi-kvartu/3315887",
-      "lokacija": "Podgorica",
-      "cijena": "400 €",
-      "izvor": "Pazar3.me",
-      "telefoni": [
-        "38265970677"
-      ],
-      "_opis": "#Iznajmljuje se #Podgorica 📍 Distrikt: City Kvart Garsonjera, 36 kvadratnih metara, 2. sprat. Potpuno namještena, mašina za veš, TV, klima uređaj, dobro opremljena kuhinja. ✅ Veoma popularno mjesto za život u Podgorici. 🏡 Godišnji ugovor o zakupu. 📝 ✅ Cijena: 400 €/mjesečno. Pošaljite mi privatnu poruku: ☎️ +79126833605 (Viber, WhatsApp, Telegram)"
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-vranici-kuca-308-m%c2%b2/": {
-    "ts": "2026-12-22T01:24:06.020027",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-city-kvart-jednosoban-stan-54-m%c2%b2-2/": {
-    "ts": "2026-12-22T01:24:09.086623",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/podgorica-gornja-gorica-dvosoban-stan-60-m%c2%b2/": {
-    "ts": "2026-12-22T01:24:12.116510",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/lux-jednosoban-stan-iza-delte-og85035287me": {
-    "ts": "2026-12-22T01:24:19.390921",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/garaze-parking/parking-mesto--og85034590me": {
-    "ts": "2026-12-22T01:24:19.391037",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Elena",
-      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/parking-mesto--og85034590me",
-      "lokacija": "Podgorica",
-      "cijena": "70.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269999376",
-        "38269482795"
-      ],
-      "_opis": "Opis oglasa Izdaje se parking mjesto u stambenoj zgradi u ulici 4.jula preko puta Tehnomax-a.\nGaražno mjesto je idealno za sigurno i prakticno parkiranje za sve koje žele da izbegnu svakodnevnu potragu za parkiranjem.\nIzdajem na period od godinu dana ,unapred plaćanje za cijelu godinu.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je napisan u prvom licu jednine uz jednostavnu formu i bez agencijskih oznaka."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-city-kvart-og85034392me": {
-    "ts": "2026-12-22T01:24:19.391147",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-stari-aerodrom-og85034184me": {
-    "ts": "2026-12-22T01:24:19.391225",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og85034096me": {
-    "ts": "2026-12-22T01:24:19.391287",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Danijela",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og85034096me",
-      "lokacija": "Podgorica",
-      "cijena": "400.00 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269674549"
-      ],
-      "_opis": "",
-      "_uid": null
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--city-kvart-og85033843me": {
-    "ts": "2026-12-22T01:24:19.391319",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-42m2-podgorica-centar-2/": {
     "ts": "2026-12-22T08:52:49.661956",
     "status": "posrednik",
@@ -3478,6 +3385,104 @@
       "_ai": {
         "presuda": "vlasnik",
         "razlog": "Oglas sadrži lično ime i preciznu adresu objekta bez pominjanja agencijskih šifri ili provizije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.pazar3.me/oglas/izdavanje-jednosoban-stan-50m-ljubovic-podgorica/3316553": {
+    "ts": "2026-12-30T06:22:57.869505",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/izdavanje-dvosoban-stan-60m-blok-9-podgorica/3316552": {
+    "ts": "2026-12-30T06:22:59.517024",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/izdaje-se-stan-na-starom-aerodromu/3316547": {
+    "ts": "2026-12-30T06:23:01.886237",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Vera",
+      "oglas_link": "https://www.pazar3.me/oglas/izdaje-se-stan-na-starom-aerodromu/3316547",
+      "lokacija": "Podgorica",
+      "cijena": "350 €",
+      "izvor": "Pazar3.me",
+      "telefoni": [
+        "38269155194"
+      ],
+      "_opis": "Izdaje se uredan, funkcionalan i kompletno namješten dvosoban stan na Starom Aerodromu (površina: 67 m², sprat: 4). Stan ima dvije spavaće sobe, tri terase, eloksiranu bravariju i dvije klime. Nalazi se na dobroj lokaciji u blizini gradskog prevoza, marketa, iza škole Pavle Rovinski Stari Aerodrom. Cijena: 350 € mjesečno (+ režije). Uslovi: Izdavanje na duži period, obavezan depozit u visini jedne mjesečne kirije i potpisivanje ugovora. Useljenje: Od ___ (slobodan za 5–6 mjeseci / po isteku trenutnog zakupa). Za više informacija i dogovor oko gledanja stana, javite se na broj telefona: 069 155 194.",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično i oglas je informativan, ali nedostaju ključne riječi poput 'vlasnik' ili znakovi agencije kao što je ID broj."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.pazar3.me/oglas/kuca-238-m-+plac-820-m-legalizovano-murtovina-2-km-o/3259011": {
+    "ts": "2026-12-30T06:23:03.767604",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje--og84641052me": {
+    "ts": "2026-12-30T06:23:13.389291",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "/Milan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje--og84641052me",
+      "lokacija": "Podgorica",
+      "cijena": "3000 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269022010"
+      ],
+      "_opis": "",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/dva-pp-po-45m2-izdaju-se-zasebno-og75017223me": {
+    "ts": "2026-12-30T06:23:13.389342",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "m.t",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/dva-pp-po-45m2-izdaju-se-zasebno-og75017223me",
+      "lokacija": "Podgorica",
+      "cijena": "500.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267225087"
+      ],
+      "_opis": "Opis oglasa poslovni prostor 45m2,masline ulica v.bogisica-glavni ulaz kasarna, ispred veci parking, izuzetno prometna ulica, blizu idea marketa, glavi ulaz ukasarnu,..iskljucivo na duzi period...cijena mjesecnog zakupa 500e-45m2",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Neformalan stil pisanja i inicijali umjesto naziva agencije ukazuju na privatnog vlasnika."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-u-tolosima-og84848135me": {
+    "ts": "2026-12-30T06:23:13.389567",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Srdjan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-u-tolosima-og84848135me",
+      "lokacija": "Podgorica",
+      "cijena": "550.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267511416"
+      ],
+      "_opis": "Opis oglasa Izdajem potpuno namjesten stan u novoizgradjenoj zgradi Posh Residence komplexa u Tolosima. \nStan se nalazi  na prvom spratu zgrade i jugoistocno je pozicioniran sto ga cini veoma toplim i prozracnim. \nKuhinja je komplet opremljena ugradnom tehnikom, a soba i hodnik ugradnim plakarima koji pruzaju komfor!\nParking obezbijedjen, rampa na ulazu kompleksa, video nadzor….\nCijena 550 eura po dogovoru\nKontakt   +382 67 511 416",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je napisan u prvom licu i bez agencijskih šifri, ali nedostaje izričita napomena da oglas postavlja vlasnik."
       }
     },
     "p": 1,
