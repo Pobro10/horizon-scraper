@@ -2567,124 +2567,81 @@ def run_realitica() -> tuple[list[dict], list[dict]]:
 # oglasi sa opisom, cijenom, lokacijom, datumom i oglašivačem (isAgency).
 # Server čita samo liste, ne otvara oglase i ne otkriva brojeve telefona.
 ESTITOR_BASE = "https://estitor.com"
-ESTITOR_LISTE = [("prodaja", "podgorica"), ("izdavanje", "podgorica")] + [
-    ("prodaja", g) for g in ("tivat", "kotor", "bar", "budva", "kolasin")]
-ESTITOR_MAX_STRANA = 8
-
-
-def _astro(v):
-    """Astro serijalizacija props-a: [0, x] je vrijednost, [1, [...]] niz."""
-    if isinstance(v, list) and len(v) == 2 and isinstance(v[0], int):
-        t, x = v
-        if t == 1 and isinstance(x, list):
-            return [_astro(i) for i in x]
-        return _astro(x)
-    if isinstance(v, dict):
-        return {k: _astro(x) for k, x in v.items()}
-    return v
-
-
-def _est_strana(namjena: str, grad: str, strana: int) -> list[dict] | None:
-    put = f"/me/nekretnine/namjena-{namjena}/grad-{grad}" + (f"/strana-{strana}" if strana > 1 else "")
-    r = get(ESTITOR_BASE + put + "?sort=latest")
-    if r is None:
-        return None
-    soup = BeautifulSoup(r.text, "lxml")
-    linkovi = {}
-    for a in soup.select('a[href*="/id-"]'):
-        m = re.search(r"/id-(\d+)", a.get("href", ""))
-        if m:
-            linkovi.setdefault(m.group(1), ESTITOR_BASE + a["href"].split("?")[0])
+def estitor_inbox() -> list[tuple[dict, object]]:
+    """(oglas, ref) koje je Marko poslao Estitor dugmetom iz browsera (server dobija 403)."""
+    db = _fs_db()
+    if db is None:
+        return []
     out = []
-    for isl in soup.find_all("astro-island"):
-        pr = isl.get("props") or ""
-        if '"ads"' not in pr or "isAgency" not in pr:
-            continue
-        try:
-            ads = _astro(json.loads(pr)).get("ads") or []
-        except Exception:
-            continue
-        for ad in ads:
-            if not isinstance(ad, dict) or not ad.get("id"):
-                continue
-            ad["_link"] = linkovi.get(str(ad["id"])) or f"{ESTITOR_BASE}/me/nekretnine/namjena-{namjena}/grad-{grad}/id-{ad['id']}"
-            out.append(ad)
-        break
+    try:
+        for d in db.collection("estitor_inbox").limit(400).stream():
+            x = d.to_dict() or {}
+            try:
+                ad = json.loads(x.get("ad") or "{}")
+            except Exception:
+                ad = {}
+            if ad.get("link", "").startswith(ESTITOR_BASE + "/") and ad.get("id"):
+                out.append((ad, d.reference))
+            else:
+                d.reference.delete()
+    except Exception as e:
+        log.warning("Estitor inbox nije učitan: %s", e)
     return out
+
+
+def estitor_objavi_vidjene() -> None:
+    db = _fs_db()
+    if db is None:
+        return
+    try:
+        with _SEEN_LOCK:
+            us = sorted(u for u in SEEN if u.startswith(ESTITOR_BASE + "/"))
+        db.collection("scraper_pub").document("estitor_seen").set({"u": us[-4000:]})
+    except Exception as e:
+        log.warning("Estitor lista viđenih nije objavljena: %s", e)
 
 
 def run_estitor() -> tuple[list[dict], list[dict]]:
     log.info("═" * 60)
-    log.info("  ESTITOR.COM  (od %s)", CUTOFF.strftime("%d.%m.%Y %H:%M"))
+    log.info("  ESTITOR.COM  (dugme iz browsera)")
     log.info("═" * 60)
     IZ = "Estitor"
     leads: list[dict] = []
     review: list[dict] = []
-    kandidati: list[tuple[str, dict]] = []
-    po_oglasivacu: dict[str, int] = {}
-    http_fail = False
-    for namjena, grad in ESTITOR_LISTE:
-        for strana in range(1, ESTITOR_MAX_STRANA + 1):
-            ads = _est_strana(namjena, grad, strana)
-            if ads is None:
-                http_fail = True
-                break
-            if not ads:
-                break
-            stari = 0
-            for ad in ads:
-                u = ad.get("createdByUser") or {}
-                uid = str(u.get("id") or "")
-                po_oglasivacu[uid] = po_oglasivacu.get(uid, 0) + 1
-                dt = None
-                try:
-                    dt = datetime.fromisoformat(str(ad.get("createdAt") or "").replace("Z", "+00:00")).astimezone(TZ_LOKALNO).replace(tzinfo=None)
-                except Exception:
-                    pass
-                if dt is not None and dt < CUTOFF:
-                    stari += 1
-                    continue
-                if u.get("isAgency") or u.get("investor"):
-                    continue
-                kandidati.append((namjena, ad))
-            log.info("  %s/%s str. %d: %d oglasa, %d starih", namjena, grad, strana, len(ads), stari)
-            if stari >= len(ads) - 2:     # izdvojeni (premium) mogu biti stari i na vrhu
-                break
-            time.sleep(DELAY_LISTING)
-    if http_fail and not kandidati:
-        send_warning_email(IZ, 0, 0, vrsta="http")
+    inbox = estitor_inbox()
+    if not inbox:
+        log.info("  inbox prazan")
         return leads, review
-    _blokada_reset(IZ)
+    log.info("  dugme: %d oglasa fizičkih lica", len(inbox))
     vidjeni = set()
-    for namjena, ad in kandidati:
-        link = ad["_link"]
+    for ad, ref in inbox:
+        link = ad["link"]
         if link in vidjeni:
             continue
         vidjeni.add(link)
-        u = ad.get("createdByUser") or {}
-        ime = (str(u.get("firstName") or "") + " " + str(u.get("lastName") or "")).strip() or "Estitor oglašivač"
-        loc = ad.get("location") or {}
-        dijelovi = []
-        while isinstance(loc, dict) and loc.get("name") and loc.get("locationType") != "COUNTRY":
-            dijelovi.append(str(loc["name"]))
-            loc = loc.get("parent")
-        lokacija = ", ".join(reversed(dijelovi))
-        opis = str(ad.get("description") or "")
+        ime = str(ad.get("ime") or "").strip() or "Estitor oglašivač"
+        opis = str(ad.get("opis") or "")
         tel: list[str] = []
-        for m in _PHONE_IN_TEXT.finditer(opis + " " + str(ad.get("phoneNumber") or "")):
+        for m in _PHONE_IN_TEXT.finditer(opis + " " + str(ad.get("tel") or "")):
             np_ = normalize_phone(m.group(0))
             if np_ and np_ not in tel:
                 tel.append(np_)
-        cij = ad.get("price")
+        cij, izd = ad.get("cijena"), ad.get("namjena") == "izdavanje"
+        try:
+            cij_t = f"{int(cij):,} €".replace(",", ".") + (" mjesečno" if izd else "") if cij else (str(ad.get("priceText") or "") or "Na upit")
+        except Exception:
+            cij_t = "Na upit"
         lead = {
-            "ime": ime, "oglas_link": link, "lokacija": lokacija,
-            "cijena": (f"{int(cij):,} €".replace(",", ".") + (" mjesečno" if namjena == "izdavanje" else "")) if cij else str(ad.get("priceText") or "Na upit"),
-            "izvor": "Estitor", "telefoni": tel, "_opis": opis, "_namjena": "najam" if namjena == "izdavanje" else "prodaja",
+            "ime": ime, "oglas_link": link, "lokacija": str(ad.get("lokacija") or ""),
+            "cijena": cij_t, "izvor": "Estitor", "telefoni": tel, "_opis": opis,
+            "_namjena": "najam" if izd else "prodaja",
         }
         cached = seen_get(link)
         if cached is None:
             phones_record(link, ime, tel)
-        status, razlog = is_broker(ime, po_oglasivacu.get(str(u.get("id") or ""), 1), tel)
+        status, razlog = is_broker(ime, int(ad.get("broj") or 1), tel)
+        if status == "posrednik":
+            log.info("  [posrednik] %-28s (%s)", ime, razlog)
         if cached is None:
             seen_record(link, status, dict(lead) if status in ("vlasnik", "provjeri") else None)
             _audit_log(IZ, ime, link, "poslat" if status == "vlasnik" else status, razlog)
@@ -2693,6 +2650,12 @@ def run_estitor() -> tuple[list[dict], list[dict]]:
             review.append(lead)
         elif status == "vlasnik":
             leads.append(lead)
+    for ad, ref in inbox:
+        try:
+            ref.delete()
+        except Exception:
+            pass
+    estitor_objavi_vidjene()
     log.info("Estitor: %d vlasnika, %d za provjeru (od %d privatnih oglasa)", len(leads), len(review), len(vidjeni))
     return leads, review
 
