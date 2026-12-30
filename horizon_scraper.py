@@ -98,7 +98,51 @@ BROKER_PHONES = {np for p in _B.get("phones", []) if (np := normalize_phone(p))}
 _PHONE_IN_TEXT = re.compile(r"(?:\+?\s*382|0)\s*6[0-9](?:[\s./-]?\d){5,7}")
 
 # ── Opšte postavke ─────────────────────────────────────────────
-FILTER_CITY      = "Podgorica"
+FILTER_CITY      = "Podgorica"   # glavni grad (prodaja i izdavanje)
+# Marko 30.12.2026: Podgorica prodaja i izdavanje; ovi gradovi samo prodaja
+GRADOVI_PRODAJA  = ("Tivat", "Kotor", "Bar", "Budva", "Kolašin")
+_DIAK = str.maketrans("čćšžđČĆŠŽĐ", "ccszdCCSZD")
+
+
+def _bez_kvacica(t: str) -> str:
+    return (t or "").translate(_DIAK).lower()
+
+
+def grad_iz(tekst: str) -> str | None:
+    """Koji od naših gradova je u tekstu (lokacija, adresa, url). None ako nijedan."""
+    t = _bez_kvacica(tekst)
+    if "podgoric" in t:
+        return "Podgorica"
+    for g in GRADOVI_PRODAJA:
+        if re.search(r"(?<![a-z])" + _bez_kvacica(g) + r"(?![a-z])", t):
+            return g
+    return None
+
+
+_NAJAM_RX = re.compile(r"(?i)izdaj|izdavanj|iznajm|kirij|zakup|najam|najm|\brent|mjese[cč]n|mese[cč]n|/\s*mj")
+
+
+def je_najam(l: dict) -> bool:
+    """Gruba procjena da li je oglas izdavanje: rijeci u linku i pocetku opisa, ili mala cijena."""
+    if l.get("_namjena") in ("prodaja", "najam"):
+        return l["_namjena"] == "najam"
+    t = " ".join([str(l.get("oglas_link") or ""), str(l.get("naslov") or ""), str(l.get("_opis") or "")[:220], str(l.get("cijena") or "")])
+    if _NAJAM_RX.search(t):
+        return True
+    m = re.sub(r"[^\d]", "", str(l.get("cijena") or "").split(",")[0])
+    return bool(m) and 0 < int(m) < 2500
+
+
+def grad_dozvoljen(lokacija: str) -> bool:
+    return grad_iz(lokacija) is not None
+
+
+def politika_ok(l: dict) -> bool:
+    """Podgorica: sve. Ostali gradovi sa liste: samo prodaja."""
+    g = grad_iz(" ".join([str(l.get("lokacija") or ""), str(l.get("oglas_link") or "")]))
+    if not g:
+        return False
+    return g == "Podgorica" or not je_najam(l)
 MAX_PAGES        = 15
 REALITICA_PAGES  = 2
 DELAY_LISTING  = 1.0
@@ -1099,6 +1143,9 @@ def push_panel(leads: list[dict], review: list[dict]) -> bool:
         link = l.get("oglas_link") or ""
         if not link:
             continue
+        if not politika_ok(l):
+            log.info("  [preskačem] %s: van gradova ili izdavanje van Podgorice", link)
+            continue
         try:
             ref = db.collection("scraper_leads").document(hashlib.sha1(link.encode()).hexdigest()[:20])
             snap = ref.get()
@@ -1119,6 +1166,8 @@ def push_panel(leads: list[dict], review: list[dict]) -> bool:
                     "ime": str(l.get("ime") or "")[:120],
                     "link": link,
                     "lokacija": str(l.get("lokacija") or "")[:160],
+                    "grad": grad_iz(" ".join([str(l.get("lokacija") or ""), link])) or "",
+                    "namjena": "izdavanje" if je_najam(l) else "prodaja",
                     "cijena": str(l.get("cijena") or "")[:60],
                     "izvor": str(l.get("izvor") or ""),
                     "telefoni": [str(t) for t in (l.get("telefoni") or [])][:4],
@@ -1305,7 +1354,7 @@ def run_oglasi() -> tuple[list[dict], list[dict]]:
 
         page_new = 0
         for url, date_text, grad in cards:
-            if FILTER_CITY and FILTER_CITY.lower() not in grad.lower():
+            if not grad_dozvoljen(grad):
                 continue
 
             recent = is_recent(date_text)
@@ -1517,7 +1566,7 @@ def _parse_patuljak_html(url: str, html: str) -> dict | str:
             lokacija = spans[1].get_text(strip=True)
             break
 
-    if FILTER_CITY and FILTER_CITY.lower() not in lokacija.lower():
+    if not grad_dozvoljen(lokacija):
         log.debug("  [drugi grad] %s  →  %s", url, lokacija)
         return "drugi_grad"
 
@@ -1764,7 +1813,7 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
 
 PAZAR3_BASE        = "https://www.pazar3.me"
 PAZAR3_KATEGORIJE  = ("stanovi", "kuce-vile", "placevi-njive-farme")
-PAZAR3_GRAD        = "podgorica"
+PAZAR3_GRADOVI     = ("podgorica", "tivat", "kotor", "bar", "budva", "kolasin")
 PAZAR3_TIPOVI_OK   = ("iznajmljuje se", "prodaje se")
 
 _P3_MJESECI = {"jan": 1, "feb": 2, "mar": 3, "mart": 3, "apr": 4, "maj": 5,
@@ -1805,9 +1854,9 @@ def _p3_parse_date(text: str) -> datetime | None:
     return None
 
 
-def _p3_index_cards(kategorija: str, page: int) -> list[tuple[str, str, str, bool]] | None:
+def _p3_index_cards(kategorija: str, page: int, grad: str = "podgorica") -> list[tuple[str, str, str, bool]] | None:
     """Vraća [(link, naslov, datum_tekst, prodavnica)] ili None na HTTP grešku."""
-    url = (f"{PAZAR3_BASE}/oglasi/nekretnine/{kategorija}/{PAZAR3_GRAD}"
+    url = (f"{PAZAR3_BASE}/oglasi/nekretnine/{kategorija}/{grad}"
            f"?Private=True&Page={page}")
     r = get(url)
     if r is None:
@@ -1867,7 +1916,7 @@ def _parse_pazar3_listing(url: str) -> dict | str | None:
         return "drugi_tip"
 
     lokacija = tags.get("lokacija", "")
-    if FILTER_CITY and FILTER_CITY.lower() not in lokacija.lower():
+    if not grad_dozvoljen(lokacija):
         return "drugi_grad"
 
     opis_tag = soup.select_one("div.description-area")
@@ -1928,6 +1977,7 @@ def _parse_pazar3_listing(url: str) -> dict | str | None:
         "oglas_link":  url,
         "lokacija":    lokacija,
         "cijena":      cijena,
+        "_namjena":    "najam" if "iznajm" in tip else ("prodaja" if "prodaje" in tip else ""),
         "izvor":       "Pazar3.me",
         "telefoni":    telefoni,
         "_opis":       opis,
@@ -1945,10 +1995,10 @@ def run_pazar3() -> tuple[list[dict], list[dict]]:
     total_cards: int       = 0
     http_fail:   bool      = False
 
-    for kat in PAZAR3_KATEGORIJE:
+    for grad, kat in [(g, k) for g in PAZAR3_GRADOVI for k in PAZAR3_KATEGORIJE]:
         old_in_row = 0
         for page in range(1, MAX_PAGES + 1):
-            cards = _p3_index_cards(kat, page)
+            cards = _p3_index_cards(kat, page, grad)
             if cards is None:
                 http_fail = True
                 break
@@ -1973,7 +2023,7 @@ def run_pazar3() -> tuple[list[dict], list[dict]]:
                 u_queue.add(link)
                 queue.append(link)
                 page_new += 1
-            log.info("  %s str. %d: %d novih od %d kartica", kat, page, page_new, len(cards))
+            log.info("  %s/%s str. %d: %d novih od %d kartica", grad, kat, page, page_new, len(cards))
             # lista je po datumu opadajuća (poslije promo kartica na vrhu)
             if old_in_row >= MAX_OLD_IN_ROW:
                 break
@@ -2112,7 +2162,7 @@ def _parse_oglasicg_listing(url: str) -> dict | str | None:
             return "old"
 
     lokacija = det.get("lokacija", "")
-    if FILTER_CITY and FILTER_CITY.lower() not in lokacija.lower():
+    if not grad_dozvoljen(lokacija):
         return "drugi_grad"
     if _OCG_TIP_LOS.search(naslov) or _OCG_TIP_LOS.search(det.get("tip oglasa", "")):
         return "drugi_tip"
@@ -2172,7 +2222,7 @@ def run_oglasicg() -> tuple[list[dict], list[dict]]:
                     old_in_row += 1
                     continue
                 old_in_row = 0
-                if FILTER_CITY and grad and FILTER_CITY.lower() not in grad.lower():
+                if grad and not grad_dozvoljen(grad):
                     continue
                 if link not in queue:
                     queue.append(link)
@@ -2234,7 +2284,8 @@ def run_oglasicg() -> tuple[list[dict], list[dict]]:
 # OGLASI.VIJESTI.ME  (Listivo; svaki oglas ima "Privatni korisnik" / "Poslovni korisnik")
 # ──────────────────────────────────────────────────────────────
 VIJESTI_BASE  = "https://oglasi.vijesti.me"
-VIJESTI_INDEX = VIJESTI_BASE + "/ponude/nekretnine-real-estate/?lokacija=podgorica"
+VIJESTI_INDEX = VIJESTI_BASE + "/ponude/nekretnine-real-estate/?lokacija={grad}"
+VIJESTI_GRADOVI = ("podgorica", "tivat", "kotor", "bar", "budva", "kolasin")
 VIJESTI_SAJT_TEL = {"38220404604"}   # broj Vijesti (oglasi predati preko njihovog marketinga)
 _VIJ_REL = re.compile(r"(\d+)\s*(sek|min|sat|h\b|dan|sedm|mjes|god)")
 _VIJ_JED = {"sek": 1 / 3600, "min": 1 / 60, "sat": 1, "h": 1, "dan": 24, "sedm": 168, "mjes": 720, "god": 8760}
@@ -2251,17 +2302,29 @@ def _vij_date(t: str) -> datetime | None:
 
 def _vij_index() -> list[tuple[str, str, str, str, str]] | None:
     """Vraća [(link, naslov, cijena, adresa, vrijeme)] ili None na HTTP grešku."""
-    r = get(VIJESTI_INDEX)
-    if r is None:
+    out, ok = [], False
+    for grad in VIJESTI_GRADOVI:
+        r = get(VIJESTI_INDEX.format(grad=grad))
+        if r is None:
+            continue
+        ok = True
+        _vij_kartice(BeautifulSoup(r.text, "lxml"), out)
+        time.sleep(DELAY_LISTING)
+    if not ok:
         return None
-    soup = BeautifulSoup(r.text, "lxml")
-    out = []
+    seen_l, uniq = set(), []
+    for x in out:
+        if x[0] not in seen_l:
+            seen_l.add(x[0]); uniq.append(x)
+    return uniq
+
+
+def _vij_kartice(soup, out: list) -> None:
     for c in soup.select("a.listivo-listing-card-v4[href]"):
         g = lambda s: (c.select_one(s).get_text(" ", strip=True) if c.select_one(s) else "")
         info = c.select_one(".location-time-info")
         out.append((c["href"].split("?")[0], g(".listivo-listing-card-v4__name"), g(".listivo-listing-card-v4__value"),
                     g(".listivo-listing-card-v4__address"), info.get_text(" ", strip=True) if info else ""))
-    return out
 
 
 def _parse_vijesti_listing(url: str, naslov: str, cijena: str, adresa: str) -> dict | str | None:
@@ -2274,7 +2337,7 @@ def _parse_vijesti_listing(url: str, naslov: str, cijena: str, adresa: str) -> d
         return "posrednik"
     if "Privatni korisnik" not in txt:
         return "selector_fail"
-    if FILTER_CITY and FILTER_CITY.lower() not in (naslov + " " + adresa + " " + url).lower():
+    if not grad_dozvoljen(naslov + " " + adresa + " " + url):
         return "drugi_grad"
     if re.search(r"(?i)\bkupujem|\btra[zž]im", naslov):
         return "drugi_tip"
@@ -2297,7 +2360,7 @@ def _parse_vijesti_listing(url: str, naslov: str, cijena: str, adresa: str) -> d
     return {
         "ime":        name,
         "oglas_link": url,
-        "lokacija":   adresa or FILTER_CITY,
+        "lokacija":   adresa or grad_iz(naslov + " " + url) or "",
         "cijena":     clean_price(cijena),
         "izvor":      "Vijesti oglasi",
         "telefoni":   telefoni,
@@ -2498,6 +2561,141 @@ def run_realitica() -> tuple[list[dict], list[dict]]:
 # MAIN
 # ──────────────────────────────────────────────────────────────
 
+
+# ── ESTITOR.COM ────────────────────────────────────────────────
+# Liste su server-renderovane (Astro): u props atributu svake liste stoje svi
+# oglasi sa opisom, cijenom, lokacijom, datumom i oglašivačem (isAgency).
+# Server čita samo liste, ne otvara oglase i ne otkriva brojeve telefona.
+ESTITOR_BASE = "https://estitor.com"
+ESTITOR_LISTE = [("prodaja", "podgorica"), ("izdavanje", "podgorica")] + [
+    ("prodaja", g) for g in ("tivat", "kotor", "bar", "budva", "kolasin")]
+ESTITOR_MAX_STRANA = 8
+
+
+def _astro(v):
+    """Astro serijalizacija props-a: [0, x] je vrijednost, [1, [...]] niz."""
+    if isinstance(v, list) and len(v) == 2 and isinstance(v[0], int):
+        t, x = v
+        if t == 1 and isinstance(x, list):
+            return [_astro(i) for i in x]
+        return _astro(x)
+    if isinstance(v, dict):
+        return {k: _astro(x) for k, x in v.items()}
+    return v
+
+
+def _est_strana(namjena: str, grad: str, strana: int) -> list[dict] | None:
+    put = f"/me/nekretnine/namjena-{namjena}/grad-{grad}" + (f"/strana-{strana}" if strana > 1 else "")
+    r = get(ESTITOR_BASE + put + "?sort=latest")
+    if r is None:
+        return None
+    soup = BeautifulSoup(r.text, "lxml")
+    linkovi = {}
+    for a in soup.select('a[href*="/id-"]'):
+        m = re.search(r"/id-(\d+)", a.get("href", ""))
+        if m:
+            linkovi.setdefault(m.group(1), ESTITOR_BASE + a["href"].split("?")[0])
+    out = []
+    for isl in soup.find_all("astro-island"):
+        pr = isl.get("props") or ""
+        if '"ads"' not in pr or "isAgency" not in pr:
+            continue
+        try:
+            ads = _astro(json.loads(pr)).get("ads") or []
+        except Exception:
+            continue
+        for ad in ads:
+            if not isinstance(ad, dict) or not ad.get("id"):
+                continue
+            ad["_link"] = linkovi.get(str(ad["id"])) or f"{ESTITOR_BASE}/me/nekretnine/namjena-{namjena}/grad-{grad}/id-{ad['id']}"
+            out.append(ad)
+        break
+    return out
+
+
+def run_estitor() -> tuple[list[dict], list[dict]]:
+    log.info("═" * 60)
+    log.info("  ESTITOR.COM  (od %s)", CUTOFF.strftime("%d.%m.%Y %H:%M"))
+    log.info("═" * 60)
+    IZ = "Estitor"
+    leads: list[dict] = []
+    review: list[dict] = []
+    kandidati: list[tuple[str, dict]] = []
+    po_oglasivacu: dict[str, int] = {}
+    http_fail = False
+    for namjena, grad in ESTITOR_LISTE:
+        for strana in range(1, ESTITOR_MAX_STRANA + 1):
+            ads = _est_strana(namjena, grad, strana)
+            if ads is None:
+                http_fail = True
+                break
+            if not ads:
+                break
+            stari = 0
+            for ad in ads:
+                u = ad.get("createdByUser") or {}
+                uid = str(u.get("id") or "")
+                po_oglasivacu[uid] = po_oglasivacu.get(uid, 0) + 1
+                dt = None
+                try:
+                    dt = datetime.fromisoformat(str(ad.get("createdAt") or "").replace("Z", "+00:00")).astimezone(TZ_LOKALNO).replace(tzinfo=None)
+                except Exception:
+                    pass
+                if dt is not None and dt < CUTOFF:
+                    stari += 1
+                    continue
+                if u.get("isAgency") or u.get("investor"):
+                    continue
+                kandidati.append((namjena, ad))
+            log.info("  %s/%s str. %d: %d oglasa, %d starih", namjena, grad, strana, len(ads), stari)
+            if stari >= len(ads) - 2:     # izdvojeni (premium) mogu biti stari i na vrhu
+                break
+            time.sleep(DELAY_LISTING)
+    if http_fail and not kandidati:
+        send_warning_email(IZ, 0, 0, vrsta="http")
+        return leads, review
+    _blokada_reset(IZ)
+    vidjeni = set()
+    for namjena, ad in kandidati:
+        link = ad["_link"]
+        if link in vidjeni:
+            continue
+        vidjeni.add(link)
+        u = ad.get("createdByUser") or {}
+        ime = (str(u.get("firstName") or "") + " " + str(u.get("lastName") or "")).strip() or "Estitor oglašivač"
+        loc = ad.get("location") or {}
+        dijelovi = []
+        while isinstance(loc, dict) and loc.get("name") and loc.get("locationType") != "COUNTRY":
+            dijelovi.append(str(loc["name"]))
+            loc = loc.get("parent")
+        lokacija = ", ".join(reversed(dijelovi))
+        opis = str(ad.get("description") or "")
+        tel: list[str] = []
+        for m in _PHONE_IN_TEXT.finditer(opis + " " + str(ad.get("phoneNumber") or "")):
+            np_ = normalize_phone(m.group(0))
+            if np_ and np_ not in tel:
+                tel.append(np_)
+        cij = ad.get("price")
+        lead = {
+            "ime": ime, "oglas_link": link, "lokacija": lokacija,
+            "cijena": (f"{int(cij):,} €".replace(",", ".") + (" mjesečno" if namjena == "izdavanje" else "")) if cij else str(ad.get("priceText") or "Na upit"),
+            "izvor": "Estitor", "telefoni": tel, "_opis": opis, "_namjena": "najam" if namjena == "izdavanje" else "prodaja",
+        }
+        cached = seen_get(link)
+        if cached is None:
+            phones_record(link, ime, tel)
+        status, razlog = is_broker(ime, po_oglasivacu.get(str(u.get("id") or ""), 1), tel)
+        if cached is None:
+            seen_record(link, status, dict(lead) if status in ("vlasnik", "provjeri") else None)
+            _audit_log(IZ, ime, link, "poslat" if status == "vlasnik" else status, razlog)
+        if status == "provjeri":
+            lead["_razlog"] = razlog
+            review.append(lead)
+        elif status == "vlasnik":
+            leads.append(lead)
+    log.info("Estitor: %d vlasnika, %d za provjeru (od %d privatnih oglasa)", len(leads), len(review), len(vidjeni))
+    return leads, review
+
 def main() -> None:
     # pokrenuto Patuljak dugmetom: kljuc mora odgovarati onom u Firestoreu, inace odmah izlazimo
     kl = os.environ.get("PATULJAK_KLJUC", "").strip()
@@ -2530,7 +2728,8 @@ def main() -> None:
     rezultati: dict[str, tuple[list[dict], list[dict]]] = {}
     poslovi = {"Oglasi.me": run_oglasi, "Patuljak.me": run_patuljak,
                "Pazar3.me": run_pazar3, "Realitica.com": run_realitica,
-               "OglasiCG.me": run_oglasicg, "Vijesti oglasi": run_vijesti}
+               "OglasiCG.me": run_oglasicg, "Vijesti oglasi": run_vijesti,
+               "Estitor": run_estitor}
     with ThreadPoolExecutor(max_workers=len(poslovi)) as ex:
         futures = {ex.submit(fn): ime for ime, fn in poslovi.items()}
         for fut in as_completed(futures):
