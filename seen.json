@@ -3487,5 +3487,2464 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-47m2-podgoric--703769": {
+    "ts": "2026-12-30T07:42:55.264572",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-45m-podgori--703776": {
+    "ts": "2026-12-30T07:42:55.275338",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanjejednosoban-stanstari-aerodrom--703725": {
+    "ts": "2026-12-30T07:42:55.287556",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-u-moskovskoj-ulici--703750": {
+    "ts": "2026-12-30T07:42:55.298502",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Svetlana",
+      "oglas_link": "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-u-moskovskoj-ulici--703750",
+      "lokacija": "Podgorica",
+      "cijena": "450.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38269155437"
+      ],
+      "_opis": "Izdajem jednosoban namjesten stan preko Morace u Moskovskoj ulici. 069155437",
+      "_count": 1
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-plac-1550-kvadrata-botun-moze-ujednoa-m--703741": {
+    "ts": "2026-12-30T07:42:55.309914",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "janko",
+      "oglas_link": "https://www.patuljak.me/oglas/prodaje-se-plac-1550-kvadrata-botun-moze-ujednoa-m--703741",
+      "lokacija": "Podgorica",
+      "cijena": "124000.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38267572681"
+      ],
+      "_opis": "Prodaje se plac 1550 kvadrata Botun, moze ujedno,a moze i parcijalno idelano za vise namjena blizu gradu takodje i zaobilaznica, Odlična investicija, Miran kraj, Uknjiženo Tel 067572681",
+      "_count": 1
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703743": {
+    "ts": "2026-12-30T07:42:55.321646",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703735": {
+    "ts": "2026-12-30T07:42:55.333796",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-poslovni-prostor-15m2-podgorica-zabj--703772": {
+    "ts": "2026-12-30T07:42:55.345004",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-garsonjera-30m2-podgorica-zab--703773": {
+    "ts": "2026-12-30T07:42:55.403437",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-42m2-podgori--703770": {
+    "ts": "2026-12-30T07:42:55.416150",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703734": {
+    "ts": "2026-12-30T07:42:55.426724",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-70m-podgorica--703774": {
+    "ts": "2026-12-30T07:42:55.438958",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-50m2-podgoric--703764": {
+    "ts": "2026-12-30T07:42:55.450348",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-65m2-podgori--703767": {
+    "ts": "2026-12-30T07:42:55.462552",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-55m2-podgorica-stari--703775": {
+    "ts": "2026-12-30T07:42:55.473521",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703760": {
+    "ts": "2026-12-30T07:42:55.485237",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-42m2-zabjelo--703717": {
+    "ts": "2026-12-30T07:42:55.495884",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanjejednosoban-stangarazno-mjesto-city-kvart--703726": {
+    "ts": "2026-12-30T07:42:55.507764",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/radanovici-kotor-dvosoban-stan-sa-parkingom-za--703778": {
+    "ts": "2026-12-30T07:42:55.519835",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-gradjevinskog-zemljista-1000-m-sa-projek--703779": {
+    "ts": "2026-12-30T07:42:55.530941",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703759": {
+    "ts": "2026-12-30T07:42:55.542763",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-65-m--703723": {
+    "ts": "2026-12-30T07:42:55.559365",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/spratna-trosobna-kuca-130m2-u-kolasinu--703744": {
+    "ts": "2026-12-30T07:42:55.571597",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-120m2-podgor--703777": {
+    "ts": "2026-12-30T07:42:55.582992",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703738": {
+    "ts": "2026-12-30T07:42:55.595041",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan-povrsine-11552m-u-naselju--703718": {
+    "ts": "2026-12-30T07:42:55.606903",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703761": {
+    "ts": "2026-12-30T07:42:55.617793",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodajajednosoban-stan-zabjelo--703720": {
+    "ts": "2026-12-30T07:42:55.657774",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--703739": {
+    "ts": "2026-12-30T07:42:55.668718",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-70m2-podgorica--703771": {
+    "ts": "2026-12-30T07:42:55.680364",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-50m2-podgoric--703765": {
+    "ts": "2026-12-30T07:42:55.692094",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodajakuca-zabjelo--703721": {
+    "ts": "2026-12-30T07:42:55.703605",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-48m2-podgorica-zabje--703768": {
+    "ts": "2026-12-30T07:42:55.714804",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-zemljiste-751m2-podgorica-gorica-c--703766": {
+    "ts": "2026-12-30T07:42:55.724693",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-dvosoban-stan-70-m2-gintas-lepa-kata-pod--703716": {
+    "ts": "2026-12-30T07:42:55.736458",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mladen",
+      "oglas_link": "https://www.patuljak.me/oglas/izdavanje-dvosoban-stan-70-m2-gintas-lepa-kata-pod--703716",
+      "lokacija": "Podgorica",
+      "cijena": "450.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban stan površine 70 m2 na duži vremenski period. Stan se nalazi u blizini Gintaša, zgrada Lepa Kata u zgradi koja posjeduje lift. Stuktura: ulazni hodnik, dnevni boravak, odvojena kuhinja, predosoblje, dvije spavaće sobe, kupatilo i balkon. Stan je odlično pozicioniran u blizini svih važnih sadržaja – škola, marketa, banaka i gradskog prevoza. Stan se izdaje kompletno namješten. Nalazi se u mirom dijelu grada nadomak centra grada.",
+      "_count": 1
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-120m2-podgorica-centar/": {
+    "ts": "2026-12-30T07:43:22.652749",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-45m%c2%b2-podgorica-city-kvart-3/": {
+    "ts": "2026-12-30T07:43:25.586904",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-55m2-podgorica-stari-aerodrom-2/": {
+    "ts": "2026-12-30T07:43:28.586957",
+    "status": "posrednik",
+    "lead": null
+  },
+  "__blokada__Estitor": {
+    "ts": "2026-12-30T07:43:29.352488",
+    "status": "blokada",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-70m%c2%b2-podgorica-momisici/": {
+    "ts": "2026-12-30T07:43:31.443151",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-30m2-podgorica-zabjelo-2/": {
+    "ts": "2026-12-30T07:43:34.442935",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-poslovni-prostor-15m2-podgorica-zabjelo/": {
+    "ts": "2026-12-30T07:43:37.380006",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-70m2-podgorica-stari-aerodrom/": {
+    "ts": "2026-12-30T07:43:40.269116",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-42m2-podgorica-centar-2/": {
+    "ts": "2026-12-30T07:43:43.291576",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-47m2-podgorica-central-point-2/": {
+    "ts": "2026-12-30T07:43:46.199283",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-trosoban-stan-101m2-podgorica-centar-2/": {
+    "ts": "2026-12-30T07:43:49.155434",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/izdjajem-namjesten-stan-u-uzem-dijelu-tivta-na-duzi-period/3031090": {
+    "ts": "2026-12-30T07:43:49.219319",
+    "status": "star",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-72m2-podgorica-tolosi/": {
+    "ts": "2026-12-30T07:43:52.068653",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.pazar3.me/oglas/prodaje-se-dvosoban-stan-u-kavi-tivat/2259398": {
+    "ts": "2026-12-30T07:43:53.799706",
+    "status": "star",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-65m2-podgorica-preko-morace-2/": {
+    "ts": "2026-12-30T07:43:54.964730",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-zemljiste-751m2-podgorica-gorica-c-2/": {
+    "ts": "2026-12-30T07:43:57.861069",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-stari-aerodrom-5/": {
+    "ts": "2026-12-30T07:44:00.807271",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-50m2-podgorica-stari-aerodrom-4/": {
+    "ts": "2026-12-30T07:44:03.748178",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/a-cosy-villa-in-lepetani/": {
+    "ts": "2026-12-30T07:44:06.696011",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-tivat-with-sea-view/": {
+    "ts": "2026-12-30T07:44:09.749422",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-with-view-in-tivat/": {
+    "ts": "2026-12-30T07:44:12.691057",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/an-apartment-in-tivat/": {
+    "ts": "2026-12-30T07:44:15.742618",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-gosici/": {
+    "ts": "2026-12-30T07:44:18.752766",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/a-plot-in-the-village-krasici/": {
+    "ts": "2026-12-30T07:44:22.852455",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-two-new-buildings-in-djurasevici/": {
+    "ts": "2026-12-30T07:44:26.867665",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-a-new-complex-in-tivat/": {
+    "ts": "2026-12-30T07:44:29.819260",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/for-sale-exclusive-plot-in-tivat-11400-m%c2%b2-with-a-stunning-view-of-the-bay/": {
+    "ts": "2026-12-30T07:44:33.904870",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/6907-two-bedroom-furnished-apartment-63-m%c2%b2-podkuk-tivat/": {
+    "ts": "2026-12-30T07:44:37.875356",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/forest-bay-retreat/": {
+    "ts": "2026-12-30T07:44:42.000906",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/donja-lastva-lastva-park-2/": {
+    "ts": "2026-12-30T07:44:44.989100",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/donja-lastva-lastva-park/": {
+    "ts": "2026-12-30T07:44:47.943973",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-three-bedrooms-in-old-town-of-kotor/": {
+    "ts": "2026-12-30T07:44:51.094308",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/urbanized-commercial-residential-plot-radanovici/": {
+    "ts": "2026-12-30T07:44:54.105412",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-kotor/": {
+    "ts": "2026-12-30T07:44:57.200411",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-kotor-with-sea-view/": {
+    "ts": "2026-12-30T07:45:00.225187",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/new-build-project-radanovici-montenegro/": {
+    "ts": "2026-12-30T07:45:03.314084",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-kotor-2/": {
+    "ts": "2026-12-30T07:45:06.436628",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-kotor/": {
+    "ts": "2026-12-30T07:45:09.558675",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-lastva-grbaljska/": {
+    "ts": "2026-12-30T07:45:12.850254",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-radanovici-2/": {
+    "ts": "2026-12-30T07:45:15.789391",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-radanovici/": {
+    "ts": "2026-12-30T07:45:19.972550",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bigovo/": {
+    "ts": "2026-12-30T07:45:23.978428",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-with-ruins-in-perast/": {
+    "ts": "2026-12-30T07:45:28.061199",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-in-a-small-city-ljuta/": {
+    "ts": "2026-12-30T07:45:30.949608",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-dobrota/": {
+    "ts": "2026-12-30T07:45:35.059972",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-with-two-bedrooms-in-kotor/": {
+    "ts": "2026-12-30T07:45:39.076916",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/urbanized-plot-in-prchanj-with-a-view-of-the-sea/": {
+    "ts": "2026-12-30T07:45:43.119528",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-two-bedrooms-near-the-sea-in-kotor/": {
+    "ts": "2026-12-30T07:45:47.179015",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-bedroom-apartment-in-complex-with-a-swimming-pool-in-dobrota/": {
+    "ts": "2026-12-30T07:45:51.203679",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-two-bedrooms-and-sea-views-in-kotor/": {
+    "ts": "2026-12-30T07:45:54.348138",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/urbanized-plot-for-sale-in-kotor-with-a-view-of-the-bay/": {
+    "ts": "2026-12-30T07:45:58.351512",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-risan-65m2-with-one-bedroom-near-the-sea/": {
+    "ts": "2026-12-30T07:46:01.326402",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-premium-new-building/": {
+    "ts": "2026-12-30T07:46:05.385698",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/for-sale-prime-waterfront-plot-in-stoliv-kotor-2200-m%c2%b2/": {
+    "ts": "2026-12-30T07:46:08.424005",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-2400-m%c2%b2-for-sale-in-stoliv-kotor-near-hyatt-hotel/": {
+    "ts": "2026-12-30T07:46:12.438737",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bigova/": {
+    "ts": "2026-12-30T07:46:16.552626",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-kavac/": {
+    "ts": "2026-12-30T07:46:20.710749",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-with-panoramic-sea-view-in-risan-montenegro-910-m%c2%b2/": {
+    "ts": "2026-12-30T07:46:23.820870",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/6827-hotel-galia-in-prcan-2-334-mln/": {
+    "ts": "2026-12-30T07:46:27.903776",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-skaljari-106-m%c2%b2/": {
+    "ts": "2026-12-30T07:46:32.071598",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-in-prcanj-with-a-bay-view/": {
+    "ts": "2026-12-30T07:46:36.188477",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-on-the-beach-at-lipci/": {
+    "ts": "2026-12-30T07:46:39.192234",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-with-small-house-in-dobre-vode/": {
+    "ts": "2026-12-30T07:46:42.294716",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-dobra-voda/": {
+    "ts": "2026-12-30T07:46:45.378819",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-dobre-vode/": {
+    "ts": "2026-12-30T07:46:48.329644",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bar-2/": {
+    "ts": "2026-12-30T07:46:51.456898",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/mini-hotel-in-sutomore/": {
+    "ts": "2026-12-30T07:46:54.515904",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/unurbanized-plot-in-bar/": {
+    "ts": "2026-12-30T07:46:57.542355",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bar/": {
+    "ts": "2026-12-30T07:47:00.748614",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-susanj/": {
+    "ts": "2026-12-30T07:47:04.842092",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bar-for-commercial-construction/": {
+    "ts": "2026-12-30T07:47:09.134591",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/spacious-apartment-in-bar/": {
+    "ts": "2026-12-30T07:47:13.335819",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-for-sale-1006m2-in-bar/": {
+    "ts": "2026-12-30T07:47:17.414030",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/furnished-house-for-sale-in-susnje-bar/": {
+    "ts": "2026-12-30T07:47:21.446728",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/a-fenced-plot-for-sale-with-a-panoramic-view-of-the-adriatic-sea/": {
+    "ts": "2026-12-30T07:47:25.633424",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bar-just-10m-from-the-sea/": {
+    "ts": "2026-12-30T07:47:28.674289",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/for-sale-plot-in-bar-with-sea-view/": {
+    "ts": "2026-12-30T07:47:32.705495",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-a-new-building-in-dobra-voda-with-sea-views/": {
+    "ts": "2026-12-30T07:47:35.753848",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/the-new-modern-building-offers-a-range-of-one-two-and-three-bedroom-apartments/": {
+    "ts": "2026-12-30T07:47:38.591410",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-of-land-408m2-with-a-magnificent-location-just-500-meters-from-the-shore-in-dobra-voda/": {
+    "ts": "2026-12-30T07:47:42.587203",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-bar-pecurice-2003m%c2%b2/": {
+    "ts": "2026-12-30T07:47:46.733749",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/investment-with-a-sea-view-new-residential-project-in-a-peaceful-part-of-bar/": {
+    "ts": "2026-12-30T07:47:50.778466",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/modern-house-in-bar-with-terrace-and-3-bedrooms/": {
+    "ts": "2026-12-30T07:47:53.782477",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/luxury-villa-with-an-additional-house-swimming-pool-and-spacious-parking-for-sale/": {
+    "ts": "2026-12-30T07:47:56.798829",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/sea-view-land-plot-in-susanj-150-m-from-the-beach-950-m%c2%b2/": {
+    "ts": "2026-12-30T07:47:59.779841",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/for-sale-two-bedroom-apartment-in-bar-brand-new-building/": {
+    "ts": "2026-12-30T07:48:02.768894",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-bedroom-apartment-for-sale-in-bar/": {
+    "ts": "2026-12-30T07:48:06.827044",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-for-sale-in-bar-beautiful-sea-view/": {
+    "ts": "2026-12-30T07:48:09.719655",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/one-bedroom-apartments-in-bar-51-61-m2/": {
+    "ts": "2026-12-30T07:48:12.812987",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/new-build-apartments-in-bar-32-70-m2/": {
+    "ts": "2026-12-30T07:48:15.798886",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-and-three-bedrooms-new-build-apartments-in-bar/": {
+    "ts": "2026-12-30T07:48:18.752700",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-becici-150m-from-the-sea/": {
+    "ts": "2026-12-30T07:48:21.762941",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-becici/": {
+    "ts": "2026-12-30T07:48:24.844846",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/a-villa-with-pool-and-sea-view-in-markovici/": {
+    "ts": "2026-12-30T07:48:27.839589",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-lazi/": {
+    "ts": "2026-12-30T07:48:30.814454",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-budva-with-sea-view-2/": {
+    "ts": "2026-12-30T07:48:33.788890",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/fully-furnished-amazing-family-home-petrovac/": {
+    "ts": "2026-12-30T07:48:36.805194",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-tudorovici/": {
+    "ts": "2026-12-30T07:48:39.765962",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plots-in-rezevici/": {
+    "ts": "2026-12-30T07:48:42.703521",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/an-apartment-with-seaview-in-rafailovici/": {
+    "ts": "2026-12-30T07:48:45.703079",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-budva-with-sea-view/": {
+    "ts": "2026-12-30T07:48:48.881864",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-houses-in-becici/": {
+    "ts": "2026-12-30T07:48:51.968236",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-rezevici/": {
+    "ts": "2026-12-30T07:48:55.068295",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-in-budva/": {
+    "ts": "2026-12-30T07:48:58.114526",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/a-comfortable-apartment-in-przno/": {
+    "ts": "2026-12-30T07:49:01.313594",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-rezevici/": {
+    "ts": "2026-12-30T07:49:04.422721",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-an-unforgettable-sea-view-in-budva/": {
+    "ts": "2026-12-30T07:49:07.454618",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-complex-with-swimming-pool-in-becici/": {
+    "ts": "2026-12-30T07:49:10.401309",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-commercial-premises-in-budva/": {
+    "ts": "2026-12-30T07:49:14.541091",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/spacious-apartment-in-the-center-of-budva/": {
+    "ts": "2026-12-30T07:49:19.018428",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/hotel-for-sale-in-budva/": {
+    "ts": "2026-12-30T07:49:23.098884",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-petrovac/": {
+    "ts": "2026-12-30T07:49:27.123292",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-for-sale-in-rezevici/": {
+    "ts": "2026-12-30T07:49:31.126659",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-the-old-town-in-budva/": {
+    "ts": "2026-12-30T07:49:35.349325",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/mini-hotel-in-budva-2/": {
+    "ts": "2026-12-30T07:49:39.424786",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-blizikuce/": {
+    "ts": "2026-12-30T07:49:43.552056",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/villa-in-petrovac/": {
+    "ts": "2026-12-30T07:49:47.628423",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-in-blizikuce-sveti-stefan-budva/": {
+    "ts": "2026-12-30T07:49:51.879898",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-budva/": {
+    "ts": "2026-12-30T07:49:55.948334",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--soho-city--bar-og85014042me": {
+    "ts": "2026-12-30T07:49:59.065164",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--3228m2--crmnicko-polje--bar-og77850146me": {
+    "ts": "2026-12-30T07:49:59.065466",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--27m2--centar--bar-og80873813me": {
+    "ts": "2026-12-30T07:49:59.065547",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--27m2--bar-og80682173me": {
+    "ts": "2026-12-30T07:49:59.065609",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--42m2--centar--bar-og83645251me": {
+    "ts": "2026-12-30T07:49:59.065662",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--39-m2--susanj--bar-og78304371me": {
+    "ts": "2026-12-30T07:49:59.065712",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/duplex-stan-63m2---budva---rafailovici-og75815209me": {
+    "ts": "2026-12-30T07:49:59.065771",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Gennadiy",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/duplex-stan-63m2---budva---rafailovici-og75815209me",
+      "lokacija": "Budva",
+      "cijena": "257000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269874143"
+      ],
+      "_opis": "Opis oglasa HITNO!\nOdličan dupleks u Rafailovićima na 1. liniji (55 metara od mora): dnevni boravak sa kuhinjskom zonom, tri spavaće sobe, dva balkona, dva kupatila. 100% legalan objekat. Ravničarsko mjesto (nisu planine ili uzvišenje). Prodavnice u blizini na pješačkoj udaljenosti ne više od 1-2 minuta hoda.\nPlaćanje komunalija samo po brojilima, nema drugih plaćanja.\nU navedenu cijenu su već uključeni svi porezi i provizija agencije.\nКонтакт телефон са туристичком тарифом је доступан. Комуникација је могућа путем WhatsApp, Viber и Telegram.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "U tekstu se izričito pominje da je provizija agencije uključena u cijenu."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--susanj--bar-og77706853me": {
+    "ts": "2026-12-30T07:49:59.065802",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/galerija-stan-og84818321me": {
+    "ts": "2026-12-30T07:49:59.065889",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "s.p.",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/galerija-stan-og84818321me",
+      "lokacija": "Bar",
+      "cijena": "155000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269359359"
+      ],
+      "_opis": "Opis oglasa Ul.zeljeznicka 97. Nov atika stan ,1km od grada. .. Mogucnost 2galerije po9m2. Visina 5 m. Dnevni boravak ,kuhinja 45m2, 2spavace sa terasama po 20m2.kupatilo 7m2.Stan komforan za vecu fafiliju.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Tekst je napisan neformalno, sadrži tipografske greške i nema elemenata profesionalnog agencijskog oglašavanja."
+      }
+    },
+    "p": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--26m2--ilino--bar-og84182081me": {
+    "ts": "2026-12-30T07:49:59.065918",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/izdajem-ozbiljnoj-porodici-sprat-kuce-u-lastvi-grbaljskoj-5km-od-budve--381656527306-tatjana-og85132152me": {
+    "ts": "2026-12-30T07:49:59.065984",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Tatjana",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdajem-ozbiljnoj-porodici-sprat-kuce-u-lastvi-grbaljskoj-5km-od-budve--381656527306-tatjana-og85132152me",
+      "lokacija": "Budva",
+      "cijena": "400.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [],
+      "_opis": "Opis oglasa 400e plus režija oko 50e",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst oglasa je izuzetno kratak i ne sadrži ni profesionalne atribute agencije niti direktnu potvrdu da se radi o vlasniku."
+      }
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--39m2--centar--bar-og84385631me": {
+    "ts": "2026-12-30T07:49:59.066065",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--71m2--centar--bar-og77065389me": {
+    "ts": "2026-12-30T07:49:59.066123",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/sobe-i-apartmani---budva-og38154491me": {
+    "ts": "2026-12-30T07:49:59.066211",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "V..",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/sobe-i-apartmani---budva-og38154491me",
+      "lokacija": "Budva",
+      "cijena": "250.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267833975",
+        "38269478783"
+      ],
+      "_opis": "Opis oglasa Izdajem namještene sobe i apartmane do 1-og juna u Budvi.\n\nRežije su uključene u cijenu.\n\nZa više informacija pozvati broj 069 478 783.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan u prvom licu bez ikakvih oznaka agencije ili profesionalnog formatiranja."
+      }
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--susanj--bar-og84760837me": {
+    "ts": "2026-12-30T07:49:59.066237",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--54m2--centar--bar-og84761019me": {
+    "ts": "2026-12-30T07:49:59.066290",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--70m2--stara-raskrsnica--bar-og84434372me": {
+    "ts": "2026-12-30T07:49:59.066388",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--popovici--bar-og84434526me": {
+    "ts": "2026-12-30T07:49:59.066437",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--78m2--przno--budva-og84744554me": {
+    "ts": "2026-12-30T07:49:59.066483",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--popovici--bar-og84434484me": {
+    "ts": "2026-12-30T07:49:59.066531",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--36m2--makedonsko-naselje--bar-og62448815me": {
+    "ts": "2026-12-30T07:49:59.066578",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-dvosobnih-stanova-u-izgradnji--susanj--bar-og84451838me": {
+    "ts": "2026-12-30T07:49:59.066630",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--47m2--centar--bar-og67533402me": {
+    "ts": "2026-12-30T07:49:59.066703",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--68m2--polje--bar-og78405763me": {
+    "ts": "2026-12-30T07:49:59.066760",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--polje--bar-og78405467me": {
+    "ts": "2026-12-30T07:49:59.066809",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--43m2--susanj--bar-og62424662me": {
+    "ts": "2026-12-30T07:49:59.066872",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--185m2--susanj--bar-og81324885me": {
+    "ts": "2026-12-30T07:49:59.066927",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--53m2--ilino--bar-og82131324me": {
+    "ts": "2026-12-30T07:49:59.066976",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--85m2--centar--bar-og81216227me": {
+    "ts": "2026-12-30T07:49:59.067022",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/-kuca--montazna--radionica--og85123720me": {
+    "ts": "2026-12-30T07:49:59.067086",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Stanko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/-kuca--montazna--radionica--og85123720me",
+      "lokacija": "Bar",
+      "cijena": "40000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269400778"
+      ],
+      "_opis": "Opis oglasa 069400778",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično, ali je tekst oglasa previše štur i ne sadrži jasne indikatore o tipu oglašivača."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/nudim-plac-za-gradnju-zgrade-dogovor--og85124066me": {
+    "ts": "2026-12-30T07:49:59.067109",
+    "status": "provjeri",
+    "lead": {
+      "ime": "DUNJAAA",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/nudim-plac-za-gradnju-zgrade-dogovor--og85124066me",
+      "lokacija": "Kotor",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269970622"
+      ],
+      "_opis": "Opis oglasa Ravan plac sa odlicnim prilazom na dobroj lokaciji.\nMoguća kompezacija.",
+      "_uid": "WA8357"
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac-pogodan-za-etno-selo-idealan-sve-je-blizu-a-opet-mir-sa-prelijepim-pogledom-na-boku--og85124122me": {
+    "ts": "2026-12-30T07:49:59.067155",
+    "status": "provjeri",
+    "lead": {
+      "ime": "DUNJAAA",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/plac-pogodan-za-etno-selo-idealan-sve-je-blizu-a-opet-mir-sa-prelijepim-pogledom-na-boku--og85124122me",
+      "lokacija": "Kotor",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269970622"
+      ],
+      "_opis": "Opis oglasa ZELENCI-Plaz je idealan za etno selo sa prelijepim pogledom,sve je blizu a opet ima mir.\nMoze kompezacija za stanove,brod,dogovor.",
+      "_uid": "WA8357"
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--3081m2--zaljevo--bar-og77807020me": {
+    "ts": "2026-12-30T07:49:59.067193",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--bjelisi--bar-og84068813me": {
+    "ts": "2026-12-30T07:49:59.067227",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--64m2--polje--bar-og83286498me": {
+    "ts": "2026-12-30T07:49:59.067262",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--78m2--centar--bar-og80653380me": {
+    "ts": "2026-12-30T07:49:59.067295",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-iygradnji--susanj--bar-og80651006me": {
+    "ts": "2026-12-30T07:49:59.067347",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--300m2--utjeha--bar-og77444346me": {
+    "ts": "2026-12-30T07:49:59.067382",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--53m2--susanj--bar-og80827028me": {
+    "ts": "2026-12-30T07:49:59.067416",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--soho-city--bar-og81112720me": {
+    "ts": "2026-12-30T07:49:59.067449",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--70m2--zeleni-pojas--bar-og81316616me": {
+    "ts": "2026-12-30T07:49:59.067482",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--3176m2--veliki-pijesak--bar-og81318276me": {
+    "ts": "2026-12-30T07:49:59.067515",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--42m2--centar--bar-og84773190me": {
+    "ts": "2026-12-30T07:49:59.067547",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--80m2--susanj--bar-og84753188me": {
+    "ts": "2026-12-30T07:49:59.067580",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--bar-og82863797me": {
+    "ts": "2026-12-30T07:49:59.067612",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--ilino--bar-og83822174me": {
+    "ts": "2026-12-30T07:49:59.067644",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--71m2--centar--bar-og81108781me": {
+    "ts": "2026-12-30T07:49:59.071052",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--47m2--centar--bar-og71035665me": {
+    "ts": "2026-12-30T07:49:59.071118",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--392m2--susanj--bar-og77357327me": {
+    "ts": "2026-12-30T07:49:59.071175",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--58m2--zetagradnja--bar-og68064311me": {
+    "ts": "2026-12-30T07:49:59.071228",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1988m2--zaljevo--bar-og83284731me": {
+    "ts": "2026-12-30T07:49:59.071451",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--55m2--zaha-place--bar-og83286095me": {
+    "ts": "2026-12-30T07:49:59.071504",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-u-baru--og85121716me": {
+    "ts": "2026-12-30T07:49:59.071556",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--80m2--makedonsko-naselje--bar-og81108366me": {
+    "ts": "2026-12-30T07:49:59.071615",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--30m2--makedonsko-naselje--bar-og72683667me": {
+    "ts": "2026-12-30T07:49:59.071665",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1758m2--zaljevo--bar-og83250199me": {
+    "ts": "2026-12-30T07:49:59.071715",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--78m2--centar--bar-og76324067me": {
+    "ts": "2026-12-30T07:49:59.071767",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--78m2--centar--bar-og76324220me": {
+    "ts": "2026-12-30T07:49:59.071828",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1000m2--bjelisi--bar-og64164690me": {
+    "ts": "2026-12-30T07:49:59.071881",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--470m2--polje--bar-og62657230me": {
+    "ts": "2026-12-30T07:49:59.071931",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--804m2--prva-linija-mora--susanj--bar-og66075849me": {
+    "ts": "2026-12-30T07:49:59.071981",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--73m2--makedonsko-naselje--bar-og65351326me": {
+    "ts": "2026-12-30T07:49:59.072032",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--celuga--bar-og75034143me": {
+    "ts": "2026-12-30T07:49:59.072080",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--150m2--zaljevo--bar-og73330056me": {
+    "ts": "2026-12-30T07:49:59.072126",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor--32m2--centar--bar-og71578757me": {
+    "ts": "2026-12-30T07:49:59.072170",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--160m2--susanj--bar-og66343755me": {
+    "ts": "2026-12-30T07:49:59.072212",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor--73m2--relstone--bar-og70833253me": {
+    "ts": "2026-12-30T07:49:59.072246",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--celuga--bar-og75033894me": {
+    "ts": "2026-12-30T07:49:59.072328",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--300m2--markovici--budva-og75225337me": {
+    "ts": "2026-12-30T07:49:59.072437",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--84m2--centar--bar-og74080833me": {
+    "ts": "2026-12-30T07:49:59.072484",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--44m2--centar--bar-og63056739me": {
+    "ts": "2026-12-30T07:49:59.072516",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--852m2--polje--bar-og74353846me": {
+    "ts": "2026-12-30T07:49:59.072547",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--69m2--bar-og74146194me": {
+    "ts": "2026-12-30T07:49:59.072580",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--43m2--centar--bar-og70122544me": {
+    "ts": "2026-12-30T07:49:59.072612",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--makedonsko-naselje--bar-og74308278me": {
+    "ts": "2026-12-30T07:49:59.072644",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--celuga--bar-og75034328me": {
+    "ts": "2026-12-30T07:49:59.072676",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--30m2--sutomore--bar-og72045128me": {
+    "ts": "2026-12-30T07:49:59.072709",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1672m2--susanj--bar-og76048701me": {
+    "ts": "2026-12-30T07:49:59.072948",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--150m2--nisice--bar-og74558225me": {
+    "ts": "2026-12-30T07:49:59.073184",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--300m2--markovici--budva-og75223202me": {
+    "ts": "2026-12-30T07:49:59.073300",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/magacinski-prostor--400m2--zaljevo--bar-og76174680me": {
+    "ts": "2026-12-30T07:49:59.073350",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--62m2--centar--bar-og66075171me": {
+    "ts": "2026-12-30T07:49:59.073525",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--74m2--soho-city--bar-og67310324me": {
+    "ts": "2026-12-30T07:49:59.073652",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--soho-city--bar-og67308766me": {
+    "ts": "2026-12-30T07:49:59.073763",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--soho-city--bar-og63088197me": {
+    "ts": "2026-12-30T07:49:59.073928",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--soho-city--bar-og63087838me": {
+    "ts": "2026-12-30T07:49:59.074018",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--77m2--soho-city--bar-og63087454me": {
+    "ts": "2026-12-30T07:49:59.074204",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--115m2--novogradnja--bar-og62558690me": {
+    "ts": "2026-12-30T07:49:59.074288",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--77m2--soho-city--bar-og63087259me": {
+    "ts": "2026-12-30T07:49:59.074365",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--200m2--dobra-voda--bar-og62844768me": {
+    "ts": "2026-12-30T07:49:59.074503",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/urbanizovan-plac--958m2--canj--bar-og62837509me": {
+    "ts": "2026-12-30T07:49:59.074555",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--150m2--stari-bar--bar-og62836737me": {
+    "ts": "2026-12-30T07:49:59.074611",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--31m2--centar--bar-og61800522me": {
+    "ts": "2026-12-30T07:49:59.074664",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-47m2-susanj-novi-bar-og62184185me": {
+    "ts": "2026-12-30T07:49:59.074720",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-79m2-bar-og56725326me": {
+    "ts": "2026-12-30T07:49:59.074772",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/ekskluzivni-dvosobni-stanovi-u-novom-luksuznom-kompleksu-torre-a-cona-og57017206me": {
+    "ts": "2026-12-30T07:49:59.074838",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila-na-periferiji-grada--200m2--marovici--bar-og56556886me": {
+    "ts": "2026-12-30T07:49:59.078065",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1001m2--tomba--bar-og61544194me": {
+    "ts": "2026-12-30T07:49:59.078133",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--80m2--soho-city--bar-og62284204me": {
+    "ts": "2026-12-30T07:49:59.078189",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--300m2--dobra-voda--bar-og57018061me": {
+    "ts": "2026-12-30T07:49:59.078241",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--235m2--susanj-og56568586me": {
+    "ts": "2026-12-30T07:49:59.078299",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-128m2-mandarinici-bar-og58551230me": {
+    "ts": "2026-12-30T07:49:59.078350",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/cetvorosoban-stan--125m2--centar--bar-og57141852me": {
+    "ts": "2026-12-30T07:49:59.078399",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor--117m2--centar--bar-og57116384me": {
+    "ts": "2026-12-30T07:49:59.078448",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/ekskluzivni-jednosobni-stanovi-u-novom-luksuznom-kompleksu-torre-a-cona-og57016338me": {
+    "ts": "2026-12-30T07:49:59.078496",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/porodicna-kuca-180m2-rena-bar-og57226144me": {
+    "ts": "2026-12-30T07:49:59.078545",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--655m2--marovici--bar-og58655119me": {
+    "ts": "2026-12-30T07:49:59.078593",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--65m2--ratac--bar-og57633608me": {
+    "ts": "2026-12-30T07:49:59.078777",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--6000m2--poda--stari-bar--bar-og58018490me": {
+    "ts": "2026-12-30T07:49:59.078957",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/salon-52m2-makedonsko-bar-og60173274me": {
+    "ts": "2026-12-30T07:49:59.079005",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--66m2--sutomore--bar-og60088574me": {
+    "ts": "2026-12-30T07:49:59.079055",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--620m2--dobra-voda--bar-og58852426me": {
+    "ts": "2026-12-30T07:49:59.079103",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prostrana-kuca-sa-vise-stambenih-jednica-u-sutomoru-og60304597me": {
+    "ts": "2026-12-30T07:49:59.079151",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--110m2--zeleni-pojas--bar-og58167210me": {
+    "ts": "2026-12-30T07:49:59.079200",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--100m2--dobra-voda--bar-og58064577me": {
+    "ts": "2026-12-30T07:49:59.079247",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-1450m2-kunje-utjeha-og61010007me": {
+    "ts": "2026-12-30T07:49:59.079294",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--620m2--dobra-voda--bar-og58237558me": {
+    "ts": "2026-12-30T07:49:59.079342",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--350m2--utjeha--bar-og60677115me": {
+    "ts": "2026-12-30T07:49:59.079389",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-apartmanskog-tipa-552m2-susanj-bar-og60070149me": {
+    "ts": "2026-12-30T07:49:59.079436",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1756m2--ribnjak--bar-og60681791me": {
+    "ts": "2026-12-30T07:49:59.079482",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--65m2--family-homes--bar-og61043110me": {
+    "ts": "2026-12-30T07:49:59.079529",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-kunje-utjeha-og61010112me": {
+    "ts": "2026-12-30T07:49:59.079576",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--30-000m2--zaljevo--bar-og61300666me": {
+    "ts": "2026-12-30T07:49:59.079624",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--40m2--susanj--bar-og61167171me": {
+    "ts": "2026-12-30T07:49:59.079671",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1500m2--pecurice--bar-og61300275me": {
+    "ts": "2026-12-30T07:49:59.079722",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-892-38m2-kunje-utjeha-og61008534me": {
+    "ts": "2026-12-30T07:49:59.079770",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/stambeni-objekat--200m2--kunje--bar-og60881826me": {
+    "ts": "2026-12-30T07:49:59.079819",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--180m2--utjeha--bar-og61375203me": {
+    "ts": "2026-12-30T07:49:59.079882",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/novogradnja--topolica-iii--centar--bar-og61335771me": {
+    "ts": "2026-12-30T07:49:59.079931",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-sa-poslovnim-prostorom-380m2-susanj-bar-og56882393me": {
+    "ts": "2026-12-30T07:49:59.079980",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-povrsine-2600m2-dobra-voda-og57017562me": {
+    "ts": "2026-12-30T07:49:59.080027",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/porodicna-kuca-200m2-okolina-bara-og56625872me": {
+    "ts": "2026-12-30T07:49:59.080076",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/dvospratna-kuca--98m2--kunje--bar-og56520600me": {
+    "ts": "2026-12-30T07:49:59.080127",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--140m2--susanj--bar-og56882062me": {
+    "ts": "2026-12-30T07:49:59.080176",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-104m2-centar-bar-og56626571me": {
+    "ts": "2026-12-30T07:49:59.080227",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/lux-novogradnja-sa-pogledom-na-more-og56522733me": {
+    "ts": "2026-12-30T07:49:59.080276",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--60m2--centar--bar-og56523462me": {
+    "ts": "2026-12-30T07:49:59.080324",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/porodnicna-kuca--100m2--brca--sutomore-og56877764me": {
+    "ts": "2026-12-30T07:49:59.080372",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac-povrsine-800m2-sa-stambenim-objektom-77m2-tomba-og57152795me": {
+    "ts": "2026-12-30T07:49:59.080420",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--73m2--bar-og57118059me": {
+    "ts": "2026-12-30T07:49:59.080468",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-62m-kunje-utjeha-og57100688me": {
+    "ts": "2026-12-30T07:49:59.080519",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac-1500m2-marovici-bar-og57222304me": {
+    "ts": "2026-12-30T07:49:59.080566",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--860m2--skocidjevojka--budva-og62054504me": {
+    "ts": "2026-12-30T07:49:59.080614",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--188m2--dobra-voda--bar-og62407699me": {
+    "ts": "2026-12-30T07:49:59.080694",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-74m2-popovici-bar-og61746514me": {
+    "ts": "2026-12-30T07:49:59.080746",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--790m2--susanj--bar-og57101440me": {
+    "ts": "2026-12-30T07:49:59.080795",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--1181m2--marovici--bar-og57101366me": {
+    "ts": "2026-12-30T07:49:59.084610",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste--1554m2--polje--bar-og56886268me": {
+    "ts": "2026-12-30T07:49:59.084678",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac-sa-pomocnim-objektom--890m2--canj--bar-og57771218me": {
+    "ts": "2026-12-30T07:49:59.084741",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/lux-novogradnja-sa-pogledom-na-more-og56522270me": {
+    "ts": "2026-12-30T07:49:59.084795",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--170m2--susanj--bar-og57770087me": {
+    "ts": "2026-12-30T07:49:59.084865",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--450m2--zupci--bar-og57806854me": {
+    "ts": "2026-12-30T07:49:59.084918",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--centar--bar-og58018167me": {
+    "ts": "2026-12-30T07:49:59.084970",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--170m2--sutomore--bar-og57280455me": {
+    "ts": "2026-12-30T07:49:59.085020",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--813m2--zupci--bar-og57474243me": {
+    "ts": "2026-12-30T07:49:59.085070",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--290m2--susanj--bar-og58063028me": {
+    "ts": "2026-12-30T07:49:59.085119",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--71m2--centar--bar-og57662397me": {
+    "ts": "2026-12-30T07:49:59.085169",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-povrsine-356m2-sutomore-bar-og58238726me": {
+    "ts": "2026-12-30T07:49:59.085218",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--107m2--zeleni-pojas--bar-og58318886me": {
+    "ts": "2026-12-30T07:49:59.085269",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--95m2--centar--bar-og57884854me": {
+    "ts": "2026-12-30T07:49:59.085320",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/trospratna-kuca--300m2--dobra-voda--bar-og58418461me": {
+    "ts": "2026-12-30T07:49:59.085371",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--250m2--dobra-voda--bar-og58236061me": {
+    "ts": "2026-12-30T07:49:59.085421",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--70m2--sutomore--bar-og58635627me": {
+    "ts": "2026-12-30T07:49:59.085470",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--53m2--sutomore--bar-og58420163me": {
+    "ts": "2026-12-30T07:49:59.085520",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--380m2--susanj--bar-og58633543me": {
+    "ts": "2026-12-30T07:49:59.085570",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--252m2--zeleni-pojas--bar-og58166428me": {
+    "ts": "2026-12-30T07:49:59.085620",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-64m2-kunje-utjeha-og58550793me": {
+    "ts": "2026-12-30T07:49:59.085669",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/hotel-735m2-zukotrlica-bar-og60713515me": {
+    "ts": "2026-12-30T07:49:59.085718",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--150m2--dobra-voda--bar-og58261490me": {
+    "ts": "2026-12-30T07:49:59.085767",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--178m2--zaljevo--bar-og58820314me": {
+    "ts": "2026-12-30T07:49:59.085827",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinski-plac--600m2--utjeha--bar-og60650065me": {
+    "ts": "2026-12-30T07:49:59.085879",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--70m2--popovici--bar-og60543046me": {
+    "ts": "2026-12-30T07:49:59.085928",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--170m2--susanj--bar-og58638679me": {
+    "ts": "2026-12-30T07:49:59.085977",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-151m2-makedonsko-bar-og60065208me": {
+    "ts": "2026-12-30T07:49:59.086028",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor-75m2-makedonsko-naselje-bar-og60100236me": {
+    "ts": "2026-12-30T07:49:59.086080",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--73m2--hladna-uvala--bar-og60088851me": {
+    "ts": "2026-12-30T07:49:59.086130",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--88m2--dobra-voda--bar-og58754524me": {
+    "ts": "2026-12-30T07:49:59.086178",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/urbanizovan-plac--924m2--utjeha--bar-og60203774me": {
+    "ts": "2026-12-30T07:49:59.086229",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--200m2--sutomore--bar-og60768230me": {
+    "ts": "2026-12-30T07:49:59.086280",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila--120m2--dobra-voda--bar-og60361575me": {
+    "ts": "2026-12-30T07:49:59.086329",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/vila-183m2-sutomore-bar-og60825562me": {
+    "ts": "2026-12-30T07:49:59.086377",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--susanj--bar-og60712700me": {
+    "ts": "2026-12-30T07:49:59.086424",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--800m2--marovici--bar-og61336886me": {
+    "ts": "2026-12-30T07:49:59.086472",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-982-41m2-kunje-utjeha-og61008724me": {
+    "ts": "2026-12-30T07:49:59.086520",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/penthouse--144m2--susanj--bar-og61728567me": {
+    "ts": "2026-12-30T07:49:59.086571",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--201m2--dobra-voda--bar-og61208134me": {
+    "ts": "2026-12-30T07:49:59.086620",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--1200m2--kambodza--bar-og61544510me": {
+    "ts": "2026-12-30T07:49:59.086669",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-659m2-kunje-utjeha-og61008611me": {
+    "ts": "2026-12-30T07:49:59.086718",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/gradjevinsko-zemljiste-1385m2-kunje-utjeha-og61010303me": {
+    "ts": "2026-12-30T07:49:59.086766",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca-128m2-sutomore-bar-og61337023me": {
+    "ts": "2026-12-30T07:49:59.086826",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--150m2--dobra-voda--bar-og61103476me": {
+    "ts": "2026-12-30T07:49:59.086879",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--91m2--centar--bar-og60807097me": {
+    "ts": "2026-12-30T07:49:59.086928",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--721m2--skocidjevojka--budva-og62054357me": {
+    "ts": "2026-12-30T07:49:59.086976",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-lipovo-og81255165me": {
+    "ts": "2026-12-30T07:49:59.087033",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Dejan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-lipovo-og81255165me",
+      "lokacija": "Kolašin",
+      "cijena": "9.00€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268105011"
+      ],
+      "_opis": "Opis oglasa Prodajem zemljište kvadrature 45 000 m2, na atraktivnoj i trenutno jednoj od najpopularnijih investicionih lokacija u Kolašinu - lokalitet Lipovo. Lipovo je prelijepo selo i ruralno naselje smješteno u opštini Kolašin u Crnoj Gori, poznato po netaknutoj prirodi, planinskim pejzažima i mirnom ambijentu. Dijeli se na Donje i Gornje Lipovo, a nalazi se u blizini planinskih staza pogodnih za planinarenje i seoski turizam. Nalazi se u podnožiju planine Sinjajevine koja je ujedno i najveći pašnjak u Evropi, popularno nazvane crnogorski Alpi.\nZemljište je orjentisano nestvarnim pogledom prema najvećim vrhovima Sinjajevine, sa pejzažima koji ostavljaju bez daha. Kada je u pitanju samo zemljište, ono se sastoji od 25 000m2 šumskog prostora prekrivenog odraslim drvećem, pogodnim za industrijsku eksploataciju. Preostalih 20 000 m2 čine livade, prirodne kaskade smještene jedna iznad druge, idealne za razvoj eko turizma.\nUdaljenost je ukupno 14km od centra Kolašina, od čega je 12 km asfaltnog puta, dok je 2 km pristupni put makadamskog tipa koji je u prilično dobrom stanju svojim većim dijelom. Posjeduje 2 privatna izvorišta vode, što je rijetkost na navedenom lokalitetu. Priključak za električnu energiju se nalazi u neposrednoj blizini. \nCijena za navedeno zemljište iznosi 9eura/m2, hitna prodaja i mogućnost dogovora oko cijene. \nInformacije: [email protected] ; +38268105011 (Viber, WhatsAPP)",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je objavljen pod ličnim imenom, napisan je u prvom licu i ne sadrži šifre ili profesionalne oznake agencije."
+      }
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--24m2--popovici--bar-og84344420me": {
+    "ts": "2026-12-30T07:49:59.087061",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--38m2--centar--bar-og60708611me": {
+    "ts": "2026-12-30T07:49:59.087113",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodajem-2-soban-namjesten-stan-kolasin-og83282654me": {
+    "ts": "2026-12-30T07:49:59.090347",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Bato",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/prodajem-2-soban-namjesten-stan-kolasin-og83282654me",
+      "lokacija": "Kolašin",
+      "cijena": "150000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268025822"
+      ],
+      "_opis": "Opis oglasa Spavace sobe x2 sa bracnim krevetima sa klik klak mehanizmom sa amortizerom i prostorom za smjestajem stvari, ormar i elektricni panel  radiajtorom sa wi_fi upravljanjem.Dnevna ,kuhinja  trpezarija veliki prostor opremljen sa bijelom tehnikom: frizider, tv, ravna ploca sa 2 elektrica kola, 2 eletricna radijatora sa wi_fi upravljanje, klima panasonic takodje sa wi_fi upravljanjemStambena jedinica je smjestena na 1.spratu u izuzetno mirnom i tihom dijelu grada .",
+      "_uid": null
+    },
+    "p": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodajem-porodicnu-kucu-sa-imanjem-5-3ht--og52786139me": {
+    "ts": "2026-12-30T07:49:59.090387",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Zdravko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/prodajem-porodicnu-kucu-sa-imanjem-5-3ht--og52786139me",
+      "lokacija": "Kolašin",
+      "cijena": "800000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268709005"
+      ],
+      "_opis": "Opis oglasa Kvalitetna gradnja, prizemlje nepregradjeno,predviđeno za poslovni prostor, sprat namešten stanuje se u njemu, visoko potkrovlje, krovu potrebna rekonstrukcija, izmjena drvene konstrukcije,sve omalterisano, voda i struja izvedeni, tako da se može reći da finalni radovi nisu do kraja izvedeni u potkrovlju i prizemlju(podovi, krecenje,sanitarije),ima svoj vodovod i kanalizacija,plac kuce graniči se, ide sve do obale rijeke TARE, pogodna za stanovanje, odmaranje a lokacija pruža i mogućnost za više biznisa, nedaleko od petlje A.Puta PG-Matesevo, 1km, izmedju A Puta i regionalnog puta Mtesevo  Podgorica što se može videti iz fotografija.Napomena: da se porodicna kuća prodaje sa 5,5ht imanja tako da se cijena odnosi na sve.",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--58m2--makedonsko-naselje--bar-og70014618me": {
+    "ts": "2026-12-30T07:49:59.090415",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodajem-kucu-og70555667me": {
+    "ts": "2026-12-30T07:49:59.090490",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Igor",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/prodajem-kucu-og70555667me",
+      "lokacija": "Bar",
+      "cijena": "89999€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267470500",
+        "38267026747"
+      ],
+      "_opis": "Opis oglasa Prodajem renoviranu kuću. Lokacija Sutomore-naselje Brci. Od magistrale 400m. Do plaže 800m.MOGUCA ZAMJENA ZA STAN U PODGORICU. zvati na 067026747",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--55m2--susanj--bar-og84534720me": {
+    "ts": "2026-12-30T07:49:59.090518",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-u-budvi-og85116208me": {
+    "ts": "2026-12-30T07:49:59.090578",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Andjela",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosoban-stan-u-budvi-og85116208me",
+      "lokacija": "Budva",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268028714"
+      ],
+      "_opis": "",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-lokal---bar-og84643726me": {
+    "ts": "2026-12-30T07:49:59.090606",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Adis",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdaje-se-lokal---bar-og84643726me",
+      "lokacija": "Bar",
+      "cijena": "900.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269813444"
+      ],
+      "_opis": "Opis oglasa IZDAJE SE LOKAL – BAR\n\nModerno uređen poslovni prostor od 48 m², na dva nivoa, u novoj zgradi Family Homes, kod nadvožnjaka.\n\nKlimatizovan, sa velikim staklenim izlogom i sanitarnim čvorom. Pogodan za više poslovnih namjena – kancelarije, agencije, salone i druge djelatnosti.\n\n Zakup: 900 € + PDV mjesečno",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--36m2--centar--bar-og84834577me": {
+    "ts": "2026-12-30T07:49:59.090631",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor--38m2--centar--bar-og84504734me": {
+    "ts": "2026-12-30T07:49:59.090721",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosooban-stan-og56258838me": {
+    "ts": "2026-12-30T07:49:59.090802",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Zeljko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-dvosooban-stan-og56258838me",
+      "lokacija": "Budva",
+      "cijena": "650.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267828965"
+      ],
+      "_opis": "Opis oglasa Kompletno sredjen, dva kupatila, pogled na more.",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--75m2--bjelisi--bar-og84465213me": {
+    "ts": "2026-12-30T07:49:59.090842",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdavanje-apartmana-tre-canne-og85114266me": {
+    "ts": "2026-12-30T07:49:59.090902",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Luka",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdavanje-apartmana-tre-canne-og85114266me",
+      "lokacija": "Budva",
+      "cijena": "900.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267536681"
+      ],
+      "_opis": "",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--60m2--makedonsko-naselje--bar-og84842120me": {
+    "ts": "2026-12-30T07:49:59.090928",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--centar--bar-og84841674me": {
+    "ts": "2026-12-30T07:49:59.090981",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/ravan-u-naseljenom-predjelu-plac-og66565392me": {
+    "ts": "2026-12-30T07:49:59.091040",
+    "status": "provjeri",
+    "lead": {
+      "ime": "DUNJAAA",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/ravan-u-naseljenom-predjelu-plac-og66565392me",
+      "lokacija": "Kotor",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269970622"
+      ],
+      "_opis": "Opis oglasa Radanoviće-Prijradska ulica-Zelenci.\nPlac sa prelijepim pogledom u naselju sa svim potrebnim za izgradnju,nalazi se u Radanoviće u blizini škole.",
+      "_uid": "WA8357"
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--49m2--popovici--bar-og84504613me": {
+    "ts": "2026-12-30T07:49:59.091094",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/komforan-dvosoban-stan-85m2-ii-sprat-strogi-centar-bara-og85050842me": {
+    "ts": "2026-12-30T07:49:59.091154",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mitar  Jovović",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/komforan-dvosoban-stan-85m2-ii-sprat-strogi-centar-bara-og85050842me",
+      "lokacija": "Bar",
+      "cijena": "275000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269376509"
+      ],
+      "_opis": "Opis oglasa Komforan dvosoban stan, 85m2, II sprat, strogi centar Bara(Topolica). \nIzuzetno očuvan, kompletno namješten, idealna spratnost, kvalitetna gradnja, sa liftom, najtraženiji dio grada. \nFunkcionalan raspored, kupatilo+toalet, prostrana terasa i prirodna svjetlost. Južna orjentacija, sunčana strana od izlaska na strani spavaćih soba do pogleda na zalazak sunca sa terase. \nUvjek slobodan parking ispred i iza zgrade. Odmah useljiv bez centa ulaganja, kompletno namješten, kvalitetan parket, najbolja kuhinja, nov namještaj, klimatizacija, bijela tehnika. Vlasništvo 1/1, uknjiženo, bez tereta i ograničenja, svi računi plaćeni par mjeseci unaprijed. Jedinstveno okruženje za porodični život, zgrada posjeduje sopstveni uređeni zeleni park sa dječijim igralištem, fontanom, klupama i sistemom za zalivanje jedinstveni sadržaj u Crnoj Gori. \nU prizemlju zgrade nalaze se notarska kancelarija, banka, ordinacija, knjigovodstvena agencija, kozmetički salon i dječije igraonice, prodavnica boja i lakova, auto-škola. lokacija na 2 minuta hoda od O.Š. B.J Orlandić, supermarketa, kafića i restorana, hrama, hotela \"Faros\" i \"Princess\", Doma zdravlja, Doma kulture, poliklinike \"Standard\", SC \"Topolica\", sportske dvorane, teniskih terena i trim staze. \nCijena maksimalno snižena zbog brze prodaje na 3.235e po m2 ili 275000eura, kontakt 069376509, vlasnik Mitar Jovović, direktna prodaja bez agencijske provizije.",
+      "_uid": null
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--49m2--ilino--bar-og83820513me": {
+    "ts": "2026-12-30T07:49:59.091182",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--43m2--triumph-residence--bar-og83820101me": {
+    "ts": "2026-12-30T07:49:59.091236",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac--2056m2--bartula--bar-og81271559me": {
+    "ts": "2026-12-30T07:49:59.091287",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--70m2--centar--bar-og83356496me": {
+    "ts": "2026-12-30T07:49:59.091336",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--susanj--bar-og81317487me": {
+    "ts": "2026-12-30T07:49:59.091385",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--116m2--bjelisi--bar-og77063396me": {
+    "ts": "2026-12-30T07:49:59.091434",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/cetvorosoban-stan--150m2--stari-bar--bar-og84786246me": {
+    "ts": "2026-12-30T07:49:59.091483",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--53m2--centar--bar-og84733031me": {
+    "ts": "2026-12-30T07:49:59.091556",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--60m2--polje--bar-og84785253me": {
+    "ts": "2026-12-30T07:49:59.091611",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--47m2--centar--bar-og85084830me": {
+    "ts": "2026-12-30T07:49:59.091662",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--70m2--centar--bar-og84310567me": {
+    "ts": "2026-12-30T07:49:59.091893",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--49m2--centar--bar-og84310898me": {
+    "ts": "2026-12-30T07:49:59.091947",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--70m2--centar--bar-og84310791me": {
+    "ts": "2026-12-30T07:49:59.091998",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--topolica--bar-og84841429me": {
+    "ts": "2026-12-30T07:49:59.092193",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--53m2--susanj--bar-og77648578me": {
+    "ts": "2026-12-30T07:49:59.092277",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--90m2--centar--bar-og84310342me": {
+    "ts": "2026-12-30T07:49:59.092424",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/zemljiste--1550m2--zaljevo--bar-og84422786me": {
+    "ts": "2026-12-30T07:49:59.092476",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--49m2--centar--bar-og84722523me": {
+    "ts": "2026-12-30T07:49:59.092624",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--centar--bar-og83235843me": {
+    "ts": "2026-12-30T07:49:59.092697",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--centar--bar-og83236242me": {
+    "ts": "2026-12-30T07:49:59.092842",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--65m2--centar--bar-og83235548me": {
+    "ts": "2026-12-30T07:49:59.092889",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--45m2--popovici--bar-og80827335me": {
+    "ts": "2026-12-30T07:49:59.092934",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/garsonjera--25m2--susanj--bar-og61508874me": {
+    "ts": "2026-12-30T07:49:59.092979",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--65m2--centar--bar-og62312787me": {
+    "ts": "2026-12-30T07:49:59.093127",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--50m2--susanj--bar-og61878043me": {
+    "ts": "2026-12-30T07:49:59.093186",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--75-79m2--makedonsko-naselje--bar-og84288456me": {
+    "ts": "2026-12-30T07:49:59.093281",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--65m2--centar--bar-og84733515me": {
+    "ts": "2026-12-30T07:49:59.093352",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--46m2--susanj--bar-og84733203me": {
+    "ts": "2026-12-30T07:49:59.093408",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--48m2--przno--budva-og84744747me": {
+    "ts": "2026-12-30T07:49:59.093561",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/kuca--135m2--susanj--bar-og81064456me": {
+    "ts": "2026-12-30T07:49:59.093616",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan--46m2--centar--bar-og81063816me": {
+    "ts": "2026-12-30T07:49:59.093746",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--38m2--bjelisi--bar-og84555868me": {
+    "ts": "2026-12-30T07:49:59.093796",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodaja---kuca-u-baru-og75440838me": {
+    "ts": "2026-12-30T07:49:59.093862",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-poslovni-prostor--og84645618me": {
+    "ts": "2026-12-30T07:49:59.104349",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Zoran",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-poslovni-prostor--og84645618me",
+      "lokacija": "Bar",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269666636",
+        "38267085990"
+      ],
+      "_opis": "Opis oglasa IZDAJE SE POSLOVNI PROSTOR-  75 m2 /DVA NIVOA / BAR \n\nIzdaje se poslovni prostor površine 75 m2, smješten u Makedonskom naselju, na adresi Dinastije Balšića 1, Bar.\n\nProstor se prostire na dva nivoa i odlikuje se funkcionalnim rasporedom, modernim izgledom i velikim potencijalom za različite poslovne djelatnosti.\n\nOdlična i lako uočljiva lokacija, idealna za poslovanje i razvoj Vašeg biznisa.\n\nProstor je pogodan za kancelarijske djelatnosti, agencije, predstavništva, salone ljepote, ordinacije i sl \n\nKontakt telefon: 067 085 990",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og84258691me": {
+    "ts": "2026-12-30T07:49:59.104483",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Darko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-jednosoban-stan-og84258691me",
+      "lokacija": "Bar",
+      "cijena": "600.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267867586"
+      ],
+      "_opis": "Opis oglasa IZDAJEM LUKSUZAN JEDNOSOBAN STAN – BAR, ILINO\n\nIzdaje se moderan, izuzetno kvalitetno opremljen jednosoban stan površine 47 m², smješten u novoj stambenoj zgradi u Baru, u naselju Ilino, pored marketa Aroma.\n\nStan je potpuno opremljen novim i kvalitetnim namještajem, uz pažljivo birane detalje koji pružaju maksimalnu udobnost i prijatan ambijent za svakodnevni život.\n\n KARAKTERISTIKE I OPREMA:\n• 47 m² – jednosoban stan\n• Nova zgrada\n• Novi i kvalitetan namještaj\n• Klima uređaji u svim prostorijama\n• Podno grijanje\n• Smart sistem\n• Veliki televizor\n• Kablovska televizija i Wi-Fi internet\n• Terasa\n• Parking\n\n LOKACIJA: Bar, Ilino – pored marketa Aroma.\n\nStan je idealan za one koji traže udoban, moderan i kvalitetan dom sa svim pogodnostima savremenog stanovanja.\n\n Izdaje se na duži vremenski \nperiod. Cijena 600€+ računi.",
+      "_uid": null
+    }
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--48m2--susanj--bar-og80610360me": {
+    "ts": "2026-12-30T07:49:59.104508",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--62m2--k-residence--bar-og77223061me": {
+    "ts": "2026-12-30T07:49:59.104633",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--70m2--k-residence--bar-og77222689me": {
+    "ts": "2026-12-30T07:49:59.104860",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan--42m2--popovici--bar-og77501084me": {
+    "ts": "2026-12-30T07:49:59.104914",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--polje--bar-og77807830me": {
+    "ts": "2026-12-30T07:49:59.104968",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--polje--bar-og77807793me": {
+    "ts": "2026-12-30T07:49:59.105096",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan--73m2--centar--bar-og84148728me": {
+    "ts": "2026-12-30T07:49:59.105151",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-prostor--22m2--susanj--bar-og77117026me": {
+    "ts": "2026-12-30T07:49:59.105360",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-stanova-u-izgradnji--polje--bar-og77808142me": {
+    "ts": "2026-12-30T07:49:59.105409",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-for-sale-in-krimovica/": {
+    "ts": "2026-12-30T07:50:00.036915",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/urbanized-plot-in-markovice/": {
+    "ts": "2026-12-30T07:50:04.249186",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-for-sale-overlooking-the-island-of-sveti-stefan/": {
+    "ts": "2026-12-30T07:50:08.361223",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-an-exclusive-location-not-far-from-budva/": {
+    "ts": "2026-12-30T07:50:12.527421",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/one-bedroom-apartment-in-budva-near-from-the-sea/": {
+    "ts": "2026-12-30T07:50:16.720694",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-in-budva-with-a-panoramic-view-of-the-sea-and-the-city/": {
+    "ts": "2026-12-30T07:50:20.836356",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-a-spacious-terrace-in-a-quiet-location-in-budva/": {
+    "ts": "2026-12-30T07:50:25.006009",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-with-two-bedrooms-in-a-house-with-a-pool-in-budva/": {
+    "ts": "2026-12-30T07:50:28.984801",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartment-in-przno-for-sale-with-the-sea-view/": {
+    "ts": "2026-12-30T07:50:33.439540",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-for-sale-under-construction-in-budva/": {
+    "ts": "2026-12-30T07:50:37.706032",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/one-bedroom-apartment-in-rafailovici-near-the-sea/": {
+    "ts": "2026-12-30T07:50:40.794669",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/for-sale-2-apartments-in-new-complex-in-becici/": {
+    "ts": "2026-12-30T07:50:45.014715",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-of-389-m2-in-one-of-the-districts-of-budva-maine/": {
+    "ts": "2026-12-30T07:50:48.289668",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-of-676-m2-in-the-kamenovo-area-with-a-ready-made-project/": {
+    "ts": "2026-12-30T07:50:52.541438",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/house-of-80-square-meters-with-a-plot-of-905m2-and-beautiful-panoramic-views-of-the-surrounding-hills-and-the-sea/": {
+    "ts": "2026-12-30T07:50:56.863300",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/dream-property-whole-floor-on-the-seashore-rafailovichi/": {
+    "ts": "2026-12-30T07:51:01.319571",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/apartments-in-a-new-building-in-becici-from-one-to-three-bedrooms/": {
+    "ts": "2026-12-30T07:51:05.452611",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/plot-for-sale-in-rezevici-975-m%c2%b2/": {
+    "ts": "2026-12-30T07:51:09.475229",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/two-bedroom-apartment-in-przno-87m%c2%b2/": {
+    "ts": "2026-12-30T07:51:12.536349",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/modern-one-bedroom-apartment-in-budva-with-optional-garage/": {
+    "ts": "2026-12-30T07:51:15.525748",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/modern-apartment-building-with-sea-view-in-budva/": {
+    "ts": "2026-12-30T07:51:19.976427",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/seaview-luxury-apartment-in-becici/": {
+    "ts": "2026-12-30T07:51:22.941925",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-62m%c2%b2-kolasin-centar-2/": {
+    "ts": "2026-12-30T07:51:25.892325",
+    "status": "posrednik",
+    "lead": null
   }
 }
