@@ -6207,5 +6207,724 @@
     "ts": "2026-12-31T07:26:14.840319",
     "status": "posrednik",
     "lead": null
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-704920": {
+    "ts": "2026-12-31T08:08:27.210126",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Radovan Popovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-704920",
+      "lokacija": "Podgorica, Stari Aerodrom",
+      "cijena": "550 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban stan na Starom aerodromu, 70 kvadrata, sa jednim pripadajućim parking mjestom na parkingu sa rampom (na karticu) i još veliki parking ispred. Stan je namještan, posjeduje multisplit klimatizaciju (dnevna soba i obije spa…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i standardan opis, ali nedostaju ključne riječi poput 'vlasnik' ili agencijske šifre za sigurnu identifikaciju."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-704923": {
+    "ts": "2026-12-31T08:08:27.210312",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-704927": {
+    "ts": "2026-12-31T08:08:27.210442",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-704962": {
+    "ts": "2026-12-31T08:08:27.210503",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Goran Mitrevski",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-704962",
+      "lokacija": "Podgorica, Gornja Gorica",
+      "cijena": "136.400 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Odlična investicija, Miran kraj, Plac posjeduje UT uslove",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično i tekst je kratak, ali nema jasnih znakova koji bi potvrdili da je u pitanju isključivo vlasnik ili agencija."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705004": {
+    "ts": "2026-12-31T08:08:27.210594",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705022": {
+    "ts": "2026-12-31T08:08:27.210678",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mihailo",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705022",
+      "lokacija": "Podgorica, Preko Morače",
+      "cijena": "350 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Preko puta Sportskog centra Moraca ,ulica Bulevar revolucije.",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je izuzetno kratak i ne sadrži specifične termine niti profesionalne oznake koji bi jasno ukazali na vlasnika ili agenciju."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-705025": {
+    "ts": "2026-12-31T08:08:27.210744",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-705025",
+      "lokacija": "Podgorica, Beri",
+      "cijena": "123.750 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prodaje se plac u Berima, Podgorica. Površina placa: 2.750 m² Cijena po m²: 45 € Ukupna cijena: 123.750 € Na placu se nalazi prizemna kamena kuća površine 90 m². Plac posjeduje UT uslove (urbanističko-tehničke uslove). Indeks zauzetosti- 0…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-705030": {
+    "ts": "2026-12-31T08:08:27.210789",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-705030",
+      "lokacija": "Podgorica, Veruša",
+      "cijena": "45.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prodaje se plac na Veruši – 800 m² Na prelijepoj i mirnoj lokaciji, ispod jelove šume. Prema dobijenim urbanističko-tehničkim uslovima (UTU), predviđeno je postavljanje privremenog objekta – vikend kućice, sa sljedećim karakteristikama: -…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705031": {
+    "ts": "2026-12-31T08:08:27.210828",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705031",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "135.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prodaje se jednosoban stan, u novogradnji, na Zabjelu, u mirnom naselju, u blizini škole. Karakteristike stana - Površina: 42 m² - Jednosoban stan - Visoko prizemlje - Novogradnja - Kompletno opremljen - Terasa - Pripadajući parking sa ram…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705032": {
+    "ts": "2026-12-31T08:08:27.210865",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705032",
+      "lokacija": "Podgorica, Tološi",
+      "cijena": "500 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se namješten dvosoban stan površine 45 m², u Tološima. Stan posjeduje: - Ograđeno dvorište - Parking mjesto - Ostavu *Izuzetna lokacija, posebno pogodna za porodice: - 200 m od vrtića i marketa - 350 m od nove osnovne škole „Novka U…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705042": {
+    "ts": "2026-12-31T08:08:27.210902",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Slobodan Bakocevic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705042",
+      "lokacija": "Podgorica, Drač",
+      "cijena": "220 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se poslovni prostor površine 90 m² , smješten u prizemlju u Podgorici. Ovaj funkcionalan prostor je idealan za različite poslovne djelatnosti što omogućava prilagođavanje enterijera prema potrebama vašeg biznisa. Zahvaljujući pozici…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično, ali opis ne sadrži dovoljno specifičnih znakova koji bi potvrdili da li se radi o vlasniku ili agenciji."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705043": {
+    "ts": "2026-12-31T08:08:27.210943",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Danijela Knezevic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705043",
+      "lokacija": "Podgorica, Vezirov Most",
+      "cijena": "800 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban kompletno opremljen stan u Momisicima, preko puta Ars Medice. Stan je veoma komforan, ukupne povrsine 105m2, nalazi se na cetvrtom spratu zgrade koja posjeduje lift. Lijepo je opremljen, svaka prostorija je klimatizovana…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705044": {
+    "ts": "2026-12-31T08:08:27.210977",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Danijela Knezevic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705044",
+      "lokacija": "Podgorica, Central Point",
+      "cijena": "900 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban lijepo opremljen stan u kompleksu Central Point. Povrsina : 72m2 Sprat: 6 Garaza: da Izdavanje : dugorocno",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705056": {
+    "ts": "2026-12-31T08:08:27.211010",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Danijela Knezevic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705056",
+      "lokacija": "Podgorica, Stari Aerodrom",
+      "cijena": "550 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban kompletno opremljen stan na Starom Aerodromu, kod skole. Stan je povrsine 72m2, nalazi se na trecem spratu, opremljen je, klimatizovan i spreman za useljenje. Za stanare je obezbijedjen parking pod rampom. Cijena izdavan…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705060": {
+    "ts": "2026-12-31T08:08:27.211046",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Biljana Leković",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705060",
+      "lokacija": "Podgorica, Central Point",
+      "cijena": "550 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se moderan i potpuno opremljen jednosoban stan površine 47 m², smješten u popularnom podgoričkom naselju Central Point, u fazi 6. Nekretnina se nalazi na petom spratu i odlikuje je funkcionalan raspored prostorija. Stan obuhvata jed…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je napisan profesionalnim stilom, ali nedostaju jasni indikatori agencije ili potvrda da prodaje vlasnik."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705061": {
+    "ts": "2026-12-31T08:08:27.211081",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Simke Simke",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705061",
+      "lokacija": "Podgorica, Stari Aerodrom",
+      "cijena": "800 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "IZDAJE SE POSLOVNI PROSTOR 75 m² Stari aerodrom ulica Aerodromska Svijetao i funkcionalan prostor pogodan za kancelarije, salon, studio, agenciju ili uslužne djelatnosti. 75 m² Ulaz sa 3 strane Veliki stakleni izlog na prednjoj strani Pril…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime oglašivača djeluje privatno, ali tekst oglasa je neutralan i ne sadrži jasne ključne riječi vlasnika niti agencije."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705083": {
+    "ts": "2026-12-31T08:08:27.211111",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Predrag Vukajlovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705083",
+      "lokacija": "Podgorica, Zagorič",
+      "cijena": "71.250 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Osunčan, Novogradnja, Blizu škole",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično i tekst je kratak, ali nema jasnih ključnih riječi koje bi potvrdile da je oglas postavio vlasnik ili agencija."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-budva/id-705085": {
+    "ts": "2026-12-31T08:08:27.211148",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Milica Cvetkovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-budva/id-705085",
+      "lokacija": "Budva, Rafailovići",
+      "cijena": "299.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Na prodaju – Kompletno namješten dvosoban stan od 85 m² na Kamenovu, svega 5 minuta hoda od plaže U izuzetno mirnom dijelu Kamenova, na jednoj od najljepših lokacija Budvanske rivijere, prodaje se prostran i funkcionalan dvosoban stan povr…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime oglašivača je lično i tekst je informativan, ali nema jasnih ključnih riječi koje bi potvrdile da se radi o vlasniku ili agenciji."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705881": {
+    "ts": "2026-12-31T08:08:27.211186",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Vesna M.",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705881",
+      "lokacija": "Podgorica, Kruševac",
+      "cijena": "600 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se nov, potpuno namješten jednosoban stan od 45 m² na drugom spratu novogradnje u Kruševcu, . Stan je spreman za useljenje. Raspored: hodnik, dnevni boravak sa trpezarijom i kuhinjom, spavaća soba, kupatilo i balkon. U stanu: ugaona…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst oglasa je neutralan i ne sadrži specifične ključne riječi koje bi jasno identifikovale agenciju ili privatnog vlasnika."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705893": {
+    "ts": "2026-12-31T08:08:27.211221",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Svetlana Stamatovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705893",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "135.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "PRODAJE SE: Namješten jednosoban stan na Zabjelu (zgrada Nivela kod Multikoma) Lokacija: Zabjelo (zgrada Nivela, blizu Multikoma) Površina: 48 m² Sprat: 3. sprat (nema lifta) Struktura: Jednosoban stan s terasom Opremljenost: Namješten Vla…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Tekst je profesionalno formatiran sa taksativno nabrojanim karakteristikama nekretnine, što je tipično za agencijske objave."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705895": {
+    "ts": "2026-12-31T08:08:27.211257",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Kristina Remiković",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705895",
+      "lokacija": "Podgorica, Stari Aerodrom",
+      "cijena": "800 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se poslovni prostor površine 75m2, na Starom aerodromu. Struktura: dvije veće prostorije i jedna dodatna koja može služiti kao ostava. Prostor ima 3 ulaza sa 3 različite strane, što je dobro za vidljivost velikom broju prolaznika. P…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705952": {
+    "ts": "2026-12-31T08:08:27.211292",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Senka Pejakovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705952",
+      "lokacija": "Podgorica, City Kvart",
+      "cijena": "550 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "I izdaje se lijepo opremljen jednosoban stan površine 50,0 m² , smješten u jednoj od najtraženijih lokacija u Podgorici, u City Kvarto. Stan se nalazi u prizemlju i posjeduje lift. Struktura stana obuhvata funkcionalan hodnik, dnevni borav…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično, ali je stil pisanja profesionalan bez jasnih dokaza o posredovanju ili vlasništvu."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705959": {
+    "ts": "2026-12-31T08:08:27.211323",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Boba Krvavac",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705959",
+      "lokacija": "Podgorica, Stara Varoš",
+      "cijena": "€10",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prostor sa karakterom idealan za studio, radionice, pilates, jogu, dzudo ili kreativnu radionicu, praktican raspored sa direktnim ulazom sa ulice",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i kratak opis bez jasnih indikatora agencije ili izričite potvrde o vlasništvu."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-tivat/id-705965": {
+    "ts": "2026-12-31T08:08:27.211357",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Obin Construction",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-tivat/id-705965",
+      "lokacija": "Tivat, Mrčevac",
+      "cijena": "154.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Na prodaju je moderan i luksuzan stan u Tivtu, idealan za udoban život ili kao investicija. Ova nekretnina novogradnje ima površinu od 35 m² i nalazi se na drugom spratu zgrade koja posjeduje lift i uređeno dvorište. Stan se sastoji od jed…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Ime oglašivača je naziv građevinske firme, a tekst je profesionalan i marketinški formulisan."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705968": {
+    "ts": "2026-12-31T08:08:27.211393",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Obin Construction",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705968",
+      "lokacija": "Kotor, Kavač",
+      "cijena": "165.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Parcela ukupne površine 1298 m² nudi Prema važećim uslovima, građevinska površina parcele iznosi 744 m², sa odobrenom bruto površinom objekta od 595.2 m². Maksimalna zauzetost parcele je 0.3, dok je maksimalna izgrađenost 0.8. Na placu je…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Naziv oglašivača predstavlja firmu, a oglas sadrži profesionalne i tehničke podatke o gradnji."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705969": {
+    "ts": "2026-12-31T08:08:27.211429",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Анна Устимова",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705969",
+      "lokacija": "Kotor, Prčanj",
+      "cijena": "400.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Na prodaju je razvojna parcela sa dobijenim UTU i projektom premium butik kompleksa stambenih apartmana u Prčanju — jednoj od najprestižnijih lokacija u Bokokotorskom zalivu, gdje je ponuda novih projekata izuzetno ograničena. Projekat se…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je napisan veoma profesionalno sa fokusom na investiciju, ali je objavljen pod ličnim imenom bez jasnih oznaka agencije."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705970": {
+    "ts": "2026-12-31T08:08:27.211463",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Sasa Dabovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705970",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "350 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdajem poslovni prostor (16m/2) u prizemlju stambene zgrade Ljuba Zeca koja se nalazi na Pobrežju u blizini srednje Trgovinske i Ekonomske škole. Nalazi se na ćošku zgrade i gleda na ulicu Kralja Nikole. Lokal ima mokri čvor i sa dvije st…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je postavljen pod ličnim imenom uz direktan i jednostavan opis nekretnine bez agencijskih obilježja."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705971": {
+    "ts": "2026-12-31T08:08:27.211498",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Mladen Gardašević",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705971",
+      "lokacija": "Podgorica, Lepa Kata",
+      "cijena": "450 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se dvosoban stan površine 70 m2 na duži vremenski period. Stan se nalazi u blizini Gintaša, zgrada Lepa Kata u zgradi koja posjeduje lift. Stuktura: ulazni hodnik, dnevni boravak, odvojena kuhinja, predosoblje, dvije spavaće sobe, k…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas sadrži lično ime i neutralan opis bez specifičnih ključnih riječi koje bi jasno ukazale na vlasnika ili agenciju."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706005": {
+    "ts": "2026-12-31T08:08:27.211536",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706005",
+      "lokacija": "Podgorica, Kruševac",
+      "cijena": "Na upit",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se poslovni prostor ukupne površine 472 m², u naselju Kruševac. Prostor se sastoji od: -Prizemlje – 156 m² – u kojem je ranije bio ugostiteljski objekat, pogodan za nastavak iste, ali moze se izdavati i za druge namjene. -Suteren –…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706011": {
+    "ts": "2026-12-31T08:08:27.211571",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706011",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "370 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se luksuzno opremljena garsonjera površine 30 m², na Zabjelu, u ulici Iva Vizina. Nalazi se na drugom spratu stambene zgrade u novogradnji. Zgrada ima lift, koji se uredno održava. Garsonjera je kompletno namještena. Nema terasu. Ga…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706018": {
+    "ts": "2026-12-31T08:08:27.211606",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Kristina Remiković",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706018",
+      "lokacija": "Podgorica, Tološi",
+      "cijena": "137.500 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prodaje se plac, površine 550m2, u ulici Partizanski put, Tološi - Podgorica. Smješten je na odličnoj i mirnoj lokaciji, idealnoj za porodični život, u slijepoj ulici, daleko od bučnog saobraćaja. Ima asfaltiran prilaz sa gradskom rasvjeto…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706022": {
+    "ts": "2026-12-31T08:08:27.211670",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Kristina Remiković",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706022",
+      "lokacija": "Podgorica, Tološi",
+      "cijena": "137.500 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Prodaje se plac, površine 550m2, u ulici Partizanski put, Tološi - Podgorica. Smješten je na odličnoj i mirnoj lokaciji, idealnoj za porodični život, u slijepoj ulici, daleko od bučnog saobraćaja. Ima asfaltiran prilaz sa gradskom rasvjeto…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706030": {
+    "ts": "2026-12-31T08:08:27.211716",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Iva Vučinić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706030",
+      "lokacija": "Podgorica, Preko Morače",
+      "cijena": "1.200 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "POSLOVNI PROSTOR NA RIMSKOM TRGU | 75 m² Na atraktivnoj poslovnoj lokaciji u Podgorici (PC Kruševac) izdaje se kancelarijski prostor na prvom spratu, sa direktnim pogledom na Rimski trg. Prostor se sastoji od tri kancelarije, dva toaleta i…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst je profesionalno formatiran, ali nedostaju konkretni znaci agencije poput šifre ili jasna potvrda da prodaje direktno vlasnik."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-kotor/id-706045": {
+    "ts": "2026-12-31T08:08:27.211752",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Milena Mitrovic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-kotor/id-706045",
+      "lokacija": "Kotor, Škaljari",
+      "cijena": "252.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Na prodaju potpuno namješten dvosoban stan površine 58 m², smješten u naselju Rakite u Kotoru, na petom spratu stambene zgrade sa liftom. Stan se nalazi u kvalitetno i čvrsto građenoj zgradi, izgrađenoj nakon zemljotresa. U odličnom je sta…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706049": {
+    "ts": "2026-12-31T08:08:27.211792",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Goran Maraš",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706049",
+      "lokacija": "Podgorica, Kruševac",
+      "cijena": "300 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "IZDAJE SE OPREMLJENA GARSONJERA – 22 m² Izdaje se opremljena garsonjera površine 22 m², na atraktivnoj lokaciji u , preko puta Dječije bolnice. Garsonjera se nalazi na 4. spratu od ukupno 5 spratova, u stambenoj zgradi sa liftom. Lokacija:…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706624": {
+    "ts": "2026-12-31T08:08:27.211827",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Ana Jegdic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706624",
+      "lokacija": "Podgorica, Donja Gorica",
+      "cijena": "500 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "IZDAJE SE DVOSOBAN STAN– DONJA GORICA, PODGORICA Nov, neuseljavan i potpuno opremljen stan od 75m², spreman za useljenje! Dvije spavaće sobe Prostrana terasa Potpuno opremljena kuhinja i dnevni boravak Smart TV, Wi-Fi i klima uređaji Mašin…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično i tekst je pregledan, ali nema jasnih indikatora poput šifre oglasa ili fraze 'direktno od vlasnika'."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706868": {
+    "ts": "2026-12-31T08:08:27.211861",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Ivana Pavicevic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706868",
+      "lokacija": "Podgorica, Donja Gorica",
+      "cijena": "400 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "I izdaje se prostran i svetao trosobni stan površine 100 m², smješten u prizemlju (0. sprat) u mirnom dijelu Donje Gorice u Podgorici. Ova nekretnina se izdvaja po tome što je osunčana i nalazi se u neposrednoj blizini škole, što je čini s…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706885": {
+    "ts": "2026-12-31T08:08:27.211897",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Djina Ćorić",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706885",
+      "lokacija": "Podgorica, Kruševac",
+      "cijena": "Na upit",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se poslovni prostor površine 121 m², u naselju Kruševac, na jednoj od boljih lokacija u Podgorici. Prostor je u sivoj fazi i pruža mogućnost uređenja prema potrebama zakupca. Pogodan je za više namjena, u zavisnosti od djelatnosti.…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-707023": {
+    "ts": "2026-12-31T08:08:27.211931",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Filip Vucetic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-707023",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "135.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Podgorica, Zabjelo – Jednosoban namješten stan sa parking mjestom Površina: 42 m² 1 spavaća soba Kupatilo Terasa Parking mjesto Ul. Selme Maljević, Zabjelo Stan se nalazi na visokom prizemlju nove, useljive zgrade. U potpunosti je namješte…",
+      "_namjena": "prodaja"
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-707024": {
+    "ts": "2026-12-31T08:08:27.211965",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Sandra Krstajic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-707024",
+      "lokacija": "Podgorica, Zabjelo",
+      "cijena": "600 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se nov, svijetao i moderno opremljen jednosoban stan površine 48 m², smješten na 5. spratu novoizgrađene Nivel zgrade na Zabjelu. Stan se sastoji od: • dnevne sobe sa trpezarijom, • spavaće sobe, • kupatila, • hodnika, • terase (pri…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Tekst je profesionalno formatiran sa upotrebom nabrajanja, što je prepoznatljiv stil agencijskih oglasa."
+      }
+    },
+    "p": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-707030": {
+    "ts": "2026-12-31T08:08:27.211999",
+    "status": "provjeri",
+    "lead": {
+      "ime": "Kristina Remiković",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-707030",
+      "lokacija": "Podgorica, City Kvart",
+      "cijena": "450 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se nenamješten, jednosoban stan, površine od 44m2, na trećem spratu stambene zgrade – u naselju City Kvart, Podgorica. Struktura: hodnik, dnevna soba, kuhinja, trpezarija, spavaća soba, kupatilo i terasa. Stan se nalazi na najboljoj…",
+      "_namjena": "najam"
+    },
+    "p": 1
+  },
+  "https://www.patuljak.me/oglas/nov-jednosoban-stan--703866": {
+    "ts": "2026-12-31T08:08:34.629273",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Marina",
+      "oglas_link": "https://www.patuljak.me/oglas/nov-jednosoban-stan--703866",
+      "lokacija": "Podgorica",
+      "cijena": "500.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdaje se neuseljavan, moderno opremljen jednosoban stan sa parking mjestom, novogradnja u blizini Multikoma. Zgrada ima redovno održavanje ulaza, dva lifta, organizovan parking prostor za stanare I garažni prostor. Ugovor na minimum godinu dana uz obavezan depozit prilikom zaključenja. Kućni ljubimci nisu dozvoljeni u stanu. Cijena stana je fiksna. Viber whatsapp za više informacija",
+      "_count": 1,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Tekst oglasa je neutralan i ne sadrži jasne indikatore koji bi potvrdili da li je riječ o vlasniku ili agenciji."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/nov-jednosoban-stan--703867": {
+    "ts": "2026-12-31T08:08:34.645291",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Marina",
+      "oglas_link": "https://www.patuljak.me/oglas/nov-jednosoban-stan--703867",
+      "lokacija": "Podgorica",
+      "cijena": "500.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [],
+      "_opis": "Izdaje se moderno opremljen jednosoban stan površine 55m2 sa parking mjestom, novogradnja sa liftom u Bloku 9. Ugovor na minimum godinu dana uz obavezan depozit prilikom zaključenja. Za više informacija pošaljite poruku na viber ili whatsapp",
+      "_count": 1,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime je lično, ali tekst ne sadrži ni eksplicitne tvrdnje o vlasništvu ni prepoznatljive kodove agencija."
+      }
+    },
+    "p": 1
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-69m2-podgorica--703886": {
+    "ts": "2026-12-31T08:08:34.707498",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-jednosoban-stan-48-m2--703884": {
+    "ts": "2026-12-31T08:08:34.725347",
+    "status": "drugi_grad",
+    "lead": null
   }
 }
