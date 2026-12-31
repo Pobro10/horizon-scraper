@@ -1,91 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/iydaje-se-jednosoban-stan-blok-9-podgorica/": {
-    "ts": "2026-12-23T17:15:57.280880",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m2-u-stambenom-kompleksu-old-town--u-naselju-stara-varos--podgorica--og85053627me": {
-    "ts": "2026-12-23T17:16:27.562928",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-45m2--blok-9-og85054046me": {
-    "ts": "2026-12-23T17:16:27.563118",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-140m2--preko-morace-og85054352me": {
-    "ts": "2026-12-23T17:16:27.563219",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-65m--u-stambenom-kompleksu-city-kej--u-naselju-zagoric--podgorica--og85054265me": {
-    "ts": "2026-12-23T17:16:27.563307",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/zemljiste/prodajem-poljoprivredno-zemljiste-ukupne-povrsine-placa-1000m2-cijena-1m2-40e--og61334009me": {
-    "ts": "2026-12-23T17:16:27.563396",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "goran",
-      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/prodajem-poljoprivredno-zemljiste-ukupne-povrsine-placa-1000m2-cijena-1m2-40e--og61334009me",
-      "lokacija": "Podgorica",
-      "cijena": "40000€",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38268409930"
-      ],
-      "_opis": "Opis oglasa Prodajem poljoprivredno zemljište ukupne površine placa 1000m2 udaljenost od centra pg 9km put rogama ili poslije restorana djedovina pricelje put voda struja sve na placu vlasništvo 1/1 sve informacije na broj telefona molimo 068-409-930",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Lično ime oglašivača i neformalan ton oglasa bez agencijskih oznaka ukazuju na privatnu prodaju."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-42m--u-naselju-stari-aerodrom--podgorica--og85052137me": {
-    "ts": "2026-12-23T17:16:27.563446",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-stan-86m2--stara-varos-og85053573me": {
-    "ts": "2026-12-23T17:16:27.563531",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--zabjelo-og85052440me": {
-    "ts": "2026-12-23T17:16:27.563610",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--ljubovic--podgorica--og85052673me": {
-    "ts": "2026-12-23T17:16:27.563685",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-54m--u-stambeno-poslovnom-kompleksu-master-kvart--podgorica--og85052885me": {
-    "ts": "2026-12-23T17:16:27.563747",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-140m2--preko-morace-og85053086me": {
-    "ts": "2026-12-23T17:16:27.563802",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-kompletno-namjesten-dvosoban-stan-povrsine-72m--u-naselju-master-kvart--podgorica--og85053154me": {
-    "ts": "2026-12-23T17:16:27.563875",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-49m--u-stambenom-kompleksu-green-level--neposredno-uz-tolosku-sumu--podgorica--og85053357me": {
-    "ts": "2026-12-23T17:16:27.563940",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/podgorica-pobrezje-jednosoban-stan-35-m%c2%b2/": {
     "ts": "2026-12-23T21:57:38.364488",
     "status": "posrednik",
@@ -6350,7 +6263,8 @@
       "_opis": "Izdaje se poslovni prostor površine 75m2, na Starom aerodromu. Struktura: dvije veće prostorije i jedna dodatna koja može služiti kao ostava. Prostor ima 3 ulaza sa 3 različite strane, što je dobro za vidljivost velikom broju prolaznika. P…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705952": {
     "ts": "2026-12-31T08:08:27.211292",
@@ -6746,5 +6660,53 @@
     "ts": "2026-12-31T10:53:12.368120",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-ugostiteljski-prostor-kafe-bar-og85141323me": {
+    "ts": "2026-12-31T18:44:21.124749",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Zdravko",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/poslovni-ugostiteljski-prostor-kafe-bar-og85141323me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268709005"
+      ],
+      "_opis": "Opis oglasa Plac od 320m s lokalom-kafe bar 76m, opremljen enterijerom, vrlika terasa ispred oko 70m, svoj parking uz bulevar ka Zlatici na 200m od nadvoznjaka,ulaz s bulevara direktno na plac naspram brda Gorica,.Broj bloka i parcele 9-25, vidi skicu, fotog.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan neformalnim tonom od strane fizičkog lica bez agencijskih oznaka i šifri."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/izdajem-kucu-u-zamjenu-za-odrzavanje-og84457328me": {
+    "ts": "2026-12-31T18:44:21.125366",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje---stan-70kv-za-kancelarije---obala-morace---momisici-og85141091me": {
+    "ts": "2026-12-31T18:44:21.126753",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Izdavanje",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdavanje---stan-70kv-za-kancelarije---obala-morace---momisici-og85141091me",
+      "lokacija": "Podgorica",
+      "cijena": "1000 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267157117"
+      ],
+      "_opis": "Opis oglasa Izdaje se prostran, svijetao i funkcionalno uređen stan koji se koristi kao poslovni prostor, na odličnoj lokaciji u Podgorici - zgrada Bahusa i advokatske kancelarije Velimirović.\n\nProstor je u potpunosti opremljen i namješten za kancelarijsko poslovanje, što budućem zakupcu omogućava da započne sa radom odmah, bez dodatnih ulaganja i potrebe za opremanjem.\n\nProstor se izdaje u postojećem, potpuno namještenom i opremljenom stanju.\n\n Zakupac ima mogućnost izmjene mobilnog namještaja u skladu sa svojim potrebama, dok fiksni i ugradni namještaj ostaje nepromijenjen.\n\nStruktura prostora:\n-\tVelika open space kancelarija sa više radnih mjesta;\n-\tJedna zasebna kancelarija;\n-\tJedna odvojena prostorija za sastanke;\n-\tPotpuno opremljena kuhinja;\n-\tKupatilo;\n-\tUlazni hodnik;\n\nProstor obiluje prirodnom svjetlošću, klimatizovan je i posjeduje kvalitetan parket, funkcionalan kancelarijski namještaj i više  ugradnih polica  i ormara  za odlaganje, pružajući prijatan i profesionalan ambijent za rad i boravak.\n\nIdealan je za IT kompanije, konsultantske i marketinške agencije, računovodstvene i advokatske kancelarije, projektantske biroe, kao i druge kancelarijske djelatnosti.\n\nZa više informacija i dogovor oko obilaska prostora, slobodno nas kontaktirajte. Direktno izdavanje, bez posrednika.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "U tekstu je eksplicitno naglašeno da se prostor izdaje direktno i bez posrednika."
+      }
+    },
+    "p": 1
   }
 }
