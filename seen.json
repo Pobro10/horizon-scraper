@@ -1,9 +1,4 @@
 {
-  "https://www.oglasi.me/nekretnine/stanovi/prodaja--dvosoban-stan--88m---pejton--podgorica-og85048724me": {
-    "ts": "2026-12-23T02:18:58.081147",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.pazar3.me/oglas/prodaja-dvosoban-stan-88m-pejton-podgorica/3316415": {
     "ts": "2026-12-23T09:57:22.941085",
     "status": "posrednik",
@@ -5549,7 +5544,8 @@
       ],
       "_opis": "Izdaje se dvosoban namješten stan površine 70 m2 na Starom Aerodromu u Podgorici, Hajduk Veljka 34, na 2. spratu, odmah pored prodavnice Voli. Obezbijeđen parking. Cijena 300 € mjesečno + 300 € kaucija. Stan je slobodan i useljiv odmah. Kontakt (poziv/WhatsApp): +382 68 122 680."
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.pazar3.me/oglas/izdajem-sprat-kuce-u-lastvi-grbaljskoj-+381656527306/3316576": {
     "ts": "2026-12-30T23:36:40.121784",
@@ -5589,7 +5585,8 @@
         "razlog": "Ime je lično i tekst je tehnički opisan, ali nedostaju ključne fraze koje bi potvrdile vlasništvo ili agencijsko posredovanje."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.oglasi.me/nekretnine/stanovi/prodaja--jednosoban-stan--43m---preko-morace--podgorica-og85137736me": {
     "ts": "2026-12-30T23:36:45.045386",
@@ -5686,7 +5683,8 @@
       "_opis": "Opis oglasa Plac u Ljesevicima 300m2, voda, struja i put do placa. Kontakt 069271195",
       "_uid": null
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-garsonjera-30m2-namjestena-og84407690me": {
     "ts": "2026-12-30T23:36:45.045929",
@@ -5706,6 +5704,81 @@
   },
   "https://oglasi.vijesti.me/ponuda/podgorica-preko-morace-jednosoban-stan-55-m%c2%b2/": {
     "ts": "2026-12-30T23:36:51.014136",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/poslovni-prostori/-magacinski-prostor-300-m-og83444367me": {
+    "ts": "2026-12-31T02:41:43.313294",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Pavle",
+      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/-magacinski-prostor-300-m-og83444367me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269435673",
+        "38269579939"
+      ],
+      "_opis": "Opis oglasa MAGACINSKI PROSTOR 300m2 \nTološi, put prema Marezi - preko puta groblja.\nSve ostale informacije na broj telefona 069-579-939",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je veoma kratak i neformalan bez jasnih ključnih riječi koje bi potvrdile da je u pitanju vlasnik ili agencija."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me": {
+    "ts": "2026-12-31T02:41:43.313674",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Dalibor",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/izdaje-se--og84331431me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269015035"
+      ],
+      "_opis": "Opis oglasa Arenda doma , For Rent , Izdaje se ..\nSlobodno , dostupno , hvala",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je veoma kratak i ne sadrži jasne indikatore agencije niti potvrdu da je oglašivač vlasnik."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.pazar3.me/oglas/izdaje-se-sprat-kuce-u-lepetane/3269254": {
+    "ts": "2026-12-31T02:41:48.248777",
+    "status": "star",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/land-for-sale-in-kovaci-near-budva/": {
+    "ts": "2026-12-31T02:41:59.748757",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/three-bedroom-apartment-in-budva-with-sea-view/": {
+    "ts": "2026-12-31T02:42:02.657837",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/7377-lazi-new-build-two-bedroom-apartment-tax-free/": {
+    "ts": "2026-12-31T02:42:05.491450",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/7378-lazi-new-build-one-bedroom-apartment-tax-free/": {
+    "ts": "2026-12-31T02:42:08.344188",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/beautiful-plot-in-an-attractive-location-between-budva-and-sveti-stefan-with-the-approved-site-development-parameters/": {
+    "ts": "2026-12-31T02:42:11.277344",
     "status": "posrednik",
     "lead": null
   }
