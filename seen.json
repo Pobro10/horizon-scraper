@@ -1,9 +1,4 @@
 {
-  "https://www.pazar3.me/oglas/izdavanje-kuca-pobrezje/3269147": {
-    "ts": "2026-12-24T02:37:54.331219",
-    "status": "star",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/dvosoban-namjesten-stan-70m2-tuski-put-podgorica/": {
     "ts": "2026-12-24T10:20:21.692871",
     "status": "posrednik",
@@ -6067,7 +6062,8 @@
       "_opis": "Izdaje se dvosoban kompletno opremljen stan u Momisicima, preko puta Ars Medice. Stan je veoma komforan, ukupne povrsine 105m2, nalazi se na cetvrtom spratu zgrade koja posjeduje lift. Lijepo je opremljen, svaka prostorija je klimatizovana…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705044": {
     "ts": "2026-12-31T08:08:27.210977",
@@ -6098,7 +6094,8 @@
       "_opis": "Izdaje se dvosoban kompletno opremljen stan na Starom Aerodromu, kod skole. Stan je povrsine 72m2, nalazi se na trecem spratu, opremljen je, klimatizovan i spreman za useljenje. Za stanare je obezbijedjen parking pod rampom. Cijena izdavan…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705060": {
     "ts": "2026-12-31T08:08:27.211046",
@@ -6137,7 +6134,8 @@
         "razlog": "Ime oglašivača djeluje privatno, ali tekst oglasa je neutralan i ne sadrži jasne ključne riječi vlasnika niti agencije."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705083": {
     "ts": "2026-12-31T08:08:27.211111",
@@ -6196,7 +6194,8 @@
         "razlog": "Tekst oglasa je neutralan i ne sadrži specifične ključne riječi koje bi jasno identifikovale agenciju ili privatnog vlasnika."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-705893": {
     "ts": "2026-12-31T08:08:27.211221",
@@ -6251,7 +6250,8 @@
         "razlog": "Ime je lično, ali je stil pisanja profesionalan bez jasnih dokaza o posredovanju ili vlasništvu."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705959": {
     "ts": "2026-12-31T08:08:27.211323",
@@ -6270,7 +6270,8 @@
         "razlog": "Oglas sadrži lično ime i kratak opis bez jasnih indikatora agencije ili izričite potvrde o vlasništvu."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-tivat/id-705965": {
     "ts": "2026-12-31T08:08:27.211357",
@@ -6289,7 +6290,8 @@
         "razlog": "Ime oglašivača je naziv građevinske firme, a tekst je profesionalan i marketinški formulisan."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705968": {
     "ts": "2026-12-31T08:08:27.211393",
@@ -6308,7 +6310,8 @@
         "razlog": "Naziv oglašivača predstavlja firmu, a oglas sadrži profesionalne i tehničke podatke o gradnji."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-kotor/id-705969": {
     "ts": "2026-12-31T08:08:27.211429",
@@ -6327,7 +6330,8 @@
         "razlog": "Oglas je napisan veoma profesionalno sa fokusom na investiciju, ali je objavljen pod ličnim imenom bez jasnih oznaka agencije."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-705970": {
     "ts": "2026-12-31T08:08:27.211463",
@@ -6346,7 +6350,8 @@
         "razlog": "Oglas je postavljen pod ličnim imenom uz direktan i jednostavan opis nekretnine bez agencijskih obilježja."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-705971": {
     "ts": "2026-12-31T08:08:27.211498",
@@ -6365,7 +6370,8 @@
         "razlog": "Oglas sadrži lično ime i neutralan opis bez specifičnih ključnih riječi koje bi jasno ukazale na vlasnika ili agenciju."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706005": {
     "ts": "2026-12-31T08:08:27.211536",
@@ -6380,7 +6386,8 @@
       "_opis": "Izdaje se poslovni prostor ukupne površine 472 m², u naselju Kruševac. Prostor se sastoji od: -Prizemlje – 156 m² – u kojem je ranije bio ugostiteljski objekat, pogodan za nastavak iste, ali moze se izdavati i za druge namjene. -Suteren –…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706011": {
     "ts": "2026-12-31T08:08:27.211571",
@@ -6395,7 +6402,8 @@
       "_opis": "Izdaje se luksuzno opremljena garsonjera površine 30 m², na Zabjelu, u ulici Iva Vizina. Nalazi se na drugom spratu stambene zgrade u novogradnji. Zgrada ima lift, koji se uredno održava. Garsonjera je kompletno namještena. Nema terasu. Ga…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706018": {
     "ts": "2026-12-31T08:08:27.211606",
@@ -6410,7 +6418,8 @@
       "_opis": "Prodaje se plac, površine 550m2, u ulici Partizanski put, Tološi - Podgorica. Smješten je na odličnoj i mirnoj lokaciji, idealnoj za porodični život, u slijepoj ulici, daleko od bučnog saobraćaja. Ima asfaltiran prilaz sa gradskom rasvjeto…",
       "_namjena": "prodaja"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-706022": {
     "ts": "2026-12-31T08:08:27.211670",
@@ -6425,7 +6434,8 @@
       "_opis": "Prodaje se plac, površine 550m2, u ulici Partizanski put, Tološi - Podgorica. Smješten je na odličnoj i mirnoj lokaciji, idealnoj za porodični život, u slijepoj ulici, daleko od bučnog saobraćaja. Ima asfaltiran prilaz sa gradskom rasvjeto…",
       "_namjena": "prodaja"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706030": {
     "ts": "2026-12-31T08:08:27.211716",
@@ -6444,7 +6454,8 @@
         "razlog": "Tekst je profesionalno formatiran, ali nedostaju konkretni znaci agencije poput šifre ili jasna potvrda da prodaje direktno vlasnik."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-kotor/id-706045": {
     "ts": "2026-12-31T08:08:27.211752",
@@ -6459,7 +6470,8 @@
       "_opis": "Na prodaju potpuno namješten dvosoban stan površine 58 m², smješten u naselju Rakite u Kotoru, na petom spratu stambene zgrade sa liftom. Stan se nalazi u kvalitetno i čvrsto građenoj zgradi, izgrađenoj nakon zemljotresa. U odličnom je sta…",
       "_namjena": "prodaja"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706049": {
     "ts": "2026-12-31T08:08:27.211792",
@@ -6474,7 +6486,8 @@
       "_opis": "IZDAJE SE OPREMLJENA GARSONJERA – 22 m² Izdaje se opremljena garsonjera površine 22 m², na atraktivnoj lokaciji u , preko puta Dječije bolnice. Garsonjera se nalazi na 4. spratu od ukupno 5 spratova, u stambenoj zgradi sa liftom. Lokacija:…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-706624": {
     "ts": "2026-12-31T08:08:27.211827",
@@ -6509,7 +6522,8 @@
       "_opis": "I izdaje se prostran i svetao trosobni stan površine 100 m², smješten u prizemlju (0. sprat) u mirnom dijelu Donje Gorice u Podgorici. Ova nekretnina se izdvaja po tome što je osunčana i nalazi se u neposrednoj blizini škole, što je čini s…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-706885": {
     "ts": "2026-12-31T08:08:27.211897",
@@ -6524,7 +6538,8 @@
       "_opis": "Izdaje se poslovni prostor površine 121 m², u naselju Kruševac, na jednoj od boljih lokacija u Podgorici. Prostor je u sivoj fazi i pruža mogućnost uređenja prema potrebama zakupca. Pogodan je za više namjena, u zavisnosti od djelatnosti.…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-prodaja/tip-stan/grad-podgorica/id-707023": {
     "ts": "2026-12-31T08:08:27.211931",
@@ -6539,7 +6554,8 @@
       "_opis": "Podgorica, Zabjelo – Jednosoban namješten stan sa parking mjestom Površina: 42 m² 1 spavaća soba Kupatilo Terasa Parking mjesto Ul. Selme Maljević, Zabjelo Stan se nalazi na visokom prizemlju nove, useljive zgrade. U potpunosti je namješte…",
       "_namjena": "prodaja"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-707024": {
     "ts": "2026-12-31T08:08:27.211965",
@@ -6573,7 +6589,8 @@
       "_opis": "Izdaje se nenamješten, jednosoban stan, površine od 44m2, na trećem spratu stambene zgrade – u naselju City Kvart, Podgorica. Struktura: hodnik, dnevna soba, kuhinja, trpezarija, spavaća soba, kupatilo i terasa. Stan se nalazi na najboljoj…",
       "_namjena": "najam"
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.patuljak.me/oglas/nov-jednosoban-stan--703866": {
     "ts": "2026-12-31T08:08:34.629273",
@@ -6690,6 +6707,278 @@
   "https://www.pazar3.me/oglas/kuca-120-m2-na-placu-od-1000-m2-dg/1192716": {
     "ts": "2027-01-01T00:34:20.750600",
     "status": "star",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan--tolosi-og85142028me": {
+    "ts": "2027-01-01T08:17:21.933538",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan--zagoric-og85142110me": {
+    "ts": "2027-01-01T08:17:21.933819",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjesten-dvosoban-stan-stari-aerodrom-og85142289me": {
+    "ts": "2027-01-01T08:17:21.934028",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Stevan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-namjesten-dvosoban-stan-stari-aerodrom-og85142289me",
+      "lokacija": "Podgorica",
+      "cijena": "600.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269335380"
+      ],
+      "_opis": "Opis oglasa Izdajem namjesten,komforan stan~Stari aerodrom.",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je veoma kratak i ne sadrži jasne ključne riječi poput 'vlasnik' ili profesionalna obilježja agencije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-34m2-podgorica-blok-9-2/": {
+    "ts": "2027-01-01T08:17:40.010850",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-49m2-podgorica-city-kvart/": {
+    "ts": "2027-01-01T08:17:42.834332",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-75m2-podgorica-blok-9-2/": {
+    "ts": "2027-01-01T08:17:45.769838",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-100m2-podgorica-vranici-2/": {
+    "ts": "2027-01-01T08:17:48.701999",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-18m2-podgorica-pejton/": {
+    "ts": "2027-01-01T08:17:51.622392",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-25m2-podgorica-zabjelo/": {
+    "ts": "2027-01-01T08:17:54.419786",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-25m2-podgorica-city-kvart/": {
+    "ts": "2027-01-01T08:17:57.272409",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-48m2-podgorica-tolosi/": {
+    "ts": "2027-01-01T08:18:00.178305",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-40m2-podgorica-preko-morace/": {
+    "ts": "2027-01-01T08:18:03.163516",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-75m%c2%b2-podgorica-stari-aerodrom/": {
+    "ts": "2027-01-01T08:18:06.108170",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-95m2-podgorica-blok-9/": {
+    "ts": "2027-01-01T08:18:08.927638",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-55m2-podgorica-stari-aerodrom/": {
+    "ts": "2027-01-01T08:18:11.753391",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-73m2-podgorica-blok-6-2/": {
+    "ts": "2027-01-01T08:18:14.648434",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-86m2-podgorica-stara-varos-2/": {
+    "ts": "2027-01-01T08:18:17.505024",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-57m2-podgorica-stari-aerodrom-2/": {
+    "ts": "2027-01-01T08:18:20.393979",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-40m2-podgorica-stari-aerodrom/": {
+    "ts": "2027-01-01T08:18:23.252507",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-600m%c2%b2-podgorica-zabjelo/": {
+    "ts": "2027-01-01T08:18:26.127374",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-240m2-podgorica-stara-varos-2/": {
+    "ts": "2027-01-01T08:18:29.133431",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-36m2-podgorica-drpe-mandica/": {
+    "ts": "2027-01-01T08:18:31.983585",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-350m2-podgorica-murtovina/": {
+    "ts": "2027-01-01T08:18:34.794877",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-55m2-podgorica-zagoric/": {
+    "ts": "2027-01-01T08:18:37.700601",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-56m%c2%b2-podgorica-dalmatinska/": {
+    "ts": "2027-01-01T08:18:40.563744",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-55m2-podgorica-donja-gorica-2/": {
+    "ts": "2027-01-01T08:18:43.547945",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-37m2-podgorica-tolosi-2/": {
+    "ts": "2027-01-01T08:18:46.412927",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-cetvorosoban-stan-139m2-podgorica-dalmatinska/": {
+    "ts": "2027-01-01T08:18:49.290030",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-kuca-134m2-podgorica-tolosi-2/": {
+    "ts": "2027-01-01T08:18:52.160482",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-65m%c2%b2-podgorica-donja-gorica/": {
+    "ts": "2027-01-01T08:18:55.079938",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-86m2-podgorica-donja-gorica/": {
+    "ts": "2027-01-01T08:18:57.843389",
+    "status": "posrednik",
+    "lead": null
+  },
+  "__blokada__Pazar3.me": {
+    "ts": "2027-01-01T08:18:58.565251",
+    "status": "blokada",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-36m2-podgorica-zlatica-2/": {
+    "ts": "2027-01-01T08:19:00.650961",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-72m2-podgorica-master-kvart-2/": {
+    "ts": "2027-01-01T08:19:03.594483",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-40m2-podgorica-tuski-put/": {
+    "ts": "2027-01-01T08:19:06.382776",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-120m2-podgorica-zlatica/": {
+    "ts": "2027-01-01T08:19:09.277333",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-garsonjera-25m2-podgorica-zabjelo/": {
+    "ts": "2027-01-01T08:19:12.131464",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosoban-stan-63m2-podgorica-gornja-gorica/": {
+    "ts": "2027-01-01T08:19:14.970801",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-35m2-podgorica-zelenika-2/": {
+    "ts": "2027-01-01T08:19:17.907959",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-58m2-podgorica-momisici/": {
+    "ts": "2027-01-01T08:19:20.864256",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-130m2-podgorica-stara-varos/": {
+    "ts": "2027-01-01T08:19:23.880135",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-56m2-podgorica-tuski-put/": {
+    "ts": "2027-01-01T08:19:26.817913",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-43m2-podgorica-centar-2/": {
+    "ts": "2027-01-01T08:19:29.699884",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-74m2-podgorica-tuski-put-2/": {
+    "ts": "2027-01-01T08:19:32.612739",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-dvosobnih-stanova-sa-parkingom-u-izgradnji-u-polju-bar/": {
+    "ts": "2027-01-01T08:19:35.659624",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosobnih-stanova-sa-parkingom-u-izgradnji-u-polju-bar/": {
+    "ts": "2027-01-01T08:19:38.631920",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-garsonjera-sa-parkingom-u-izgrandji-u-polju-bar/": {
+    "ts": "2027-01-01T08:19:41.638429",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/trosobni-stanovi-u-izgradnji-na-prodaju-u-baru-naselje-ilino/": {
+    "ts": "2027-01-01T08:19:44.606186",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-56m2-budva-lazi-2/": {
+    "ts": "2027-01-01T08:19:47.696344",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/prodaja-jednosoban-stan-56m2-budva-lazi/": {
+    "ts": "2027-01-01T08:19:50.678347",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-kuca-240m%c2%b2-budva-sveti-stefan-2/": {
+    "ts": "2027-01-01T08:19:53.624200",
+    "status": "posrednik",
     "lead": null
   }
 }
