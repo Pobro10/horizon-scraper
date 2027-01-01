@@ -1,9 +1,4 @@
 {
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-trosoban-stan-povrsine-115-52m--u-naselju-preko-morace--podgorica--u-zgradi-investitora-entext--og85064457me": {
-    "ts": "2026-12-24T17:43:47.286581",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://www.oglasi.me/nekretnine/zemljiste/zemljiste-bandici-2000m2-og24007823me": {
     "ts": "2026-12-24T22:53:09.130748",
     "status": "vlasnik",
@@ -6184,7 +6179,8 @@
         "razlog": "Tekst je profesionalno formatiran sa upotrebom nabrajanja, što je prepoznatljiv stil agencijskih oglasa."
       }
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-poslovni-prostor/grad-podgorica/id-707030": {
     "ts": "2026-12-31T08:08:27.211999",
@@ -6657,5 +6653,56 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/kuce/prodaja-kompenzacija-radovce-og85145250me": {
+    "ts": "2027-01-01T22:45:22.475514",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "MIlan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/prodaja-kompenzacija-radovce-og85145250me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269248999",
+        "38269211191",
+        "38269571109"
+      ],
+      "_opis": "Opis oglasa PRODAJA/KOMPENZACIJA RADOVČE\n\nNa najljepšem mjestu na Radovču prodajem kuću od 79 m2, na placu od 864 m2,  sa predivnim vidikovcem.\n\nNadmorska visina: 860 mnm (idealna klima za zdravlje svih uzrasta).\n\nMoguća kompenzacija za stan ili zemllju. \n\nViše informacija na broj : 069/248-999; 069/211191; 069/571-109;",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan u prvom licu uz lično ime i nudi mogućnost kompenzacije bez agencijskih oznaka."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/dvosoban-city-kvart-670e-og85144572me": {
+    "ts": "2027-01-01T22:45:22.475551",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-50m2---podgorica---zabjelo-og85144496me": {
+    "ts": "2027-01-01T22:45:22.475692",
+    "status": "provjeri",
+    "lead": {
+      "ime": "G1",
+      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/jednosoban-stan-50m2---podgorica---zabjelo-og85144496me",
+      "lokacija": "Podgorica",
+      "cijena": "550.00 € mjesec",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269230120"
+      ],
+      "_opis": "Opis oglasa Izdaje se neuseljavan i namješten stan, površine 50 m2 na Zabjelu u Podgorici. Nalazi se u novom stambeno-poslovnom objektu \"Ventura Republika\" , ul. Ilije Plamenca (pored Mega Centra -MULTICOM). U potpunosti je opremljen sa svim neophodnim uredjajima. Stan je klimatizovan (Multi-Split Sistemom) i nalazi na trećem spratu a zgrada posjeduje 2 lifta.\nStan se sastoji od dnevnog boravka koji je povezan sa kuhinjom, spavaće sobe,hodnika, kupatila i terase. Stan se nalazi u blizini marketa, škola, vrtića , igrališta, restorana, apoteka i drugih sadržaja uz dobru povezanost sa centrom i ostalim djelovima grada.\nStan se izdaje na duži vremenski period. Za više informacija možete nas kontaktirati putem Vibera ili WhatsApp-a na broj 069-230-120.",
+      "_uid": null
+    },
+    "p": 1
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/zabjelo--jednosoban-48m2---2300m2-og85017079me": {
+    "ts": "2027-01-01T22:45:22.475791",
+    "status": "posrednik",
+    "lead": null
   }
 }
