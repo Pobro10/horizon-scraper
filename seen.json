@@ -6610,11 +6610,216 @@
       "_opis": "Opis oglasa Izdaje se neuseljavan i namješten stan, površine 50 m2 na Zabjelu u Podgorici. Nalazi se u novom stambeno-poslovnom objektu \"Ventura Republika\" , ul. Ilije Plamenca (pored Mega Centra -MULTICOM). U potpunosti je opremljen sa svim neophodnim uredjajima. Stan je klimatizovan (Multi-Split Sistemom) i nalazi na trećem spratu a zgrada posjeduje 2 lifta.\nStan se sastoji od dnevnog boravka koji je povezan sa kuhinjom, spavaće sobe,hodnika, kupatila i terase. Stan se nalazi u blizini marketa, škola, vrtića , igrališta, restorana, apoteka i drugih sadržaja uz dobru povezanost sa centrom i ostalim djelovima grada.\nStan se izdaje na duži vremenski period. Za više informacija možete nas kontaktirati putem Vibera ili WhatsApp-a na broj 069-230-120.",
       "_uid": null
     },
-    "p": 1
+    "p": 1,
+    "o": 1
   },
   "https://www.oglasi.me/nekretnine/stanovi/zabjelo--jednosoban-48m2---2300m2-og85017079me": {
     "ts": "2027-01-01T22:45:22.475791",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-kuca-110m2-zeta-cijevna--703983": {
+    "ts": "2027-01-02T10:12:44.921316",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-kuca-65m-podgorica-donja-go--703982": {
+    "ts": "2027-01-02T10:12:44.934402",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-kuca-63m2-zeta-mahala--703990": {
+    "ts": "2027-01-02T10:12:44.956588",
+    "status": "drugi_grad",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-37m2-podgoric--703987": {
+    "ts": "2027-01-02T10:12:44.979496",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-43m2-podgoric--703972": {
+    "ts": "2027-01-02T10:12:45.007770",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-45m2--703967": {
+    "ts": "2027-01-02T10:12:45.035480",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-56m-podgorica--703989": {
+    "ts": "2027-01-02T10:12:45.047968",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-73m2-podgorica--703998": {
+    "ts": "2027-01-02T10:12:45.059516",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-cetvorosoban-stan-139m2-podgo--703986": {
+    "ts": "2027-01-02T10:12:45.072226",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-garsonjera-25m2-podgorica-zab--703976": {
+    "ts": "2027-01-02T10:12:45.083358",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-55m2-podgorica-donja--703988": {
+    "ts": "2027-01-02T10:12:45.094695",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-kuca-120m2-podgorica-zlatica--703977": {
+    "ts": "2027-01-02T10:12:45.107637",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-56m2-podgorica--703973": {
+    "ts": "2027-01-02T10:12:45.119557",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-dvosoban-stan-86m2-podgorica-donja-g--703981": {
+    "ts": "2027-01-02T10:12:45.131145",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-600m-podgo--703994": {
+    "ts": "2027-01-02T10:12:45.142558",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-40m2-podgoric--703995": {
+    "ts": "2027-01-02T10:12:45.207444",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-garsonjera-36m2-podgorica-zla--703980": {
+    "ts": "2027-01-02T10:12:45.219634",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-garsonjera-36m2-podgorica-drp--703992": {
+    "ts": "2027-01-02T10:12:45.232106",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-55m2-podgoric--703991": {
+    "ts": "2027-01-02T10:12:45.244099",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-40m2-podgoric--703978": {
+    "ts": "2027-01-02T10:12:45.256890",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-jednosoban-stan-57m2-podgoric--703996": {
+    "ts": "2027-01-02T10:12:45.269177",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-86m2-podgorica--703997": {
+    "ts": "2027-01-02T10:12:45.281378",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-72m2-podgorica--703979": {
+    "ts": "2027-01-02T10:12:45.294872",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-kuca-134m2-podgorica-tolosi--703985": {
+    "ts": "2027-01-02T10:12:45.307060",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-74m2-podgori--703971": {
+    "ts": "2027-01-02T10:12:45.319570",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-240m2-podgor--703993": {
+    "ts": "2027-01-02T10:12:45.330946",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-130m2-podgor--703974": {
+    "ts": "2027-01-02T10:12:45.343062",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-kuca-240m-budva-sveti-stefa--703984": {
+    "ts": "2027-01-02T10:12:45.355697",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-poslovni-prostor-95m2-podgori--704000": {
+    "ts": "2027-01-02T10:12:45.368045",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-58m2-podgorica--703975": {
+    "ts": "2027-01-02T10:12:45.381404",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/najamizdavanje-dvosoban-stan-55m2-podgorica--703999": {
+    "ts": "2027-01-02T10:12:45.392605",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/stanovi/prodaja-namjestenog-dvosobnog-stana-povrsine-68m2--bar--ilino--kod-os-anto-djedovic---og84560397me": {
+    "ts": "2027-01-02T10:12:51.872385",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/garaze-parking/2-garazna-mesta-14m2-i-12-5m2-og85145442me": {
+    "ts": "2027-01-02T10:12:51.872547",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Milan",
+      "oglas_link": "https://www.oglasi.me/nekretnine/garaze-parking/2-garazna-mesta-14m2-i-12-5m2-og85145442me",
+      "lokacija": "Podgorica",
+      "cijena": "Cijena na upit",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38269183142"
+      ],
+      "_opis": "Opis oglasa IZDAJU SE DVA GARAŽNA MESTA – LUMEN HOMES, CENTAR PODGORICE\n\nIzdaju se dva zasebna garažna mesta na nivou -1 u stambenom kompleksu Lumen Homes, u Ulici dr Ljubomira Rašovića, preko puta Dečje klinike.\n\n- Odlična lokacija u centru Podgorice.\n- Nivo -1.\n- Dva zasebno numerisana garažna mesta.\n- Kontrolisan pristup preko dve rampe.\n- Moguć zakup jednog ili oba mesta.\n\nCena: 80 € mesečno po garažnom mestu.\n\nPrednost imaju zakupci zainteresovani za dugoročan zakup\ntel 069 183 142 i + 381 66 420501\n\nKontakt: [broj telefona]",
+      "_uid": null,
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Oglas je profesionalno formatiran ali se oglašava pod ličnim imenom bez jasnih indikatora agencije ili potvrde o vlasništvu."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.oglasi.me/nekretnine/zemljiste/plac-og18622484me": {
+    "ts": "2027-01-02T10:12:51.872579",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Ilija",
+      "oglas_link": "https://www.oglasi.me/nekretnine/zemljiste/plac-og18622484me",
+      "lokacija": "Kotor",
+      "cijena": "60.00€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38267220796"
+      ],
+      "_opis": "Opis oglasa Prodajem plac, Kotor - (Mirac) uz asfaltni put. Sa pogledom na Jaz.\nStruja i voda na placu.\n758 m2. 45,480 Plac je vlasnistvo 1/1",
+      "_uid": null,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je objavljen pod ličnim imenom, ima neformalan ton i ne sadrži elemente profesionalne agencijske ponude."
+      }
+    },
+    "p": 1,
+    "o": 1
   }
 }
