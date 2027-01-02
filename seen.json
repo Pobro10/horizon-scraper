@@ -1,111 +1,4 @@
 {
-  "https://oglasi.vijesti.me/ponuda/jednosoban-stan-52-m%c2%b2-bulevar-revolucije-preko-morace/": {
-    "ts": "2026-12-25T10:29:35.758349",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-jednosoban-stan-42m2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-12-25T10:29:38.883910",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-35m2-podgorica-stari-aerodrom-2/": {
-    "ts": "2026-12-25T10:29:42.060806",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-poslovni-prostor-35m2-podgorica-stari-aerodrom/": {
-    "ts": "2026-12-25T10:29:45.337790",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://oglasi.vijesti.me/ponuda/najam-izdavanje-dvosoban-stan-54m%c2%b2-podgorica-blok-9-2/": {
-    "ts": "2026-12-25T10:29:48.553891",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-moderno-opremljen-dvosoban-stan-povrsine-60m--u-city-kvartu--podgorica--og85070841me": {
-    "ts": "2026-12-25T10:29:50.826140",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/trosoban-stan-115m2--donja-gorica-og85070586me": {
-    "ts": "2026-12-25T10:29:50.826409",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og85068515me": {
-    "ts": "2026-12-25T10:29:50.826622",
-    "status": "provjeri",
-    "lead": {
-      "ime": "Deas",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/izdajem-stan-og85068515me",
-      "lokacija": "Podgorica",
-      "cijena": "Cijena na upit",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269660819"
-      ],
-      "_opis": "Opis oglasa IZDAJE SE JEDNOSOBAN STAN – STARI AERODROM\nNovogradnja, 5. sprat, zgrada posjeduje lift. Kompletno namješten stan, sa obezbijeđenim velikim parkingom.\nStan je slobodan od 10. januara.\nIzdaje se ozbiljnim i urednim zakupcima, bez velikih porodica i kućnih ljubimaca.",
-      "_uid": null,
-      "_ai": {
-        "presuda": "agencija",
-        "razlog": "Ime oglašivača zvuči kao naziv firme ili brenda radije nego kao lično ime."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-magacin-500kvm-u-tolosima-na-bulevar-prena-marezi--objekat-posjeduje-sve-potrebne-papire-i-dozvole--kontakt-telefon-069-135-037-og85068874me": {
-    "ts": "2026-12-25T10:29:50.826773",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "DALIBOR",
-      "oglas_link": "https://www.oglasi.me/nekretnine/poslovni-prostori/izdajem-magacin-500kvm-u-tolosima-na-bulevar-prena-marezi--objekat-posjeduje-sve-potrebne-papire-i-dozvole--kontakt-telefon-069-135-037-og85068874me",
-      "lokacija": "Podgorica",
-      "cijena": "3000 € mjesec",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269135077",
-        "38269135037"
-      ],
-      "_opis": "Opis oglasa Izdajem magacin 500kvm u TOLOŠIMA na bulevar prema MAREZI,posjeduje sve papire kao i upotrebnu dozvolu.Kontakt 069135037",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglas je napisan neformalnim stilom uz lično ime oglašivača i bez ikakvih elemenata koji ukazuju na posredovanje agencije."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-46m--u-stambeno-poslovnom-kompleksu-central-point--podgorica--og85070159me": {
-    "ts": "2026-12-25T10:29:50.826878",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/prodajem-jednosoban-stan-u-podgorici-og85070228me": {
-    "ts": "2026-12-25T10:29:50.827045",
-    "status": "vlasnik",
-    "lead": {
-      "ime": "Ивана",
-      "oglas_link": "https://www.oglasi.me/nekretnine/stanovi/prodajem-jednosoban-stan-u-podgorici-og85070228me",
-      "lokacija": "Podgorica",
-      "cijena": "90000€",
-      "izvor": "Oglasi.me",
-      "telefoni": [
-        "38269279360"
-      ],
-      "_opis": "Opis oglasa Prodajem jednosoban stan koji se nalazi na atraktivnoj lokaciji, pored restorana Vuk, u neposrednoj blizini Hrama, u suterenu manje stambene zgrade. Orijentisan je jugoistočno, u odličnom je stanju i prodaje se bez posredovanja agencija.\nKontakt: 069/279-360 (zvati posle 15h)",
-      "_uid": null,
-      "_ai": {
-        "presuda": "vlasnik",
-        "razlog": "Oglašivač izričito navodi prodaju bez posredovanja agencija uz lično ime i specifično uputstvo za vrijeme poziva."
-      }
-    },
-    "p": 1,
-    "o": 1
-  },
   "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-36m--na-zabjelu--podgorica--og85073847me": {
     "ts": "2026-12-25T17:44:51.740498",
     "status": "posrednik",
@@ -6821,5 +6714,97 @@
     },
     "p": 1,
     "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-709466": {
+    "ts": "2027-01-02T10:51:47.352716",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Darko Dj",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-izdavanje/tip-stan/grad-podgorica/id-709466",
+      "lokacija": "Podgorica, New City",
+      "cijena": "600 € mjesečno",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "Izdaje se jednosoban, potpuno namješten stan površine 45 m², smješten u atraktivnom novom naselju New City u Podgorici. Stan se nalazi na 4. spratu novoizgrađene stambene zgrade Acton. Stan je opremljen kvalitetnim i pažljivo biranim namje…",
+      "_namjena": "najam",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime oglašivača je lično, ali je tekst oglasa profesionalno formulisan bez jasnih znakova koji bi potvrdili da li je u pitanju vlasnik ili agent."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-709470": {
+    "ts": "2027-01-02T10:51:47.352843",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Milka Djukic",
+      "oglas_link": "https://estitor.com/me/nekretnine/namjena-prodaja/tip-plac/grad-podgorica/id-709470",
+      "lokacija": "Podgorica, Veruša",
+      "cijena": "270.000 €",
+      "izvor": "Estitor",
+      "telefoni": [],
+      "_opis": "PRODAJA ZEMLJIŠTA – VERUŠA, PODGORICA Na prodaju je prostrano zemljište ukupne površine 6000 m² , smješteno na jednoj od najljepših planinskih lokacija u Podgorici, u naselju Veruša. Ova nekretnina predstavlja izuzetnu priliku za sve koji…",
+      "_namjena": "prodaja",
+      "_ai": {
+        "presuda": "nesigurno",
+        "razlog": "Ime oglašivača je lično, ali je tekst oglasa napisan prilično profesionalno bez jasnih odrednica poput 'vlasnik' ili agencijske šifre."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703963": {
+    "ts": "2027-01-02T10:51:55.051976",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703964": {
+    "ts": "2027-01-02T10:51:55.069538",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--703959": {
+    "ts": "2027-01-02T10:51:55.086088",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--703965": {
+    "ts": "2027-01-02T10:51:55.102176",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703962": {
+    "ts": "2027-01-02T10:51:55.119327",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdajem-stan--703961": {
+    "ts": "2027-01-02T10:51:55.135167",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Stevan",
+      "oglas_link": "https://www.patuljak.me/oglas/izdajem-stan--703961",
+      "lokacija": "Podgorica",
+      "cijena": "600.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38269335380"
+      ],
+      "_opis": "Izdajem na duzi period lijep  namjesten dvosoban stan na 2 spratu.  U blizini skole,vrtic, banke, supermarketi,sportski stadioni. 069 335 380",
+      "_count": 1,
+      "_ai": {
+        "presuda": "vlasnik",
+        "razlog": "Oglas je napisan u prvom licu sa ličnim imenom i bez ikakvih identifikacionih kodova ili agencijske terminologije."
+      }
+    },
+    "p": 1,
+    "o": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703958": {
+    "ts": "2027-01-02T10:51:55.152341",
+    "status": "posrednik",
+    "lead": null
   }
 }
