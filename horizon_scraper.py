@@ -1092,13 +1092,19 @@ def load_panel_blacklist() -> None:
             firebase_admin.initialize_app(credentials.Certificate(json.loads(sa)))
         db = firestore.client()
         novih = 0
+        imena = 0
         for d in db.collection("scraper_leads").where("status", "==", "posrednik").stream():
+            # ime oznaceno kao agencija u panelu ide na listu imena (Estitor oglasi cesto nemaju broj)
+            im = str((d.to_dict() or {}).get("ime") or "").strip().lower()
+            if len(im) > 4 and " " in im and im not in BROKER_NAMES and not im.startswith(("nepoznat", "estitor ogla")):
+                BROKER_NAMES.add(im)
+                imena += 1
             for t in (d.to_dict() or {}).get("telefoni") or []:
                 n = normalize_phone(str(t))
                 if n and n not in BROKER_PHONES:
                     BROKER_PHONES.add(n)
                     novih += 1
-        log.info("Crna lista iz panela: +%d brojeva (ukupno %d).", novih, len(BROKER_PHONES))
+        log.info("Crna lista iz panela: +%d brojeva (ukupno %d), +%d imena.", novih, len(BROKER_PHONES), imena)
     except Exception as e:
         log.warning("Crna lista iz panela nije učitana: %s", e)
 
@@ -2668,6 +2674,7 @@ def run_estitor() -> tuple[list[dict], list[dict]]:
         except Exception:
             pass
     estitor_objavi_vidjene()
+    patuljak_objavi_preskoci()
     log.info("Estitor: %d vlasnika, %d za provjeru (od %d privatnih oglasa)", len(leads), len(review), len(vidjeni))
     return leads, review
 
