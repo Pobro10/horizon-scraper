@@ -6806,5 +6806,186 @@
     "ts": "2027-01-02T10:51:55.152341",
     "status": "posrednik",
     "lead": null
+  },
+  "https://www.patuljak.me/oglas/dvosoban-stan-orahovac-60m2--703935": {
+    "ts": "2027-01-02T10:57:07.443075",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/garsonjera-zagoric-24m2--703934": {
+    "ts": "2027-01-02T10:57:07.452850",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/dvosoban-stan-rakite-58m2--703937": {
+    "ts": "2027-01-02T10:57:07.462077",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703852": {
+    "ts": "2027-01-02T10:57:07.472335",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-garsonjera--703856": {
+    "ts": "2027-01-02T10:57:07.482170",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703859": {
+    "ts": "2027-01-02T10:57:07.492405",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703854": {
+    "ts": "2027-01-02T10:57:07.502702",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-poslovni-prostor-500m2-tolosi-id-ml-18--703926": {
+    "ts": "2027-01-02T10:57:07.511237",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/na-prodaju-apartmanski-objekat-338-m-sa-9-studio--703925": {
+    "ts": "2027-01-02T10:57:07.522809",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-76-m--703846": {
+    "ts": "2027-01-02T10:57:07.533399",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-50m2--703954": {
+    "ts": "2027-01-02T10:57:07.546225",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703855": {
+    "ts": "2027-01-02T10:57:07.556869",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-namjesten-stan-povrsine-45-m--703849": {
+    "ts": "2027-01-02T10:57:07.567325",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/nov-jednosoban-stan--703865": {
+    "ts": "2027-01-02T10:57:07.577787",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-stan-70kv-za-kancelarije-obala-morace--703947": {
+    "ts": "2027-01-02T10:57:07.589831",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Izdavanje",
+      "oglas_link": "https://www.patuljak.me/oglas/izdavanje-stan-70kv-za-kancelarije-obala-morace--703947",
+      "lokacija": "Podgorica",
+      "cijena": "1000.00€",
+      "izvor": "Patuljak.me",
+      "telefoni": [
+        "38267157117"
+      ],
+      "_opis": "Izdaje se prostran, svijetao i funkcionalno uređen stan koji se koristi kao poslovni prostor, na odličnoj lokaciji u Podgorici - Obala Morače, Momišići; Prostor je u potpunosti opremljen i namješten za kancelarijsko poslovanje, što budućem zakupcu omogućava da započne sa radom odmah, bez dodatnih ulaganja i potrebe za opremanjem. Prostor se izdaje u postojećem, potpuno namještenom i opremljenom stanju. Zakupac ima mogućnost izmjene mobilnog namještaja u skladu sa svojim potrebama, dok fiksni i ugradni namještaj ostaje nepromijenjen. Struktura prostora: -             Velika open space kancelarija sa više radnih mjesta; -             Jedna zasebna kancelarija; -             Jedna odvojena prostorija za sastanke; -             Potpuno opremljena kuhinja; -             Kupatilo; -             Ulazni hodnik; Prostor obiluje prirodnom svjetlošću, klimatizovan je i posjeduje kvalitetan parket, funkcionalan kancelarijski namještaj i više  ugradnih polica  i ormara  za odlaganje, pružajući prijatan i profesionalan ambijent za rad i boravak. Idealan je za IT kompanije, konsultantske i marketinške agencije, računovodstvene i advokatske kancelarije, projektantske biroe, kao i druge kancelarijske djelatnosti. -             Lokacija: Serdara Jola Piletića 8, Momišići, Podgorica -             Sprat: Prvi -             Površina: 70 m² -             Cijena mjesečnog zakupa: 1000 € -             Kontakt:  +38267157117 Za više informacija i dogovor oko obilaska prostora, slobodno nas kontaktira",
+      "_count": 1,
+      "_ai": {
+        "presuda": "agencija",
+        "razlog": "Profesionalno formatiran tekst, generičko ime oglašivača i upotreba množine u pozivu na kontakt ukazuju na agenciju."
+      }
+    },
+    "p": 1
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-trosoban-stan--703853": {
+    "ts": "2027-01-02T10:57:07.661087",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-79-mpa--703843": {
+    "ts": "2027-01-02T10:57:07.671374",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-zabjelo-46m2--703928": {
+    "ts": "2027-01-02T10:57:07.680844",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703857": {
+    "ts": "2027-01-02T10:57:07.690959",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-dvosoban-stan--703957": {
+    "ts": "2027-01-02T10:57:07.702944",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-jednosoban-namjesten-stan-povrsine-40-m--703845": {
+    "ts": "2027-01-02T10:57:07.713758",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-drac-63m2--703931": {
+    "ts": "2027-01-02T10:57:07.723061",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703858": {
+    "ts": "2027-01-02T10:57:07.733197",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaja-jednosoban-stan-podgorica-drac-63m2--703930": {
+    "ts": "2027-01-02T10:57:07.743670",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-dvosoban-namjesten-stan-povrsine-80-m--703844": {
+    "ts": "2027-01-02T10:57:07.754435",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/podgorica-preko-morace-jednosoban-stan-55-m--703933": {
+    "ts": "2027-01-02T10:57:07.764195",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-luksuznog-trosobnog-stana-sa-panoramskim--703924": {
+    "ts": "2027-01-02T10:57:07.775267",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-tripovici-42m2--703936": {
+    "ts": "2027-01-02T10:57:07.785847",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/prodaje-se-jednosoban-stan--703956": {
+    "ts": "2027-01-02T10:57:07.797310",
+    "status": "posrednik",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-dvosoban-stan-podgorica-zabjelo-67m2--703929": {
+    "ts": "2027-01-02T10:57:07.811408",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/jednosoban-stan-36m2-garaza-zabjelo-podgorica--703932": {
+    "ts": "2027-01-02T10:57:07.823563",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdavanje-jednosoban-stan-podgorica-city-kvart-47m--703927": {
+    "ts": "2027-01-02T10:57:07.833232",
+    "status": "star",
+    "lead": null
+  },
+  "https://www.patuljak.me/oglas/izdaje-se-trosoban-namjesten-stan-povrsine-100-m--703847": {
+    "ts": "2027-01-02T10:57:07.845787",
+    "status": "star",
+    "lead": null
   }
 }
