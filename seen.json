@@ -1,34 +1,4 @@
 {
-  "https://www.oglasi.me/nekretnine/stanovi/prodaje-se-jednosoban-stan-povrsine-36m--na-zabjelu--podgorica--og85073847me": {
-    "ts": "2026-12-25T17:44:51.740498",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-jednosoban-stan-povrsine-50m--u-stambenom-kompleksu-hill-homes--ljubovic--podgorica--og85072772me": {
-    "ts": "2026-12-25T17:44:51.740615",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-52m---sa-dodatnih-10m--terase--u-stambenom-objektu-casa-imperia--u-naselju-zabjelo--podgorica--og85071724me": {
-    "ts": "2026-12-25T17:44:51.740704",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-dvosoban-stan-povrsine-75m---u-stambenom-objektu--kuci--u-donjoj-gorici--podgorica--og85071489me": {
-    "ts": "2026-12-25T17:44:51.740788",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/kuce/kuca-100m2--zagoric-og85071091me": {
-    "ts": "2026-12-25T17:44:51.740871",
-    "status": "posrednik",
-    "lead": null
-  },
-  "https://www.oglasi.me/nekretnine/stanovi/izdaje-se-luksuzno-opremljen-jednosoban-stan-povrsine-50m2-u-podnozju-brda-ljubovic--u-kompleksu-hill-homes--og85071190me": {
-    "ts": "2026-12-25T17:44:51.740949",
-    "status": "posrednik",
-    "lead": null
-  },
   "https://oglasi.vijesti.me/ponuda/podgorica-dajbabe-plac-1204m2/": {
     "ts": "2026-12-25T22:53:28.918811",
     "status": "posrednik",
@@ -6988,5 +6958,22 @@
     "ts": "2027-01-02T10:57:07.845787",
     "status": "star",
     "lead": null
+  },
+  "https://www.oglasi.me/nekretnine/kuce/objekat-sa-10-apartman-og85145783me": {
+    "ts": "2027-01-02T18:23:28.813541",
+    "status": "vlasnik",
+    "lead": {
+      "ime": "Aleksandar",
+      "oglas_link": "https://www.oglasi.me/nekretnine/kuce/objekat-sa-10-apartman-og85145783me",
+      "lokacija": "Bar",
+      "cijena": "1200000€",
+      "izvor": "Oglasi.me",
+      "telefoni": [
+        "38268083523"
+      ],
+      "_opis": "Opis oglasa Na prodaju komplet opremljen objekat sa 10 apartmana. 150m od mora,u blizini Hladne Uvale,Petovica Zabio.\nLegalizacija u procesu.",
+      "_uid": null
+    },
+    "p": 1
   }
 }
