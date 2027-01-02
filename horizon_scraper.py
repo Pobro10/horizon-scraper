@@ -1651,6 +1651,17 @@ def patuljak_inbox() -> list[tuple[str, str, object]]:
         return []
 
 
+def patuljak_objavi_preskoci() -> None:
+    """Imena posrednika sa crne liste, da ih Patuljak dugme preskoči već u browseru."""
+    db = _fs_db()
+    if db is None:
+        return
+    try:
+        db.collection("scraper_pub").document("patuljak_skip").set({"imena": sorted(BROKER_NAMES)})
+    except Exception as e:
+        log.warning("Lista za preskakanje nije objavljena: %s", e)
+
+
 def patuljak_objavi_vidjene() -> None:
     """Lista već obrađenih Patuljak oglasa, da dugme ne otvara iste oglase ponovo."""
     db = _fs_db()
@@ -1780,6 +1791,7 @@ def run_patuljak() -> tuple[list[dict], list[dict]]:
             ref.delete()
         except Exception:
             pass
+    patuljak_objavi_preskoci()
     patuljak_objavi_vidjene()
 
     if cache_hits:
@@ -2662,6 +2674,13 @@ def run_estitor() -> tuple[list[dict], list[dict]]:
 def main() -> None:
     # pokrenuto Patuljak dugmetom: kljuc mora odgovarati onom u Firestoreu, inace odmah izlazimo
     kl = os.environ.get("PATULJAK_KLJUC", "").strip()
+    if not kl and os.environ.get("GITHUB_EVENT_PATH"):
+        # kljuc iz workflow_dispatch inputa, citan iz fajla dogadjaja da se ne ispise u logu
+        try:
+            with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as fh:
+                kl = str(((json.load(fh) or {}).get("inputs") or {}).get("kljuc") or "").strip()
+        except Exception:
+            kl = ""
     if kl:
         db = _fs_db()
         try:
